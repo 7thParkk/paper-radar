@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-15",
+  "candidate_count": 1460,
+  "papers": [
+    {
+      "id": "2612.21580",
+      "title": "Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory",
+      "authors": [
+        "Kuai Yu",
+        "Shengwen Liang"
+      ],
+      "abstract": "Agent memory is a key component of modern agentic systems. Existing agent memory typically involves three parts: memory construction, retrieval, and answer generation. Among them, memory construction often relies on multiple LLM calls to organize memory histories, introducing substantial time and token overhead. While this design can leverage powerful serving models to maintain high-quality long-term memories, it becomes costly when deployed on-device. On edge devices, token computation directly translates into repeated forward passes on local accelerators such as NPUs, increasing energy consumption and occupying limited system resources. To address these issues, we propose a just-in-time construction framework for agent memory. Instead of eagerly constructing memories when they are written into the memory store, we store raw memory regions with zero LLM cost to preserve the original information. Memory construction is performed on demand only after the query triggers memory regions, and the constructed long-term memory is retained for future reuse. This design exploits the locality and reusability of memory access. In addition, we introduce a prefix-aligned construction-answering pipeline that decouples answering and memory construction, and moves construction out of the end-to-end critical path. By organizing the contexts of the two LLM calls with a shared prefix, the construction task can reuse the KV cache generated during answering, substantially reducing its prefill computation cost and user-visible latency. Experiments across six datasets from three long-term memory benchmarks demonstrate that our approach generalizes across diverse workloads and scales, substantially reducing construction cost and response latency while maintaining strong answer accuracy.",
+      "url": "https://arxiv.org/abs/2612.21580",
+      "pdf_url": "https://arxiv.org/pdf/2612.21580",
+      "published": "2026-12-15",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "channel": "personal",
+      "summary": "智能体先原样保存经历，等查询命中某段记录时再调用模型整理，整理过的记忆可供后续查询复用。作者还让回答与记忆构建共享前缀缓存。在三个长期记忆基准的六个数据集上，该方法降低了构建成本和用户等待时间。",
+      "summary_source": "llm",
+      "date_kind": "announced",
+      "revised": true
+    },
+    {
+      "id": "2612.20062",
+      "title": "Agentic Continual Pre-training for Data Science Agents",
+      "authors": [
+        "Bingnan Xiao",
+        "Shupeng Kang",
+        "Mingjun Ma",
+        "Keke Han",
+        "Jun Xu",
+        "Huan Rao",
+        "Dong Peng",
+        "Liang Chen"
+      ],
+      "abstract": "Large language models (LLMs) are increasingly used as data-science agents that perform tasks by analyzing complex datasets. Data-science agents connect analysis procedures to the meaning and structure of the data and revise their analyses in response to execution feedback, and are typically developed through supervised fine-tuning (SFT) and reinforcement learning (RL). In this paper, we introduce Agentic Continual Pre-training (Agentic CPT) to train models on data analysis tasks before post-training. We first generate capability cards from analysis code and its input data, and run selected questions from the cards on the same data to collect tool-interaction trajectories. We apply Agentic CPT to Qwen3.5-4B and Qwen3.5-9B. Evaluation on DABStep and CoDA-Bench shows effective improvements over the corresponding models trained without CPT, indicating that data-science agents significantly benefit from learning analysis knowledge and tool interaction through Agentic CPT.",
+      "url": "https://arxiv.org/abs/2612.20062",
+      "pdf_url": "https://arxiv.org/pdf/2612.20062",
+      "published": "2026-12-15",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "channel": "personal",
+      "summary": "Agentic CPT 从分析代码和输入数据生成任务卡，再执行卡片中的问题，收集智能体与工具交互的轨迹。作者把这些轨迹用于后训练之前的持续预训练，两个规模的 Qwen 模型在 DABStep 和 CoDA-Bench 上都优于未经过这一步的对照模型。",
+      "summary_source": "llm",
+      "date_kind": "announced",
+      "revised": true
+    },
+    {
+      "id": "2612.20113",
+      "title": "DxSkill: How Feedback Shapes Clinical Agents' Learning from Experience",
+      "authors": [
+        "Jiawei Xu",
+        "Yiming Xiong",
+        "Yining Wu",
+        "Jinrui Fang",
+        "Eunseo Kang",
+        "Yan Han",
+        "Peihao Wang",
+        "Pan Li",
+        "Ying Ding"
+      ],
+      "abstract": "Physicians continually refine their diagnostic reasoning by learning from patient encounters and feedback. Can language-model-based clinical agents similarly turn experience into reusable skills that improve future diagnoses? We introduce DxSkill, a framework in which agents diagnose patients, reflect on each encounter, and revise skills without changing model weights. On the MIMIC Clinical Decision Making (MIMIC-CDM) benchmark, we compare five feedback conditions, ranging from reflection on the encounter alone to clinical guidelines and personalized advice from a stronger model. For the Qwen student, reflection without correctness feedback reduces accuracy from 77.5% to 28.2%, whereas providing the correct diagnosis yields 86.9%. Personalized teacher advice reaches 89.1% while lowering simulated clinical costs relative to no skill learning. Further experiments show that skill organization and patient order affect learning, while the advantage of a stronger skill reviser narrows when the correct diagnosis is provided. Tracing skill revisions reveals how agents discard useful instructions or retain harmful rules. Targeted edits to these skills improve diagnosis or restore laboratory access in the skill libraries examined. These findings suggest that reusable agent skills can support learning across clinical encounters, but their value depends on the feedback received and how experience is translated into guidance for future patients. Our code is hosted at https://github.com/jiaweixu98/DxSkill-Feedback.",
+      "url": "https://arxiv.org/abs/2612.20113",
+      "pdf_url": "https://arxiv.org/pdf/2612.20113",
+      "published": "2026-12-15",
+      "categories": [
+        "cs.CL"
+      ],
+      "channel": "personal",
+      "summary": "DxSkill 让智能体在不改动模型权重的情况下，根据病例反馈修订可复用技能。在模拟诊断基准 MIMIC-CDM 上，仅做反思时，Qwen 学生模型的准确率从 77.5% 降至 28.2%。提供正确诊断后达到 86.9%，使用个性化教师反馈时达到 89.1%。",
+      "summary_source": "llm",
+      "date_kind": "announced",
+      "revised": true
+    },
+    {
+      "id": "2612.21412",
+      "title": "ST-DAG: Verified State-Transition DAG for Efficient Agentic Reinforcement Learning Rollouts",
+      "authors": [
+        "Haoyuan Xu",
+        "Xinyan Ma",
+        "Xiaohan Wang",
+        "Chang Li",
+        "Rongchuan Mu",
+        "Jiajun Chai",
+        "Wei Lin",
+        "Ming Liu",
+        "Bing Qin"
+      ],
+      "abstract": "Execution of stateful tools across multiple rollouts for the same task is a major serving cost in agentic reinforcement learning (RL). Existing caching methods either restrict reuse to stateless calls or require identical tool-call histories, missing reuse opportunities when different histories reach equivalent tool-relevant states. We present ST-DAG, a tool-serving system that accelerates agentic RL rollouts by organizing sibling rollouts into a shared directed acyclic graph of verified state transitions. For each tool call, ST-DAG reuses a recorded transition only when the current environment satisfies its state conditions. ST-DAG combines directly indexed full-state records with local-state records derived through runtime read/write tracking and merges concurrent requests for the same transition, allowing one execution to serve multiple rollouts. It stores a transition for reuse only after a verification run on an isolated state copy reproduces the tool result and updated state produced by the real execution. Across six benchmarks, ST-DAG achieves tool-serving speedups of up to 3.958x over no cache and 1.697x over exact-history caching baseline, with no degradation in RL rewards. Scaling experiments further show that both replay rate and tool-serving speedup increase with the number of sibling rollouts, indicating that ST-DAG delivers greater efficiency gains as rollout generation scales.",
+      "url": "https://arxiv.org/abs/2612.21412",
+      "pdf_url": "https://arxiv.org/pdf/2612.21412",
+      "published": "2026-12-15",
+      "categories": [
+        "cs.LG",
+        "cs.DC"
+      ],
+      "channel": "personal",
+      "summary": "同一任务的多条强化学习轨迹，有时会以不同的调用历史到达等价状态。ST-DAG 先验证工具执行结果和状态变化，再让满足条件的轨迹共享结果。作者在六个基准上报告，工具服务相对无缓存方案最高加速约 3.96 倍，强化学习奖励没有下降。",
+      "summary_source": "llm",
+      "date_kind": "announced",
+      "revised": true
+    },
+    {
+      "id": "2612.19153",
+      "title": "When Do Tools Help? Post-Training a 4B Vision-Language Agent for Brain MRI Lesion Localisation",
+      "authors": [
+        "Liam Chalcroft"
+      ],
+      "abstract": "Reinforcement learning (RL) can improve vision-language models (VLMs) that use visual tools, but a gain measured with tools available need not come from the tools. We study brain MRI lesion localisation: a 4B VLM reads one 2D slice, may run Python on its pixels for up to seven turns, and then answers with boxes and confidences. On the external NOVA benchmark, the tool benefit (AP@0.3 with minus without tools) rises from 2.5 points after supervised fine-tuning to 11.0 after RL in the principal run, and replacing tool outputs with a fixed placeholder or digit-resampled shams costs the RL checkpoint 3.2 and 4.2 points more than the supervised one. Two replicate RL runs raise the tool benefit less (by 0.9 and 3.2 points), through changes in both modes, and show no added dependence on returned outputs; averaged over the three runs, that added dependence is indistinguishable from zero. In single runs, answer-turn privileged self-distillation curtailed search and reversed the tool benefit, and crediting search turns by their support for the agent's own answer raised false positives and lowered AP. A supervised detector localises far better in distribution, and MedGemma 2 26B-A4B, prompted in its native box convention, is stronger on NOVA under a post hoc answer reader. We release code, data, weights and trajectories.",
+      "url": "https://arxiv.org/abs/2612.19153",
+      "pdf_url": "https://arxiv.org/pdf/2612.19153",
+      "published": "2026-12-15",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "channel": "personal",
+      "summary": "团队用脑部影像定位任务检验视觉语言模型是否真的利用了工具返回值。主实验中，强化学习放大了使用工具带来的收益，但另两次复现实验的提升更小。综合三次实验，没有明确证据表明模型对工具输出的依赖增加。",
+      "summary_source": "llm",
+      "date_kind": "announced",
+      "revised": true
+    },
+    {
+      "id": "2612.22025",
+      "title": "Nanbeige4.3-3B: Effective On-Policy Distillation for Strong Compact Agents",
+      "authors": [
+        "Nanbeige Lab",
+        ":",
+        "Chen Yang",
+        "Chengrui Huang",
+        "Fufeng Lan",
+        "Hanhui Chen",
+        "Hao Zhou",
+        "Haojia Lin",
+        "Jianyong Xia",
+        "Jiaying Zhu",
+        "Jinlin Niu",
+        "Kai Wang",
+        "Li Wang",
+        "Muxuan Li",
+        "Qibin Jin",
+        "Qiliang Liang",
+        "Ran Le",
+        "Tao Gu",
+        "Tao Zhang",
+        "Tianyu Luo",
+        "Weizheng Gu",
+        "Yang Song",
+        "Yun Xing",
+        "Yuntao Wen",
+        "Zetian Zhang",
+        "Ziyao Xu",
+        "Zongchao Chen",
+        "Zongqiang Li"
+      ],
+      "abstract": "We present Nanbeige4.3-3B, a compact model built on a Looped Transformer architecture with only 3B non-embedding parameters that delivers strong agentic and reasoning capabilities. Building on Nanbeige4.2-3B, we use Nanbeige4.3-33B as the teacher to strengthen the compact model's ability to handle long-horizon interactions. To bridge the teacher--student capability gap, we introduce On-Policy Distillation (OPD) between supervised fine-tuning (SFT) and reinforcement learning (RL). The objective combines dense token-level supervision on student-generated turns with response-level reward weighting, concentrating distillation on responses where the student has more to learn from the teacher. Our data curation pipeline preserves task diversity while upsampling critical decisions, challenging turns, and student errors, and filtering out turns with unreliable teacher supervision or limited room for improvement. Experiments show that our OPD method delivers substantial standalone gains and supports further improvements through subsequent RL. Across 41 benchmarks spanning coding, tool use, professional office work, deep search, and complex reasoning, Nanbeige4.3-3B outperforms all $\\le$4B baselines by a wide margin and takes the overall lead over larger 9B and 15B models. Its agentic performance is robust across diverse harnesses, leading the compared models in all nine tested benchmark--harness combinations. Even in fast, non-thinking mode, it outperforms similarly sized models with thinking enabled on the evaluated agentic tasks. These results demonstrate strong agentic capabilities at a compact parameter scale, supporting both reasoning-intensive and fast interactive workflows.",
+      "url": "https://arxiv.org/abs/2612.22025",
+      "pdf_url": "https://arxiv.org/pdf/2612.22025",
+      "published": "2026-12-15",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "channel": "personal",
+      "summary": "Nanbeige4.3-3B 采用循环 Transformer，非嵌入参数约 30 亿。训练团队在监督微调与强化学习之间加入同策略蒸馏，让教师对学生生成的交互轮次提供细粒度监督。作者报告，蒸馏本身带来收益，后续强化学习还能进一步提高表现。",
+      "summary_source": "llm",
+      "date_kind": "announced",
+      "revised": true
+    },
+    {
+      "id": "2612.19624",
+      "title": "Measuring Contextual Privacy in Post-Trained LLM Agents: From Probabilistic Decisions to Tool Actions",
+      "authors": [
+        "Siyang Liu",
+        "Yanni Han",
+        "Bo Li",
+        "Wenqi Wei"
+      ],
+      "abstract": "As large language model (LLM) agents increasingly access and transmit information through external tools, ensuring that their actions comply with context-specific privacy norms has become a critical challenge. Given a task, an agent retrieves task-relevant information and determines whether requested information transmission is permitted. It then either invokes an external tool or rejects the request. This work examines three components of this post-retrieval stage: the model's probabilistic decision to allow or deny a tool transmission, the subsequent tool action, and the corresponding action inputs. Existing privacy research grounded in contextual integrity (CI) examines either generated messages or executed tool actions. However, evaluating actions alone cannot distinguish incorrect privacy decisions from failures in actions or argument generation after a correct decision. Evaluating decisions alone may overestimate adherence to privacy norms during tool execution. To distinguish these failure modes, we construct counterfactual information flows by varying one contextual field at a time: the information attribute, recipient, transmission principle, or task intent. We then measure whether decision probabilities distinguish permitted from prohibited flows, whether subsequent tool actions comply with these decisions, and whether action inputs expose information prohibited from transmission. We also evaluate whether decision-probability-based ranking can prioritize flows that result in privacy violations. Our results show that these dimensions of privacy adherence are related but not interchangeable. Privacy evaluation of post-trained LLM agents must therefore cover the entire decision-to-execution chain. Our code is available at https://github.com/syangl/CI-Decision2Action/",
+      "url": "https://arxiv.org/abs/2612.19624",
+      "pdf_url": "https://arxiv.org/pdf/2612.19624",
+      "published": "2026-12-15",
+      "categories": [
+        "cs.AI"
+      ],
+      "channel": "personal",
+      "summary": "作者将智能体的信息传递过程拆成三个环节，分别检查模型是否决定授权、是否调用工具，以及实际传入的参数。通过每次只改变一个上下文字段，研究发现这三项表现彼此相关，单看任何一项都会漏掉部分隐私失误。",
+      "summary_source": "llm",
+      "date_kind": "announced",
+      "revised": true
+    },
+    {
+      "id": "2612.22941",
+      "title": "Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment",
+      "authors": [
+        "Manyuan Zhang",
+        "Pingrui Zhang",
+        "Jinjia Lin",
+        "Guanglu Wan",
+        "Jie Hu"
+      ],
+      "abstract": "Frontier models such as GPT-6 Astra show that vision-language models (VLMs) can control robots natively as robot-use agents (RUAs), directly outputting end-effector pose targets in native token space without external harnesses or continuous action heads. Yet existing open-weight RUAs apply RL directly to base VLMs without embodied pre-training or multi-task SFT, limiting generalization while requiring slow, multi-second chain-of-thought (CoT) reasoning at every step. We present SPAR (Scaling Pre-training for native Agentic Robot-use), a full-pipeline training paradigm and real-time inference system spanning Continual Pre-Training (CPT), Multi-Task Multimodal Co-SFT, Multi-Turn Agentic RL, and Sub-100 ms Edge Deployment. Our closed-loop physical data engine converts ~500K real-robot trajectories across 7 hardware platforms (~16B unique robot tokens) and 7 simulation suites into replay-verified multi-turn action dialogues. Starting from Qwen3.5-9B, we train SPAR via two-stage embodied CPT (~45B joint tokens), 278K-context Co-SFT, and KL-regularized multi-turn RL with Frontier-Discounted Policy Optimization (FDPO). Despite 3x fewer parameters than PEAR-27B, SPAR-9B reaches 99.55% (zero-CoT Fast) and 99.15% (Think) on LIBERO, 89.71% on LIBERO-Plus, 80.25% on OOD LIBERO-Pro (+27.0 pp over pi_0.5), and 12.27% overall on full dual-arm RoboDojo with non-zero success on 24/54 tasks (2.95x PEAR-27B), while improving 16-benchmark VLM accuracy by +5.09 pp over Base. Scaling to Qwen3.8-27B lifts full RoboDojo to 16.20% overall with non-zero success on 26/54 tasks and VLM accuracy to 76.85% (+6.18 pp over Base). Full-lifecycle training internalizes 3D spatial control from System 2 into System 1: zero-CoT outperforms Think mode on LIBERO and LIBERO-Pro, and runs at 92.0 ms/step (>10 Hz, 12.3x speedup) on one consumer RTX 5090D GPU.",
+      "url": "https://arxiv.org/abs/2612.22941",
+      "pdf_url": "https://arxiv.org/pdf/2612.22941",
+      "published": "2026-12-15",
+      "categories": [
+        "cs.RO"
+      ],
+      "channel": "explore",
+      "summary": "SPAR 将真实与模拟机器人轨迹转成可回放验证的多轮动作对话，串联持续预训练、多任务微调与强化学习。作者报告，视觉语言模型可以直接输出机器人控制目标，较小模型在多项操作基准上也能获得较高成功率。",
+      "summary_source": "llm",
+      "date_kind": "announced",
+      "revised": true
+    },
+    {
+      "id": "2612.22331",
+      "title": "Drift-JEPA: Drift-Aware Joint-Embedding Predictive World Models for Long-Horizon Visual Planning",
+      "authors": [
+        "Menghao Yin",
+        "Jiaju Yin",
+        "Ke Zhang",
+        "Kangye Ji",
+        "Zhenhui Zhang",
+        "Taoguang Dai",
+        "Xiyue Dong",
+        "Renjing Xu"
+      ],
+      "abstract": "Action-conditioned latent world models enable visual planning without pixel reconstruction, but their long-horizon predictions suffer from a mismatch between training and autoregressive inference. The predictor is trained on clean encoder features and must then consume its own increasingly drifted predictions during planning. This mismatch causes errors to accumulate throughout autoregressive rollouts, preventing accurate prediction of distant future states. To address this problem, we present Drift-JEPA, a drift-aware latent world model for robust long-horizon prediction. Drift-JEPA combines a drift experience pool that captures model-specific self-conditioning drift with a drift risk estimator that identifies state-dependent vulnerabilities from the current context and actions. The recovery training built on these two components further teaches the predictor to forecast future states from observations affected by autoregressive drift, thereby reducing cumulative error during long-horizon autoregressive inference and improving future-prediction accuracy. As a result, Drift-JEPA substantially improves inference-time planning success across six goal-conditioned navigation and manipulation tasks while retaining the same planner and adding no inference-time module.",
+      "url": "https://arxiv.org/abs/2612.22331",
+      "pdf_url": "https://arxiv.org/pdf/2612.22331",
+      "published": "2026-12-15",
+      "categories": [
+        "cs.RO"
+      ],
+      "channel": "explore",
+      "summary": "视觉规划模型训练时看到干净的特征，推理时却要不断使用自己已产生偏差的预测。Drift-JEPA 用经验池保存这种偏差，并估计漂移风险。作者报告，在不增加推理模块或更换规划器的情况下，六项导航与操作任务的规划成功率有所提高。",
+      "summary_source": "llm",
+      "date_kind": "announced",
+      "revised": true
+    },
+    {
+      "id": "2612.20459",
+      "title": "MemoryDP: Memory-Augmented Causal Diffusion Policy for State-Ambiguous Manipulation",
+      "authors": [
+        "Zhiwei Yang",
+        "Qingda Hu",
+        "Ke Wu",
+        "Ziheng Qiu",
+        "Shanshuai Yuan",
+        "Jieru Zhao",
+        "Wenchao Ding"
+      ],
+      "abstract": "Modern visuomotor policies have made rapid progress in robotic manipulation, but typically rely on short-term observations and struggle to capture non-Markovian dependencies. This limitation becomes critical in state-ambiguous manipulation, where visually recurring observations appear at different task phases and require different subsequent actions. We propose MemoryDP, a memory-augmented causal diffusion policy that organizes observation history into anchor, working, and episodic memory stores and conditions causal action denoising jointly on retrieved memory tokens and a historical-action prefix. To evaluate this disambiguation capability, we further introduce SABench, a controlled simulation benchmark that evaluates history-based disambiguation under recurring observations without relying on color, digit, or language recognition. Experiments spanning simulation and real-world robotic tasks show that MemoryDP outperforms representative baselines, while detailed ablations quantify how individual memory stores and key design choices affect performance, providing empirical insights for memory-aware visuomotor policy design. Project page: https://memorydp.github.io/",
+      "url": "https://arxiv.org/abs/2612.20459",
+      "pdf_url": "https://arxiv.org/pdf/2612.20459",
+      "published": "2026-12-15",
+      "categories": [
+        "cs.RO"
+      ],
+      "channel": "explore",
+      "summary": "机器人在不同任务阶段看到的画面可能相同，下一步动作却不同。MemoryDP 将历史观察分成锚点记忆、工作记忆与情景记忆，结合检索结果和先前动作来预测下一步。作者用仿真和真实机器人实验检验了不同记忆结构的贡献。",
+      "summary_source": "llm",
+      "date_kind": "announced",
+      "revised": true
+    },
+    {
+      "id": "2611.34924",
+      "title": "An algebraic quantization of gravity from the null cone",
+      "authors": [
+        "Venkatesa Chandrasekaran"
+      ],
+      "abstract": "We propose a background independent quantization of vacuum general relativity on four dimensional Lorentzian spacetimes. Starting from first order gravity, we solve the constraints on intersecting null cones and obtain the reduced phase space at finite $G_N$. At fixed area we construct a Fock space from Gaussian wavefunctions of canonical pairs and prepare states whose span is dense in its radiative sector. Gravitational focusing renders their overlaps finite as we include arbitrarily short wavelengths at fixed $G_N$ and $\\hbar$, even though expanding first in $G_N$ yields a loop divergence. We choose an extension to the full algebra by requiring the sum over intermediate states to reproduce amplitudes computed from the reduced action. This choice, which we check is consistent with our construction, yields a representation in which the algebra of observables generates a type $\\mathrm I_\\infty$ factor. For a macroscopic causal diamond of finite size we derive from the null constraints an entropy bound for orthogonal graviton states with corner area $\\mathscr A$ that reproduces 't Hooft's $\\mathscr A^{3/4}$ scaling. Furthermore, we use diffeomorphism invariance of the Lorentzian path integral under gluing to show that the entire Hilbert space of the causal diamond is finite dimensional. From the resulting Lorentzian trace formula, we obtain the Bekenstein Hawking entropy for marginally trapped surfaces and its logarithmic correction for large Schwarzschild black holes. We explicitly compute this correction to one loop using the Lorentzian replica trick, from which we predict the distribution of area eigenvalues and recover the coefficient Sen obtained from the Euclidean path integral. We end by deriving the semiclassical Einstein equations to one loop in the low energy limit.",
+      "url": "https://arxiv.org/abs/2611.34924",
+      "pdf_url": "https://arxiv.org/pdf/2611.34924",
+      "published": "2026-11-25",
+      "categories": [
+        "hep-th",
+        "gr-qc",
+        "math-ph"
+      ],
+      "channel": "trending",
+      "summary": "作者从相交光锥上的约束出发，提出一种不预设背景的真空广义相对论量子化方案。他们进一步研究有限因果菱形中的引力子态，推导出熵界，并讨论黑洞熵及其对数修正。这些结论属于理论推导。",
+      "summary_source": "llm",
+      "date_kind": "published",
+      "revised": true,
+      "heat": "Hacker News 268 分 · 125 条评论",
+      "heat_url": "https://news.ycombinator.com/item?id=50651863"
+    },
+    {
+      "id": "2612.07426",
+      "title": "Exit Signs: a Deep Dive into the Backhaul Infrastructure of User-Installed Residential Proxies",
+      "authors": [
+        "Etienne Khan",
+        "Martijn Heitkönig",
+        "Jeroen van der Ham-de Vos",
+        "Anna Sperotto",
+        "Roland van Rijswijk-Deij"
+      ],
+      "abstract": "Demand for inconspicuous IP addresses has fueled the growth of residential proxy (RESIP) providers, which relay customer traffic through end-user devices (exits). Their addresses enable ad fraud, credential stuffing, large-scale scraping, and other abuse. Prior work studied these providers from the customer side or from the exit side. The backhaul infrastructure, the servers through which exits receive and return customer traffic, has received little attention. This leaves network operators who carry this traffic without practical signals to detect exits. We reverse engineer the user-installed exit software of 17 RESIP providers and identify how exits connect to backhaul infrastructure. We observe different strategies: ten providers assign backhaul servers on request, five of them only to authenticated clients, and ten split their backhaul by region. We mimic the behavior of RESIP clients to enumerate backhaul servers and analyze provider-specific X.509 certificates. Over eight months, we identify 3,900 unique backhaul IP addresses, from which we construct a rolling, provider-specific list for detecting exits from network flow data. Applying this list to flow data from a large National Research and Education Network (NREN) reveals exits at about 80% of connected institutional customers. Moreover, flows follow weekly and term-time rhythms, suggesting exits reside mostly on personal devices on campuses. Together with the NREN, we perform a notification campaign towards educational institutions. Responses from 47 of 72 notified institutions show that a user-installed exit does not imply a knowing user: some exits came bundled with third-party software or spread through synchronized browser profiles. This finding raises serious questions about the \"user-installed\" aspect of RESIP software and casts doubt on claims from providers that they ethically source exits.",
+      "url": "https://arxiv.org/abs/2612.07426",
+      "pdf_url": "https://arxiv.org/pdf/2612.07426",
+      "published": "2026-12-04",
+      "categories": [
+        "cs.NI",
+        "cs.CR"
+      ],
+      "channel": "trending",
+      "summary": "团队研究住宅代理服务的用户知情情况。收到通知的 72 家教育机构中，有 47 家给出了回应。一些软件来自第三方捆绑或浏览器配置同步，说明“用户安装”并不一定代表用户了解并同意设备被使用。",
+      "summary_source": "llm",
+      "date_kind": "published",
+      "revised": true,
+      "heat": "Hacker News 195 分 · 123 条评论",
+      "heat_url": "https://news.ycombinator.com/item?id=50797112"
+    }
+  ]
+}
