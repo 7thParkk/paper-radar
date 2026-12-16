@@ -17,8 +17,6 @@
         "cs.CR"
       ],
       "channel": "personal",
-      "summary": [],
-      "summary_source": "unavailable",
       "affiliations": [
         "Qatar Computing Research Institute",
         "Hamad Bin Khalifa University"
@@ -47,8 +45,6 @@
         "cs.SE"
       ],
       "channel": "personal",
-      "summary": [],
-      "summary_source": "unavailable",
       "affiliations": [
         "the School of Software",
         "the School of Cybersecurity",
@@ -83,8 +79,6 @@
         "cs.AI"
       ],
       "channel": "personal",
-      "summary": [],
-      "summary_source": "unavailable",
       "affiliations": [
         "Doctoral Consortium School⋆",
         "University of Brasilia, Brazil",
@@ -119,21 +113,6 @@
         "cs.SE"
       ],
       "channel": "personal",
-      "summary": [
-        {
-          "heading": "Problem",
-          "text": "CUDA compiler optimization bugs cause silent miscompilations that corrupt GPU workload results without crashing. Existing fuzzers cannot systematically test these optimizations in NVIDIA's closed-source CUDA compiler because they lack the structural conditions to trigger deep optimizations and cannot access compiler internals."
-        },
-        {
-          "heading": "Approach",
-          "text": "The framework recovers optimization conditions from CUDA compiler binaries by analyzing pass names, diagnostic strings, and configuration knobs using binary analysis and iterative LLM validation. It encodes these conditions into parameterized program templates with fixed skeletons and value/fragment holes, then uses a typed-IR generator to instantiate them locally for test generation."
-        },
-        {
-          "heading": "Findings",
-          "text": "Over a two-month campaign, the framework discovered 69 distinct bugs in production CUDA compilers (67 silent misoptimizations), all confirmed or fixed by NVIDIA. The oldest bug persisted for over 11 years since CUDA 7. The framework achieved 5.6× more bugs than CUDAsmith over 20,000 tests and 8.6× more over 24 hours."
-        }
-      ],
-      "summary_source": "full_text",
       "affiliations": [
         "The Hong Kong University of Science and Technology",
         "University of Birmingham"
@@ -161,21 +140,6 @@
         "cs.CV"
       ],
       "channel": "personal",
-      "summary": [
-        {
-          "heading": "Problem",
-          "text": "Evaluating computer-use agents conflates task success with GUI interaction ability; a task can be completed via scripts without visual interface operation, making it unclear whether failures stem from problem solving or interface interaction."
-        },
-        {
-          "heading": "Approach",
-          "text": "ScreenPlay uses 90 tasks from six native open-source games with screenshot observations and keyboard/mouse controls for GUI evaluation, plus paired text-only abstractions for 45 tasks that replace screenshots with natural language state descriptions and symbolic actions while preserving game rules and goals."
-        },
-        {
-          "heading": "Findings",
-          "text": "GPT-6 Sol leads GUI execution (84.4%) but ranks last in text (86.7%), while DeepSeek V4.1 Flash leads text (95.6%) after rising from 75.6% in GUI; every model improves on Net tasks but four of five decline on Fifteen, showing interface changes alter both challenge level and which model strengths are rewarded."
-        }
-      ],
-      "summary_source": "full_text",
       "affiliations": [
         "Tsinghua University",
         "Meituan",
@@ -201,8 +165,6 @@
         "cs.AI"
       ],
       "channel": "personal",
-      "summary": [],
-      "summary_source": "unavailable",
       "affiliations": [],
       "page_count": 24,
       "date_kind": "announced"
@@ -223,21 +185,6 @@
         "cs.MM"
       ],
       "channel": "personal",
-      "summary": [
-        {
-          "heading": "Problem",
-          "text": "Modern video codecs like VVC use exhaustive rate-distortion optimization over recursive block partitioning and coding tools, making encoding extremely slow—especially for adaptive bitrate streaming that requires encoding the same content at multiple quality levels. The problem matters because encoding costs scale linearly with the number of bitrate ladder levels."
-        },
-        {
-          "heading": "Approach",
-          "text": "PreSight performs content analysis once outside the encoder using a two-stage pipeline: a fine-tuned compact vision-language model (Qwen3.5-0.8B with LoRA) extracts shared global scene context across all quality levels, then conditions a lightweight 7-layer CNN via FiLM layers to predict conservative search restrictions for each 16×16 pixel cell, including depth bounds, split directions, and binary tool flags."
-        },
-        {
-          "heading": "Findings",
-          "text": "On VVC (VVenC 1.14 medium preset), PreSight achieves 41% encoding time reduction with only 0.65% BD-rate overhead in All-Intra mode and 31% reduction at 2.1% overhead in Random-Access mode using stride-4 temporal sharing; the multimodal guide contributes most to inter coding gains, improving oracle AUROC from 0.882 to 0.942 across 11.5M test cells."
-        }
-      ],
-      "summary_source": "full_text",
       "affiliations": [
         "Yildiz Technical University"
       ],
@@ -269,8 +216,6 @@
         "cs.LG"
       ],
       "channel": "explore",
-      "summary": [],
-      "summary_source": "unavailable",
       "affiliations": [],
       "page_count": 12,
       "date_kind": "announced"
@@ -309,8 +254,6 @@
         "cs.AI"
       ],
       "channel": "explore",
-      "summary": [],
-      "summary_source": "unavailable",
       "affiliations": [
         "THU",
         "UIUC",
@@ -338,21 +281,6 @@
         "cs.AI"
       ],
       "channel": "explore",
-      "summary": [
-        {
-          "heading": "Problem",
-          "text": "LLM agents driving engineering software often fail to complete full designs, repeating steps or requiring human intervention to close the design loop, particularly when designs span multiple programs with different file formats and failure modes."
-        },
-        {
-          "heading": "Approach",
-          "text": "The paper introduces MCP experience: persistent memory stored with each MCP server (tool) containing rules and write-ups from past runs that the agent reads before subsequent tasks, and cross-MCP transfer: direct file passing between engineering programs (KiCad, ngspice, FreeCAD, Elmer, openEMS) without human intervention."
-        },
-        {
-          "heading": "Findings",
-          "text": "Experience doubled complete board completion (53% vs 27%, p=0.035) and reduced design rule violations from 18/30 to 3/30 runs, but did not reduce unconnected pads (14/30 in both conditions) since the agent's DRC check does not report them. Cross-server transfer enabled one request to pass through all five programs successfully 12/16 times after fixing four environment defects."
-        }
-      ],
-      "summary_source": "full_text",
       "affiliations": [],
       "page_count": 27,
       "date_kind": "announced"
@@ -407,8 +335,6 @@
         "cs.RO"
       ],
       "channel": "trending",
-      "summary": [],
-      "summary_source": "unavailable",
       "affiliations": [],
       "page_count": 42,
       "date_kind": "published",
@@ -461,8 +387,6 @@
         "cs.GR"
       ],
       "channel": "trending",
-      "summary": [],
-      "summary_source": "unavailable",
       "affiliations": [
         "Halley-Lab"
       ],

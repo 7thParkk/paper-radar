@@ -18,21 +18,6 @@
         "cs.LG"
       ],
       "channel": "personal",
-      "summary": [
-        {
-          "heading": "Problem",
-          "text": "An on-device assistant spends battery power turning past conversations into memories. Much of that work can go to waste if nobody ever asks about those conversations."
-        },
-        {
-          "heading": "Approach",
-          "text": "Build on Recall waits until a question retrieves a region of the conversation history. The assistant answers first, then builds a reusable memory in the background using the computation it already performed on the shared prefix."
-        },
-        {
-          "heading": "Findings",
-          "text": "On a Jetson AGX Orin, the authors report 72.5% lower memory construction energy on LifeBench than with eager construction. Savings were smaller on LoCoMo, where queries eventually touched most of the history."
-        }
-      ],
-      "summary_source": "full_text",
       "affiliations": [
         "Institute of Computing Technology, Chinese Academy of Sciences",
         "University of Chinese Academy of Sciences"
@@ -63,21 +48,6 @@
         "cs.CL"
       ],
       "channel": "personal",
-      "summary": [
-        {
-          "heading": "Problem",
-          "text": "Data analysis agents must connect a question to a dataset, choose a computation and check the answer. Can they learn those connections before instruction tuning begins?"
-        },
-        {
-          "heading": "Approach",
-          "text": "The authors turn working analysis code and its data into short descriptions of tasks, procedures and checks. A second round of continual pretraining uses records of agents interacting with the same environments."
-        },
-        {
-          "heading": "Findings",
-          "text": "Both model sizes improved on DABStep and CoDA-Bench after subsequent supervised and reinforcement learning. The experiments leave open how best to split a fixed training budget between descriptions and interaction records."
-        }
-      ],
-      "summary_source": "full_text",
       "affiliations": [
         "Fudan University",
         "Ant AI Security Lab"
@@ -108,21 +78,6 @@
         "cs.CL"
       ],
       "channel": "personal",
-      "summary": [
-        {
-          "heading": "Problem",
-          "text": "A clinical agent can retain a bad lesson from a past case. The study asks which kinds of feedback help an agent decide what to add to its library of diagnostic skills."
-        },
-        {
-          "heading": "Approach",
-          "text": "DxSkill revises written skills after each simulated encounter while keeping model weights fixed. The authors compare five feedback conditions, including unaided reflection, the correct diagnosis and personalized guidance from a stronger model."
-        },
-        {
-          "heading": "Findings",
-          "text": "On the retrospective benchmark, the Qwen agent scored 77.5% without skill learning, 28.2% with unaided reflection and 89.1% with personalized guidance. The evaluation covered four diseases and did not assess treatment quality."
-        }
-      ],
-      "summary_source": "full_text",
       "affiliations": [
         "The University of Texas at Austin",
         "Microsoft",
@@ -155,21 +110,6 @@
         "cs.DC"
       ],
       "channel": "personal",
-      "summary": [
-        {
-          "heading": "Problem",
-          "text": "During reinforcement learning, several attempts at the same task can repeat expensive tool calls. Different sequences of actions may still leave the relevant parts of the environment in exactly the same state."
-        },
-        {
-          "heading": "Approach",
-          "text": "ST-DAG records the result of a tool call and its changes to state. It verifies the transition on an isolated copy, then lets other attempts reuse it when the required state matches."
-        },
-        {
-          "heading": "Findings",
-          "text": "The six workloads showed no observation mismatches. Gains were smaller for training as a whole. On the sampled Terminal-Bench tasks, mean training time was 0.91 times that of training without a cache."
-        }
-      ],
-      "summary_source": "full_text",
       "affiliations": [
         "Harbin Institute of Technology",
         "Peng Cheng Laboratory",
@@ -196,21 +136,6 @@
         "cs.LG"
       ],
       "channel": "personal",
-      "summary": [
-        {
-          "heading": "Problem",
-          "text": "A model can gain more from access to tools after reinforcement learning for several reasons. One possibility is that its performance without tools has declined. How much does it actually use the returned information?"
-        },
-        {
-          "heading": "Approach",
-          "text": "A vision-language model localizes lesions on individual brain MRI slices. The author compares predictions made directly, with real image-analysis outputs, with fixed placeholders and with altered numerical outputs."
-        },
-        {
-          "heading": "Findings",
-          "text": "Only the main training run showed increased dependence on the returned information. Two replicate runs showed no such increase, leaving the average effect indistinguishable from zero. The experiment used a single model family and task."
-        }
-      ],
-      "summary_source": "full_text",
       "affiliations": [
         "University College London"
       ],
@@ -260,21 +185,6 @@
         "cs.AI"
       ],
       "channel": "personal",
-      "summary": [
-        {
-          "heading": "Problem",
-          "text": "Small language models struggle to sustain multi-step tasks. A teacher can demonstrate an ideal sequence, yet the student may take a different path and need guidance in unfamiliar states."
-        },
-        {
-          "heading": "Approach",
-          "text": "The authors train Nanbeige4.3-3B on its own continuations from selected points in longer tasks. A larger teacher supplies token-level guidance, with rewards giving extra weight to weak responses. This stage precedes reinforcement learning."
-        },
-        {
-          "heading": "Findings",
-          "text": "The report finds gains from distillation alone and after reinforcement learning. Across 41 benchmarks the compact model led the tested models in its size class on average. The teacher and student belong to the same family."
-        }
-      ],
-      "summary_source": "full_text",
       "affiliations": [
         "Nanbeige Lab",
         "Boss Zhipin"
@@ -300,21 +210,6 @@
         "cs.AI"
       ],
       "channel": "personal",
-      "summary": [
-        {
-          "heading": "Problem",
-          "text": "An agent may correctly judge whether sharing information is appropriate and still disclose it through a tool. The study asks how closely an agent’s privacy judgments predict its actions."
-        },
-        {
-          "heading": "Approach",
-          "text": "The researchers vary the context of an information request and measure three outcomes separately. They compare decision probabilities, agreement between a decision and the next action, and the contents of the tool input."
-        },
-        {
-          "heading": "Findings",
-          "text": "Across three models, even highly accurate decisions sometimes led to inappropriate disclosures. Training directly on actions produced uneven improvements. The results support testing what information actually reaches a tool alongside the agent’s stated decision."
-        }
-      ],
-      "summary_source": "full_text",
       "affiliations": [
         "Institute of Information Engineering, Chinese Academy of Sciences",
         "University of Chinese Academy of Sciences",
@@ -343,21 +238,6 @@
         "cs.RO"
       ],
       "channel": "explore",
-      "summary": [
-        {
-          "heading": "Problem",
-          "text": "Can a general vision-language model issue robot movements quickly enough for physical control while retaining the spatial reasoning it learned from images and language?"
-        },
-        {
-          "heading": "Approach",
-          "text": "SPAR represents robot motion as tokens. Training combines replay-checked trajectories, visual instruction tuning and reinforcement learning on multi-stage tasks. At deployment the model reuses computation shared across successive observations."
-        },
-        {
-          "heading": "Findings",
-          "text": "The authors report a 92.0 ms control cycle for single-arm tasks on one consumer GPU. Performance varied considerably by benchmark. The smaller model scored 99.55% on LIBERO-2000 in its direct mode and 12.27% on the full RoboDojo evaluation."
-        }
-      ],
-      "summary_source": "full_text",
       "affiliations": [
         "Meituan"
       ],
@@ -386,21 +266,6 @@
         "cs.RO"
       ],
       "channel": "explore",
-      "summary": [
-        {
-          "heading": "Problem",
-          "text": "A visual world model trains on clean representations of observations. During planning it must repeatedly use its own imperfect predictions as inputs, allowing small errors to compound."
-        },
-        {
-          "heading": "Approach",
-          "text": "Drift-JEPA stores examples of errors that develop over several prediction steps. A risk estimator identifies the parts of a representation most likely to drift, and training teaches the predictor to recover from those errors."
-        },
-        {
-          "heading": "Findings",
-          "text": "The authors report better long-horizon predictions and planning success across six manipulation and navigation tasks. The risk estimator increases training memory requirements, but the extra components are removed before deployment."
-        }
-      ],
-      "summary_source": "full_text",
       "affiliations": [
         "The Hong Kong University of Science and Technology (Guangzhou)",
         "Tsinghua University"
@@ -429,21 +294,6 @@
         "cs.RO"
       ],
       "channel": "explore",
-      "summary": [
-        {
-          "heading": "Problem",
-          "text": "A robot may see the same scene at different stages of a task. The right next move can depend on a cue that has disappeared or on how often an action has already been repeated."
-        },
-        {
-          "heading": "Approach",
-          "text": "MemoryDP combines anchor, working and episodic memories with a rolling record of previous actions. The diffusion policy uses this history as it generates the next action sequence. The authors also introduce tasks that isolate ambiguous observations."
-        },
-        {
-          "heading": "Findings",
-          "text": "The approach improved results in simulation and on physical robots. On Look and Press it completed 40% of trials while two comparison methods repeatedly pressed the same button without finishing. Counting remained difficult."
-        }
-      ],
-      "summary_source": "full_text",
       "affiliations": [
         "Fudan University",
         "Shanghai Innovation Institute",
@@ -470,21 +320,6 @@
         "math-ph"
       ],
       "channel": "trending",
-      "summary": [
-        {
-          "heading": "Problem",
-          "text": "How much of a quantum theory of gravity can be derived from classical general relativity without starting from a fixed background geometry?"
-        },
-        {
-          "heading": "Approach",
-          "text": "The author solves the gravitational constraints on intersecting null cones, constructs a space of quantum states at fixed area and derives transition amplitudes from the reduced gravitational action."
-        },
-        {
-          "heading": "Findings",
-          "text": "The proposed construction recovers the semiclassical Einstein equations. The author argues that backreaction can keep amplitudes finite, while leaving open whether different quantizations that share the same classical limit predict the same measurement probabilities."
-        }
-      ],
-      "summary_source": "full_text",
       "affiliations": [
         "Leinweber Institute for Theoretical Physics, Stanford University"
       ],
@@ -513,21 +348,6 @@
         "cs.CR"
       ],
       "channel": "trending",
-      "summary": [
-        {
-          "heading": "Problem",
-          "text": "Residential proxy services can route other people’s traffic through applications installed on personal devices. The study asks how widespread that participation is and how often device owners know about it."
-        },
-        {
-          "heading": "Approach",
-          "text": "The researchers studied 19 client applications from 17 providers. They combined a longitudinal study at a research and education network with feedback from institutions and device owners contacted during a notification campaign."
-        },
-        {
-          "heading": "Findings",
-          "text": "Participation varied with daily activity and the academic calendar. Some owners were unaware that installed software shared their connection. Limited follow-up and incomplete device attribution make the frequency of unknowing participation difficult to estimate."
-        }
-      ],
-      "summary_source": "full_text",
       "affiliations": [
         "University of Twente",
         "SURF"
