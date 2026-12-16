@@ -18,8 +18,26 @@
         "cs.LG"
       ],
       "channel": "personal",
-      "summary": "智能体先原样保存经历，等查询命中某段记录时再调用模型整理，整理过的记忆可供后续查询复用。作者还让回答与记忆构建共享前缀缓存。在三个长期记忆基准的六个数据集上，该方法降低了构建成本和用户等待时间。",
-      "summary_source": "llm",
+      "summary": [
+        {
+          "heading": "Problem",
+          "text": "An on-device assistant spends battery power turning past conversations into memories. Much of that work can go to waste if nobody ever asks about those conversations."
+        },
+        {
+          "heading": "Approach",
+          "text": "Build on Recall waits until a question retrieves a region of the conversation history. The assistant answers first, then builds a reusable memory in the background using the computation it already performed on the shared prefix."
+        },
+        {
+          "heading": "Findings",
+          "text": "On a Jetson AGX Orin, the authors report 72.5% lower memory construction energy on LifeBench than with eager construction. Savings were smaller on LoCoMo, where queries eventually touched most of the history."
+        }
+      ],
+      "summary_source": "full_text",
+      "affiliations": [
+        "Institute of Computing Technology, Chinese Academy of Sciences",
+        "University of Chinese Academy of Sciences"
+      ],
+      "page_count": 18,
       "date_kind": "announced",
       "revised": true
     },
@@ -45,8 +63,26 @@
         "cs.CL"
       ],
       "channel": "personal",
-      "summary": "Agentic CPT 从分析代码和输入数据生成任务卡，再执行卡片中的问题，收集智能体与工具交互的轨迹。作者把这些轨迹用于后训练之前的持续预训练，两个规模的 Qwen 模型在 DABStep 和 CoDA-Bench 上都优于未经过这一步的对照模型。",
-      "summary_source": "llm",
+      "summary": [
+        {
+          "heading": "Problem",
+          "text": "Data analysis agents must connect a question to a dataset, choose a computation and check the answer. Can they learn those connections before instruction tuning begins?"
+        },
+        {
+          "heading": "Approach",
+          "text": "The authors turn working analysis code and its data into short descriptions of tasks, procedures and checks. A second round of continual pretraining uses records of agents interacting with the same environments."
+        },
+        {
+          "heading": "Findings",
+          "text": "Both model sizes improved on DABStep and CoDA-Bench after subsequent supervised and reinforcement learning. The experiments leave open how best to split a fixed training budget between descriptions and interaction records."
+        }
+      ],
+      "summary_source": "full_text",
+      "affiliations": [
+        "Fudan University",
+        "Ant AI Security Lab"
+      ],
+      "page_count": 19,
       "date_kind": "announced",
       "revised": true
     },
@@ -72,8 +108,27 @@
         "cs.CL"
       ],
       "channel": "personal",
-      "summary": "DxSkill 让智能体在不改动模型权重的情况下，根据病例反馈修订可复用技能。在模拟诊断基准 MIMIC-CDM 上，仅做反思时，Qwen 学生模型的准确率从 77.5% 降至 28.2%。提供正确诊断后达到 86.9%，使用个性化教师反馈时达到 89.1%。",
-      "summary_source": "llm",
+      "summary": [
+        {
+          "heading": "Problem",
+          "text": "A clinical agent can retain a bad lesson from a past case. The study asks which kinds of feedback help an agent decide what to add to its library of diagnostic skills."
+        },
+        {
+          "heading": "Approach",
+          "text": "DxSkill revises written skills after each simulated encounter while keeping model weights fixed. The authors compare five feedback conditions, including unaided reflection, the correct diagnosis and personalized guidance from a stronger model."
+        },
+        {
+          "heading": "Findings",
+          "text": "On the retrospective benchmark, the Qwen agent scored 77.5% without skill learning, 28.2% with unaided reflection and 89.1% with personalized guidance. The evaluation covered four diseases and did not assess treatment quality."
+        }
+      ],
+      "summary_source": "full_text",
+      "affiliations": [
+        "The University of Texas at Austin",
+        "Microsoft",
+        "Georgia Institute of Technology"
+      ],
+      "page_count": 14,
       "date_kind": "announced",
       "revised": true
     },
@@ -100,8 +155,28 @@
         "cs.DC"
       ],
       "channel": "personal",
-      "summary": "同一任务的多条强化学习轨迹，有时会以不同的调用历史到达等价状态。ST-DAG 先验证工具执行结果和状态变化，再让满足条件的轨迹共享结果。作者在六个基准上报告，工具服务相对无缓存方案最高加速约 3.96 倍，强化学习奖励没有下降。",
-      "summary_source": "llm",
+      "summary": [
+        {
+          "heading": "Problem",
+          "text": "During reinforcement learning, several attempts at the same task can repeat expensive tool calls. Different sequences of actions may still leave the relevant parts of the environment in exactly the same state."
+        },
+        {
+          "heading": "Approach",
+          "text": "ST-DAG records the result of a tool call and its changes to state. It verifies the transition on an isolated copy, then lets other attempts reuse it when the required state matches."
+        },
+        {
+          "heading": "Findings",
+          "text": "The six workloads showed no observation mismatches. Gains were smaller for training as a whole. On the sampled Terminal-Bench tasks, mean training time was 0.91 times that of training without a cache."
+        }
+      ],
+      "summary_source": "full_text",
+      "affiliations": [
+        "Harbin Institute of Technology",
+        "Peng Cheng Laboratory",
+        "Suzhou Institute for Advanced Research",
+        "Meituan"
+      ],
+      "page_count": 9,
       "date_kind": "announced",
       "revised": true
     },
@@ -121,8 +196,25 @@
         "cs.LG"
       ],
       "channel": "personal",
-      "summary": "团队用脑部影像定位任务检验视觉语言模型是否真的利用了工具返回值。主实验中，强化学习放大了使用工具带来的收益，但另两次复现实验的提升更小。综合三次实验，没有明确证据表明模型对工具输出的依赖增加。",
-      "summary_source": "llm",
+      "summary": [
+        {
+          "heading": "Problem",
+          "text": "A model can gain more from access to tools after reinforcement learning for several reasons. One possibility is that its performance without tools has declined. How much does it actually use the returned information?"
+        },
+        {
+          "heading": "Approach",
+          "text": "A vision-language model localizes lesions on individual brain MRI slices. The author compares predictions made directly, with real image-analysis outputs, with fixed placeholders and with altered numerical outputs."
+        },
+        {
+          "heading": "Findings",
+          "text": "Only the main training run showed increased dependence on the returned information. Two replicate runs showed no such increase, leaving the average effect indistinguishable from zero. The experiment used a single model family and task."
+        }
+      ],
+      "summary_source": "full_text",
+      "affiliations": [
+        "University College London"
+      ],
+      "page_count": 32,
       "date_kind": "announced",
       "revised": true
     },
@@ -168,8 +260,26 @@
         "cs.AI"
       ],
       "channel": "personal",
-      "summary": "Nanbeige4.3-3B 采用循环 Transformer，非嵌入参数约 30 亿。训练团队在监督微调与强化学习之间加入同策略蒸馏，让教师对学生生成的交互轮次提供细粒度监督。作者报告，蒸馏本身带来收益，后续强化学习还能进一步提高表现。",
-      "summary_source": "llm",
+      "summary": [
+        {
+          "heading": "Problem",
+          "text": "Small language models struggle to sustain multi-step tasks. A teacher can demonstrate an ideal sequence, yet the student may take a different path and need guidance in unfamiliar states."
+        },
+        {
+          "heading": "Approach",
+          "text": "The authors train Nanbeige4.3-3B on its own continuations from selected points in longer tasks. A larger teacher supplies token-level guidance, with rewards giving extra weight to weak responses. This stage precedes reinforcement learning."
+        },
+        {
+          "heading": "Findings",
+          "text": "The report finds gains from distillation alone and after reinforcement learning. Across 41 benchmarks the compact model led the tested models in its size class on average. The teacher and student belong to the same family."
+        }
+      ],
+      "summary_source": "full_text",
+      "affiliations": [
+        "Nanbeige Lab",
+        "Boss Zhipin"
+      ],
+      "page_count": 17,
       "date_kind": "announced",
       "revised": true
     },
@@ -190,8 +300,28 @@
         "cs.AI"
       ],
       "channel": "personal",
-      "summary": "作者将智能体的信息传递过程拆成三个环节，分别检查模型是否决定授权、是否调用工具，以及实际传入的参数。通过每次只改变一个上下文字段，研究发现这三项表现彼此相关，单看任何一项都会漏掉部分隐私失误。",
-      "summary_source": "llm",
+      "summary": [
+        {
+          "heading": "Problem",
+          "text": "An agent may correctly judge whether sharing information is appropriate and still disclose it through a tool. The study asks how closely an agent’s privacy judgments predict its actions."
+        },
+        {
+          "heading": "Approach",
+          "text": "The researchers vary the context of an information request and measure three outcomes separately. They compare decision probabilities, agreement between a decision and the next action, and the contents of the tool input."
+        },
+        {
+          "heading": "Findings",
+          "text": "Across three models, even highly accurate decisions sometimes led to inappropriate disclosures. Training directly on actions produced uneven improvements. The results support testing what information actually reaches a tool alongside the agent’s stated decision."
+        }
+      ],
+      "summary_source": "full_text",
+      "affiliations": [
+        "Institute of Information Engineering, Chinese Academy of Sciences",
+        "University of Chinese Academy of Sciences",
+        "State Key Laboratory of Cyberspace Security Defense",
+        "Fordham University"
+      ],
+      "page_count": 20,
       "date_kind": "announced",
       "revised": true
     },
@@ -213,8 +343,25 @@
         "cs.RO"
       ],
       "channel": "explore",
-      "summary": "SPAR 将真实与模拟机器人轨迹转成可回放验证的多轮动作对话，串联持续预训练、多任务微调与强化学习。作者报告，视觉语言模型可以直接输出机器人控制目标，较小模型在多项操作基准上也能获得较高成功率。",
-      "summary_source": "llm",
+      "summary": [
+        {
+          "heading": "Problem",
+          "text": "Can a general vision-language model issue robot movements quickly enough for physical control while retaining the spatial reasoning it learned from images and language?"
+        },
+        {
+          "heading": "Approach",
+          "text": "SPAR represents robot motion as tokens. Training combines replay-checked trajectories, visual instruction tuning and reinforcement learning on multi-stage tasks. At deployment the model reuses computation shared across successive observations."
+        },
+        {
+          "heading": "Findings",
+          "text": "The authors report a 92.0 ms control cycle for single-arm tasks on one consumer GPU. Performance varied considerably by benchmark. The smaller model scored 99.55% on LIBERO-2000 in its direct mode and 12.27% on the full RoboDojo evaluation."
+        }
+      ],
+      "summary_source": "full_text",
+      "affiliations": [
+        "Meituan"
+      ],
+      "page_count": 38,
       "date_kind": "announced",
       "revised": true
     },
@@ -239,8 +386,26 @@
         "cs.RO"
       ],
       "channel": "explore",
-      "summary": "视觉规划模型训练时看到干净的特征，推理时却要不断使用自己已产生偏差的预测。Drift-JEPA 用经验池保存这种偏差，并估计漂移风险。作者报告，在不增加推理模块或更换规划器的情况下，六项导航与操作任务的规划成功率有所提高。",
-      "summary_source": "llm",
+      "summary": [
+        {
+          "heading": "Problem",
+          "text": "A visual world model trains on clean representations of observations. During planning it must repeatedly use its own imperfect predictions as inputs, allowing small errors to compound."
+        },
+        {
+          "heading": "Approach",
+          "text": "Drift-JEPA stores examples of errors that develop over several prediction steps. A risk estimator identifies the parts of a representation most likely to drift, and training teaches the predictor to recover from those errors."
+        },
+        {
+          "heading": "Findings",
+          "text": "The authors report better long-horizon predictions and planning success across six manipulation and navigation tasks. The risk estimator increases training memory requirements, but the extra components are removed before deployment."
+        }
+      ],
+      "summary_source": "full_text",
+      "affiliations": [
+        "The Hong Kong University of Science and Technology (Guangzhou)",
+        "Tsinghua University"
+      ],
+      "page_count": 8,
       "date_kind": "announced",
       "revised": true
     },
@@ -264,8 +429,28 @@
         "cs.RO"
       ],
       "channel": "explore",
-      "summary": "机器人在不同任务阶段看到的画面可能相同，下一步动作却不同。MemoryDP 将历史观察分成锚点记忆、工作记忆与情景记忆，结合检索结果和先前动作来预测下一步。作者用仿真和真实机器人实验检验了不同记忆结构的贡献。",
-      "summary_source": "llm",
+      "summary": [
+        {
+          "heading": "Problem",
+          "text": "A robot may see the same scene at different stages of a task. The right next move can depend on a cue that has disappeared or on how often an action has already been repeated."
+        },
+        {
+          "heading": "Approach",
+          "text": "MemoryDP combines anchor, working and episodic memories with a rolling record of previous actions. The diffusion policy uses this history as it generates the next action sequence. The authors also introduce tasks that isolate ambiguous observations."
+        },
+        {
+          "heading": "Findings",
+          "text": "The approach improved results in simulation and on physical robots. On Look and Press it completed 40% of trials while two comparison methods repeatedly pressed the same button without finishing. Counting remained difficult."
+        }
+      ],
+      "summary_source": "full_text",
+      "affiliations": [
+        "Fudan University",
+        "Shanghai Innovation Institute",
+        "TARS Robotics",
+        "Shanghai Jiao Tong University"
+      ],
+      "page_count": 8,
       "date_kind": "announced",
       "revised": true
     },
@@ -285,8 +470,25 @@
         "math-ph"
       ],
       "channel": "trending",
-      "summary": "作者从相交光锥上的约束出发，提出一种不预设背景的真空广义相对论量子化方案。他们进一步研究有限因果菱形中的引力子态，推导出熵界，并讨论黑洞熵及其对数修正。这些结论属于理论推导。",
-      "summary_source": "llm",
+      "summary": [
+        {
+          "heading": "Problem",
+          "text": "How much of a quantum theory of gravity can be derived from classical general relativity without starting from a fixed background geometry?"
+        },
+        {
+          "heading": "Approach",
+          "text": "The author solves the gravitational constraints on intersecting null cones, constructs a space of quantum states at fixed area and derives transition amplitudes from the reduced gravitational action."
+        },
+        {
+          "heading": "Findings",
+          "text": "The proposed construction recovers the semiclassical Einstein equations. The author argues that backreaction can keep amplitudes finite, while leaving open whether different quantizations that share the same classical limit predict the same measurement probabilities."
+        }
+      ],
+      "summary_source": "full_text",
+      "affiliations": [
+        "Leinweber Institute for Theoretical Physics, Stanford University"
+      ],
+      "page_count": 114,
       "date_kind": "published",
       "revised": true,
       "heat": "Hacker News 268 分 · 125 条评论",
@@ -311,8 +513,26 @@
         "cs.CR"
       ],
       "channel": "trending",
-      "summary": "团队研究住宅代理服务的用户知情情况。收到通知的 72 家教育机构中，有 47 家给出了回应。一些软件来自第三方捆绑或浏览器配置同步，说明“用户安装”并不一定代表用户了解并同意设备被使用。",
-      "summary_source": "llm",
+      "summary": [
+        {
+          "heading": "Problem",
+          "text": "Residential proxy services can route other people’s traffic through applications installed on personal devices. The study asks how widespread that participation is and how often device owners know about it."
+        },
+        {
+          "heading": "Approach",
+          "text": "The researchers studied 19 client applications from 17 providers. They combined a longitudinal study at a research and education network with feedback from institutions and device owners contacted during a notification campaign."
+        },
+        {
+          "heading": "Findings",
+          "text": "Participation varied with daily activity and the academic calendar. Some owners were unaware that installed software shared their connection. Limited follow-up and incomplete device attribution make the frequency of unknowing participation difficult to estimate."
+        }
+      ],
+      "summary_source": "full_text",
+      "affiliations": [
+        "University of Twente",
+        "SURF"
+      ],
+      "page_count": 17,
       "date_kind": "published",
       "revised": true,
       "heat": "Hacker News 195 分 · 123 条评论",
