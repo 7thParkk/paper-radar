@@ -36,7 +36,7 @@
         "Xiaoyuan Xie",
         "Lipeng Gao"
       ],
-      "abstract": "Paired vulnerability detection asks which of two highly similar code snippets is vulnerable andwhich ispatched.Existing detectors fail for three reasons:independent scoring causes label collapse on near-identical code, identical code bulk dilutes the few decisive lines, and knowledge retrieval often serves asalabel shortcut rather than directional evidence. We present Vul Delta, a difference-centric framework that formulates paired detection as joint role attribution. Vul Delta resolves these issues via one decision structure and two support-ing representations:a symmetric four-way hypothesis space for joint role attribution, a difference-centric profile (diff, bilateral behaviors, and shared context), and a two-layer knowledge graph for symmetric evidence retrieval. On the Prime Vul benchmark, Vul Delta achieves 84.60% pair accuracy: +12.9 pp over a single joint-prompt baseline (C1: 71.72%) and +64.4pp over retrieval-and debate-basedpaired detectors (Vul-RAGand Vul Trial: 20.23%each), at 6.7x token cost. Ablations confirm joint attribution as the dominant, sta-tistically significant gain. Error analysis reveals that 97.0% of remaining errors are direction reversals, pinpointing directional security semantics as the next frontier.",
+      "abstract": "Paired vulnerability detection asks which of two highly similar code snippets is vulnerable and which is patched. Existing detectors fail for three reasons: independent scoring causes label collapse on near-identical code, identical code bulk dilutes the few decisive lines, and knowledge retrieval often serves as a label shortcut rather than directional evidence. We present VulDelta, a difference-centric framework that formulates paired detection as joint role attribution. VulDelta resolves these issues via one decision structure and two supporting representations: a symmetric four-way hypothesis space for joint role attribution, a difference-centric profile (diff, bilateral behaviors, and shared context), and a two-layer knowledge graph for symmetric evidence retrieval. On the PrimeVul benchmark, VulDelta achieves 84.60% pair accuracy: +12.9 pp over a single joint-prompt baseline (C1: 71.72%) and +64.4 pp over retrieval- and debate-based paired detectors (Vul-RAG and VulTrial: 20.23% each), at 6.7× token cost. Ablations confirm joint attribution as the dominant, statistically significant gain. Error analysis reveals that 97.0% of remaining errors are direction reversals, pinpointing directional security semantics as the next frontier.",
       "url": "https://arxiv.org/abs/2612.23102",
       "pdf_url": "https://arxiv.org/pdf/2612.23102",
       "published": "2026-12-16",
@@ -46,11 +46,10 @@
       ],
       "channel": "personal",
       "affiliations": [
-        "the School of Software",
-        "the School of Cybersecurity",
-        "the College of Computing and Data Science",
-        "the State Key Laboratory for Novel Software Technology",
-        "the School of Computer Science"
+        "Northwestern Polytechnical University",
+        "Nanyang Technological University",
+        "Nanjing University",
+        "Wuhan University"
       ],
       "page_count": 13,
       "date_kind": "announced"
