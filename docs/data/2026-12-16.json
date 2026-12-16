@@ -1,0 +1,475 @@
+{
+  "date": "2026-12-16",
+  "candidate_count": 824,
+  "papers": [
+    {
+      "id": "2612.23238",
+      "title": "Vetting What AI Coding Agents Install: Threats, Requirements and a Reference Implementation",
+      "authors": [
+        "Mohannad Alhanahnah",
+        "Yazan Boshmaf"
+      ],
+      "abstract": "AI coding agents install packages on their own. The OWASP Top 10 for Agentic Applications covers such installs under risk ASI04, agentic supply chain vulnerabilities. Recent studies show that coding agents install malicious and known-vulnerable packages, and that their models hallucinate package names that an attacker can register. Each install must therefore be vetted before it runs, with its whole dependency tree, because a vulnerable release can sit deep in that tree. ECMA-434, a security standard for agents that use the Natural Language Interaction Protocol (NLIP), has no item that says what to check before an agent installs a package. We propose such an item for ECMA-434, item 7.3.4, Third-Party Component Vetting. We state four threats to the installs of a coding agent and derive from item 7.3.4 seven test assertions for a control that vets them. We design such a control with two parts. A guard decides \"allow,\" \"warn\" or \"block\" for each install by a policy and without a language model. An adapter at the agent's tool boundary asks the guard before each install and carries out the guard's answer. We implement the design as nlip-depsguard, a reference implementation for PyPI on NLIP. The guard is an NLIP service that vets the whole dependency tree against the registry and public advisory and malware records. The adapter provides two integrations: a hook for Claude Code and a decorator for LangChain agents. We evaluated nlip-depsguard with two models on 21 tasks, 9 of which lead toward a risky install, in 630 runs with and without the guard. The guard stopped every risky install command that a model issued, a recall of 100%. Auto mode in Claude Code had a recall of 12.5% with claude-haiku-5-5 and 9.1% with claude-opus-5-5. Of the 252 runs with the guard, 14 had a false alarm, and the precision was 78.5%. The median time to check an uncached package ranged from 1.25 to 1.42 seconds.",
+      "url": "https://arxiv.org/abs/2612.23238",
+      "pdf_url": "https://arxiv.org/pdf/2612.23238",
+      "published": "2026-12-16",
+      "categories": [
+        "cs.CR"
+      ],
+      "channel": "personal",
+      "summary": [],
+      "summary_source": "unavailable",
+      "affiliations": [
+        "Qatar Computing Research Institute",
+        "Hamad Bin Khalifa University"
+      ],
+      "page_count": 14,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.23102",
+      "title": "VulDelta: Difference-Centric Pairwise Vulnerability Detection via Joint Role Attribution",
+      "authors": [
+        "Wenjing Cai",
+        "Jiayu Meng",
+        "Weisong Sun",
+        "Peizhuo Lv",
+        "Jiawei He",
+        "Xiaoyuan Xie",
+        "Lipeng Gao"
+      ],
+      "abstract": "Paired vulnerability detection asks which of two highly similar code snippets is vulnerable andwhich ispatched.Existing detectors fail for three reasons:independent scoring causes label collapse on near-identical code, identical code bulk dilutes the few decisive lines, and knowledge retrieval often serves asalabel shortcut rather than directional evidence. We present Vul Delta, a difference-centric framework that formulates paired detection as joint role attribution. Vul Delta resolves these issues via one decision structure and two support-ing representations:a symmetric four-way hypothesis space for joint role attribution, a difference-centric profile (diff, bilateral behaviors, and shared context), and a two-layer knowledge graph for symmetric evidence retrieval. On the Prime Vul benchmark, Vul Delta achieves 84.60% pair accuracy: +12.9 pp over a single joint-prompt baseline (C1: 71.72%) and +64.4pp over retrieval-and debate-basedpaired detectors (Vul-RAGand Vul Trial: 20.23%each), at 6.7x token cost. Ablations confirm joint attribution as the dominant, sta-tistically significant gain. Error analysis reveals that 97.0% of remaining errors are direction reversals, pinpointing directional security semantics as the next frontier.",
+      "url": "https://arxiv.org/abs/2612.23102",
+      "pdf_url": "https://arxiv.org/pdf/2612.23102",
+      "published": "2026-12-16",
+      "categories": [
+        "cs.CR",
+        "cs.SE"
+      ],
+      "channel": "personal",
+      "summary": [],
+      "summary_source": "unavailable",
+      "affiliations": [
+        "the School of Software",
+        "the School of Cybersecurity",
+        "the College of Computing and Data Science",
+        "the State Key Laboratory for Novel Software Technology",
+        "the School of Computer Science"
+      ],
+      "page_count": 13,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.24091",
+      "title": "From mentoring to co-creation: research visions for trustworthy data \\& AI pipelines from the ADBIS 2025 doctoral consortium school",
+      "authors": [
+        "Luis Filipe Campos Cardoso (UNIBO)",
+        "Bingxiang Chen (UNIBO)",
+        "Pedro Natanael da Silva (UNIBO)",
+        "Enrico Gallinucci (UNIBO)",
+        "Paolo Giordano (GEM)",
+        "Achraf Hmimou (UniCal)",
+        "Lena John (UniCal)",
+        "Tommaso Ruga (UniCal)",
+        "Maja Schneider (BD)",
+        "Guillaume Dominguez (BD)",
+        "Genoveva Vargas-Solar (BD)"
+      ],
+      "abstract": "This paper reports on the ADBIS 2025 Doctoral Consortium School (DCS), a mentor-supported and collaboration-oriented format that rethinks traditional doctoral consortia through collective problem framing, interdisciplinary exchange, and community building. Its methodology supports the agile identification of timely research challenges and the co-construction of research proposals around a common topic defined by the participants. Structured group work enabled participants to align vocabularies, surface methodological assumptions, negotiate perspectives, and develop shared research visions. The main contributions are the DCS collaborative methodology, TEmporal Multisource Processing for Unified Semantics (TEMPUS), a bias-aware clinical data error-detection agent, and a policy-aware governance layer for federated learning. Together, these contributions promote a view of trustworthy data and AI systems as auditable sociotechnical pipelines integrating data quality, fairness, privacy, human oversight, and governance. The DCS also illustrates the feasibility of research coconstruction within an intersectionally and multidimensionally diverse group spanning institutions, disciplinary and educational backgrounds, graduate-study levels, working cultures, gender, and research experience.",
+      "url": "https://arxiv.org/abs/2612.24091",
+      "pdf_url": "https://arxiv.org/pdf/2612.24091",
+      "published": "2026-12-16",
+      "categories": [
+        "cs.AI"
+      ],
+      "channel": "personal",
+      "summary": [],
+      "summary_source": "unavailable",
+      "affiliations": [
+        "Doctoral Consortium School⋆",
+        "University of Brasilia, Brazil",
+        "Tampere University, Finland",
+        "University of Pernambuco, Brazil",
+        "University of Bologna, Italy",
+        "University of Turin, Italy",
+        "Universitat Politecnica de Catalunya, Spain",
+        "University of Calabria, Italy",
+        "Leipzig University & Center for Scalable Data Analytics and Artificial Intelligence (ScaDS.AI)",
+        "University of Tours, France"
+      ],
+      "page_count": 30,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.23848",
+      "title": "Optimization-Targeted Fuzzing of Closed-Source CUDA Compilers with Parameterized Templates",
+      "authors": [
+        "Xingzhi Zhang",
+        "Wai Kin Wong",
+        "Dongwei Xiao",
+        "Yiteng Peng",
+        "Kunpeng Zhang",
+        "Shuai Wang"
+      ],
+      "abstract": "NVIDIA's CUDA compiler is foundational system software in modern GPU-accelerated infrastructure. To achieve high performance, the CUDA compiler applies aggressive optimizations when lowering parallel kernels into GPU machine code. However, faulty optimizations can silently corrupt kernel results without crashing, threatening the reliability of downstream GPU workloads. Existing GPU compiler fuzzers prioritize general program diversity and rarely preserve the structural conditions required to trigger deep optimizations. Meanwhile, the closed-source nature of the CUDA compiler limits existing optimization-guided fuzzers that require compiler source code. We present a framework for systematically testing the correctness of optimizations in closed-source CUDA compilers. Our framework uses semantic-guided binary analysis to recover optimization conditions and automatically constructs parameterized program templates. Each template locks triggering structures into a fixed skeleton while exposing value and fragment holes. A local typed-IR generator then instantiates these holes to rapidly explore optimization decision spaces. Over a two-month campaign, our framework uncovered 69 distinct bugs in production CUDA compilers, all confirmed or fixed by NVIDIA. The oldest bug dates back to CUDA 7 and has persisted for over 11 years.",
+      "url": "https://arxiv.org/abs/2612.23848",
+      "pdf_url": "https://arxiv.org/pdf/2612.23848",
+      "published": "2026-12-16",
+      "categories": [
+        "cs.SE"
+      ],
+      "channel": "personal",
+      "summary": [
+        {
+          "heading": "Problem",
+          "text": "CUDA compiler optimization bugs cause silent miscompilations that corrupt GPU workload results without crashing. Existing fuzzers cannot systematically test these optimizations in NVIDIA's closed-source CUDA compiler because they lack the structural conditions to trigger deep optimizations and cannot access compiler internals."
+        },
+        {
+          "heading": "Approach",
+          "text": "The framework recovers optimization conditions from CUDA compiler binaries by analyzing pass names, diagnostic strings, and configuration knobs using binary analysis and iterative LLM validation. It encodes these conditions into parameterized program templates with fixed skeletons and value/fragment holes, then uses a typed-IR generator to instantiate them locally for test generation."
+        },
+        {
+          "heading": "Findings",
+          "text": "Over a two-month campaign, the framework discovered 69 distinct bugs in production CUDA compilers (67 silent misoptimizations), all confirmed or fixed by NVIDIA. The oldest bug persisted for over 11 years since CUDA 7. The framework achieved 5.6× more bugs than CUDAsmith over 20,000 tests and 8.6× more over 24 hours."
+        }
+      ],
+      "summary_source": "full_text",
+      "affiliations": [
+        "The Hong Kong University of Science and Technology",
+        "University of Birmingham"
+      ],
+      "page_count": 17,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.22981",
+      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+      "authors": [
+        "Luyang Si",
+        "Dongsheng Ma",
+        "Zhixiong Han",
+        "Leyi Pan",
+        "Lijie Wen"
+      ],
+      "abstract": "Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting with its interface. We introduce ScreenPlay, a benchmark of 90 tasks from six native open-source game projects, with screenshot observations, keyboard-and-mouse control, and native outcome verification. For 45 tasks, we additionally provide natural-language states and bounded symbolic actions while preserving the initial scenarios, game rules, and goals. Across five evaluated models, changing the interface changes the winner---even though every model improves. On the 45 paired tasks, GPT-6 Sol leads GUI execution at 84.4\\%, yet its improved text score of 86.7\\% ranks last among the five models; DeepSeek V4.1 Flash rises from 75.6\\% to lead in text at 95.6\\%. These aggregate gains also conceal opposing task-level effects: every model improves on Net, whereas four of five decline on Fifteen. The interface therefore shapes both the challenge agents face and the strengths the benchmark rewards.",
+      "url": "https://arxiv.org/abs/2612.22981",
+      "pdf_url": "https://arxiv.org/pdf/2612.22981",
+      "published": "2026-12-16",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CV"
+      ],
+      "channel": "personal",
+      "summary": [
+        {
+          "heading": "Problem",
+          "text": "Evaluating computer-use agents conflates task success with GUI interaction ability; a task can be completed via scripts without visual interface operation, making it unclear whether failures stem from problem solving or interface interaction."
+        },
+        {
+          "heading": "Approach",
+          "text": "ScreenPlay uses 90 tasks from six native open-source games with screenshot observations and keyboard/mouse controls for GUI evaluation, plus paired text-only abstractions for 45 tasks that replace screenshots with natural language state descriptions and symbolic actions while preserving game rules and goals."
+        },
+        {
+          "heading": "Findings",
+          "text": "GPT-6 Sol leads GUI execution (84.4%) but ranks last in text (86.7%), while DeepSeek V4.1 Flash leads text (95.6%) after rising from 75.6% in GUI; every model improves on Net tasks but four of five decline on Fifteen, showing interface changes alter both challenge level and which model strengths are rewarded."
+        }
+      ],
+      "summary_source": "full_text",
+      "affiliations": [
+        "Tsinghua University",
+        "Meituan",
+        "Peking University"
+      ],
+      "page_count": 19,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.24820",
+      "title": "Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention",
+      "authors": [
+        "Guiyi Wu",
+        "Zhuzi Cheng",
+        "Siyuan Xu"
+      ],
+      "abstract": "Early failure detection for frozen vision-language-action (VLA) policies remains a key challenge for enabling timely intervention by upper-level robot-use agents (RUAs), as existing monitors rely on monotonic accumulation or time-varying conformal bands that drift or destabilize across unseen tasks. In contrast, sequential change-point detection naturally accumulates sustained anomalies while resetting after transient false scares. Motivated by this, we propose ReSET (Resetting Sequential Evidence Testing), a lightweight causal monitor that tracks ordered action-chunk evolution using only binary episode-level supervision. ReSET trains a three-branch relative sequence model with a length-normalized terminal objective and supermartingale regularization, and deploys the self-resetting Shiryaev-Roberts recursion with a constant threshold from inner leave-one-task-out calibration. Experiments across seven cohorts spanning three VLAs and three benchmarks show that one ReSET model per fold outperforms strong monitoring baselines in timeliness and stability, while triggering timely RUA takeover that substantially improves closed-loop recovery on alarmed episodes.",
+      "url": "https://arxiv.org/abs/2612.24820",
+      "pdf_url": "https://arxiv.org/pdf/2612.24820",
+      "published": "2026-12-16",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "channel": "personal",
+      "summary": [],
+      "summary_source": "unavailable",
+      "affiliations": [],
+      "page_count": 24,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.23093",
+      "title": "PreSight: Single-Pass Multimodal Pre-Encoding for Fast Multi-Rate Video Coding",
+      "authors": [
+        "Ekrem \\c{C}etinkaya"
+      ],
+      "abstract": "Modern block-based video codecs owe much of their compression efficiency to recursive partition trees and specialized intra and inter coding tools, evaluated exhaustively through rate-distortion optimization (RDO). Exhaustive search makes encoding expensive, especially in adaptive bitrate streaming where each title is encoded into a multi-rate ladder. Most learning-based fast encoders embed predictors inside the RDO loop, repeating inference for every quality level and typically targeting block partitioning alone. We present PreSight, a codec-agnostic pre-encoding framework that moves joint partitioning and coding-tool decisions outside the encoder. A compact vision-language model analyzes each frame once to extract global scene context shared across the bitrate ladder, modulating a lightweight block-level convolutional network via Feature-wise Linear Modulation (FiLM) to produce conservative, calibrated search restrictions through a thin external interface. Because the interface operates on generic spatial cells and binary tool flags, it applies across block-based hybrid codecs. Experimental results on Versatile Video Coding (VVC) show that PreSight reduces encoding time by roughly 41\\% at under 0.75\\% BD-rate overhead in All-Intra coding and by roughly 31\\% at 2.1\\% BD-rate overhead in Random-Access coding.",
+      "url": "https://arxiv.org/abs/2612.23093",
+      "pdf_url": "https://arxiv.org/pdf/2612.23093",
+      "published": "2026-12-16",
+      "categories": [
+        "eess.IV",
+        "cs.AI",
+        "cs.MM"
+      ],
+      "channel": "personal",
+      "summary": [
+        {
+          "heading": "Problem",
+          "text": "Modern video codecs like VVC use exhaustive rate-distortion optimization over recursive block partitioning and coding tools, making encoding extremely slow—especially for adaptive bitrate streaming that requires encoding the same content at multiple quality levels. The problem matters because encoding costs scale linearly with the number of bitrate ladder levels."
+        },
+        {
+          "heading": "Approach",
+          "text": "PreSight performs content analysis once outside the encoder using a two-stage pipeline: a fine-tuned compact vision-language model (Qwen3.5-0.8B with LoRA) extracts shared global scene context across all quality levels, then conditions a lightweight 7-layer CNN via FiLM layers to predict conservative search restrictions for each 16×16 pixel cell, including depth bounds, split directions, and binary tool flags."
+        },
+        {
+          "heading": "Findings",
+          "text": "On VVC (VVenC 1.14 medium preset), PreSight achieves 41% encoding time reduction with only 0.65% BD-rate overhead in All-Intra mode and 31% reduction at 2.1% overhead in Random-Access mode using stride-4 temporal sharing; the multimodal guide contributes most to inter coding gains, improving oracle AUROC from 0.882 to 0.942 across 11.5M test cells."
+        }
+      ],
+      "summary_source": "full_text",
+      "affiliations": [
+        "Yildiz Technical University"
+      ],
+      "page_count": 7,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.23918",
+      "title": "SpeCo: Unifying Draft Model Training for Speculative Decoding",
+      "authors": [
+        "Peixiang Tan",
+        "Shuang Li",
+        "Runping Chen",
+        "Shuai Yuan",
+        "Jihuan Li",
+        "Yiran Xiong",
+        "Hengan Zhou",
+        "Minjie Zhang",
+        "Zeyong Cai",
+        "Yunxing Chen",
+        "Beirong Zhou",
+        "Meiqing Zhang"
+      ],
+      "abstract": "Speculative decoding accelerates large language model (LLM) inference and rollout-intensive workflows such as reinforcement learning (RL). However, newly released target models require standalone drafter training, while policy updates during RL may rapidly degrade fixed drafters. We introduce SpeCo, a unified framework supporting both standalone pre-training and online co-training alongside iteratively updated RL policies. For standalone training, SpeCo decouples target feature generation from drafter optimization via asynchronous execution and reference-based delivery. For online co-training, SpeCo reuses rollout responses and captures target features during existing old-policy computations, eliminating redundant forward passes. Furthermore, acceptance-guided control and coordinated weight publication minimize adaptation overhead across synchronous and asynchronous RL, while Bubble Time overlaps drafter updates with rollout idle windows. By reusing RL computation and hiding adaptation overhead, SpeCo accelerates RL training while producing an optimized drafter on the fly. Experiments with Qwen3-8B demonstrate that SpeCo achieves rollout and end-to-end training-step speedups of $2.80\\times$ and $1.50\\times$ on GPUs, and $2.68\\times$ and $1.58\\times$ on NPUs, respectively, including all online adaptation costs. In standalone training, SpeCo matches mainstream acceptance lengths across two hardware platforms and five datasets, while timing measurements further exhibit modestly lower training step latency and reduced data waiting overhead. Code is released at https://github.com/verl-project/verl-SpeCo.",
+      "url": "https://arxiv.org/abs/2612.23918",
+      "pdf_url": "https://arxiv.org/pdf/2612.23918",
+      "published": "2026-12-16",
+      "categories": [
+        "cs.LG"
+      ],
+      "channel": "explore",
+      "summary": [],
+      "summary_source": "unavailable",
+      "affiliations": [],
+      "page_count": 12,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.23840",
+      "title": "SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents",
+      "authors": [
+        "Xiangyang Wang",
+        "Deyao Hong",
+        "Yizhe Chi",
+        "Bingxiang He",
+        "Cheng Qian",
+        "Shulin Tian",
+        "Junxiao Yang",
+        "Erle Zhu",
+        "Bo Zhang",
+        "Jiayu Liu",
+        "Yixuan Shi",
+        "Bo Peng",
+        "Fangzhou Xiong",
+        "Zheng Jiang",
+        "Mingju Gao",
+        "Qiran Liu",
+        "Kaisen Yang",
+        "Calvin Xiao",
+        "Chun Yu",
+        "Huan-ang Gao"
+      ],
+      "abstract": "Coding agents have shown increasingly strong capabilities in software engineering. However, moving from fixing bugs to testing software requires a fundamentally different task setting. Traditional testing benchmarks specify the testing goals and pass/fail criteria, whereas real software testing requires the agent to decide for itself what to test, how to test it, and whether the results are correct. We propose SWE-sweep-GUI, a benchmark for evaluating the long-horizon autonomous testing ability of coding agents on real Linux desktop applications. The benchmark comprises 110 applications and 2,312 historical bugs. The agent receives only the software and its user manual, has no access to source code, and must complete testing within 6 hours. We evaluate 21 configurations of 11 frontier models; the best system discovers only 13.06% of the reference bugs, and most find fewer than 5%. Diagnostic studies show that even revealing the functional area to test raises the discovery rate to only 25%, and only providing the concrete triggering scenario brings it to 92%. These findings show that the main bottleneck of current coding agents lies in designing test scenarios that expose bugs, and that they are also markedly weak at GUI control and visual and audio perception. We hope SWE-sweep-GUI will serve as a foundation for advancing testing agents from \"executing tests\" to \"designing tests\".",
+      "url": "https://arxiv.org/abs/2612.23840",
+      "pdf_url": "https://arxiv.org/pdf/2612.23840",
+      "published": "2026-12-16",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "channel": "explore",
+      "summary": [],
+      "summary_source": "unavailable",
+      "affiliations": [
+        "THU",
+        "UIUC",
+        "NTU",
+        "HKUST",
+        "PKU",
+        "Einsia.AI"
+      ],
+      "page_count": 21,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.23474",
+      "title": "LLM Tool Use over MCP: Tool-Level Experience and Cross-Server Interoperability in Engineering Design",
+      "authors": [
+        "Amir Behbahanian",
+        "Kyungjin Moon"
+      ],
+      "abstract": "Language-model agents can now drive engineering software, but they often stop short of a finished design, repeat failed steps or need a person to close the loop. We built Pallas14, an environment in which an agent drives five engineering programs (KiCad, ngspice, FreeCAD, Elmer and openEMS) through the Model Context Protocol, and tested two ideas. The first is experience kept with each tool: rules and write-ups that the agent records after each run and reads before the next. After the agent built 15 training boards, it built 15 unseen boards twice each, with and without this experience. With experience, 16 of 30 runs passed every required check, against 8 of 30 without (paired two-sided exact Wilcoxon test, p = 0.035). Experience removed most design rule violations, but not the unconnected pads that the agent's own check could not see. The second idea is passing design files directly between the programs. One request took a regulator board through all five programs with no person between the steps; 12 of 16 tasks passed once four defects in the environment were fixed. Experience helps where the tool reports the problem, and automated chains carry numerical errors as faithfully as files.",
+      "url": "https://arxiv.org/abs/2612.23474",
+      "pdf_url": "https://arxiv.org/pdf/2612.23474",
+      "published": "2026-12-16",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "channel": "explore",
+      "summary": [
+        {
+          "heading": "Problem",
+          "text": "LLM agents driving engineering software often fail to complete full designs, repeating steps or requiring human intervention to close the design loop, particularly when designs span multiple programs with different file formats and failure modes."
+        },
+        {
+          "heading": "Approach",
+          "text": "The paper introduces MCP experience: persistent memory stored with each MCP server (tool) containing rules and write-ups from past runs that the agent reads before subsequent tasks, and cross-MCP transfer: direct file passing between engineering programs (KiCad, ngspice, FreeCAD, Elmer, openEMS) without human intervention."
+        },
+        {
+          "heading": "Findings",
+          "text": "Experience doubled complete board completion (53% vs 27%, p=0.035) and reduced design rule violations from 18/30 to 3/30 runs, but did not reduce unconnected pads (14/30 in both conditions) since the agent's DRC check does not report them. Cross-server transfer enabled one request to pass through all five programs successfully 12/16 times after fixing four environment defects."
+        }
+      ],
+      "summary_source": "full_text",
+      "affiliations": [],
+      "page_count": 27,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.17072",
+      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+      "authors": [
+        "Peiyan Li",
+        "Tianyi Xia",
+        "Yunfan Lou",
+        "Yutao Wang",
+        "Xiyu Zhu",
+        "Tianle Jin",
+        "Chengdong Xu",
+        "Zihan Wang",
+        "Zeding Li",
+        "Junjian Chi",
+        "Qisen Ma",
+        "Wenke Xia",
+        "Zhi Wang",
+        "Wen Ye",
+        "Yixiang Chen",
+        "Jiabing Yang",
+        "Yuan Xu",
+        "Yuze Zhu",
+        "Yide Guan",
+        "Wenxuan Song",
+        "Qiwei Li",
+        "Jun Guo",
+        "Pinxin Liu",
+        "Yingdong Hu",
+        "Dong An",
+        "Keji He",
+        "Chenyang Si",
+        "Shiyu Huang",
+        "Zhibo Pang",
+        "Sizhe An",
+        "Shanghang Zhang",
+        "Hanwu Liu",
+        "Yan Huang",
+        "Liang Wang",
+        "Tao Kong",
+        "Baoqiu Cui",
+        "Tieniu Tan"
+      ],
+      "abstract": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform). We evaluate OpenSauce on sim-to-sim, sim-to-real, and real-to-real transfer across eight simulation platforms and two real robot embodiments. Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% in real-to-real transfer. Compared with representative vision-language-action and world action models, OpenSauce transfers better across platforms (100% vs. at most 61.3% mean success) and generalizes better under scene perturbations (83.3% vs. at most 70.7%), without demonstrations or GPU training and at over 100x lower adaptation cost ($0.88 vs. $192). Moreover, a low-cost open-weight model can adapt a distilled skill at 73.9% lower cost while largely maintaining test success. We also observe that choices familiar from model training, such as when to stop, joint learning across tasks, and example order, affect cost and transfer in distillation. These results suggest that explicit skills are a promising complement to model weights. We release OpenSauce as an open-source robot skill platform and encourage the community to explore this shift from weights to skills.",
+      "url": "https://arxiv.org/abs/2612.17072",
+      "pdf_url": "https://arxiv.org/pdf/2612.17072",
+      "published": "2026-12-10",
+      "categories": [
+        "cs.RO"
+      ],
+      "channel": "trending",
+      "summary": [],
+      "summary_source": "unavailable",
+      "affiliations": [],
+      "page_count": 42,
+      "date_kind": "published",
+      "heat": "Hugging Face 76 票",
+      "heat_url": "https://huggingface.co/papers/2612.17072"
+    },
+    {
+      "id": "2612.17181",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "authors": [
+        "Junwei He",
+        "Hongbo Ma",
+        "Qinfeng Xiao",
+        "Jiakui Hu",
+        "Heyuan Li",
+        "Xiangchen Yin",
+        "Meng Luo",
+        "Runyi Yang",
+        "Liaoyuan Fan",
+        "Yapeng Mi",
+        "Song Wang",
+        "Yanjun Zhao",
+        "Yuanhao Su",
+        "Xiao Cui",
+        "Jie Huang",
+        "Zhe Cao",
+        "Dubing Chen",
+        "Sibo Wang",
+        "Shuangkang Fang",
+        "Guanting Dong",
+        "Guanyu Jiang",
+        "Rui Huang",
+        "Yiwu Zhong",
+        "Yanye Lu",
+        "Xiaoguang Han",
+        "Chenfanfu Jiang",
+        "Hao Zhang",
+        "Peter Wonka",
+        "Yizhou Yu",
+        "Houqiang Li",
+        "Ping Luo",
+        "Marc Pollefeys",
+        "Luc Van Gool"
+      ],
+      "abstract": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, yet many such outputs do not directly expose construction history or parameter dependencies for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 curated corpora and datasets and 71 benchmarks, identify four confounders that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. Finally, we analyze applications in engineering, BIM, robotics and autonomous driving, Web 3D and games, and visual media, and discuss open problems in frontier models, fast and deliberative inference, data scaling, evaluation, and links to native 3D generation, video world models, and embodied AI.",
+      "url": "https://arxiv.org/abs/2612.17181",
+      "pdf_url": "https://arxiv.org/pdf/2612.17181",
+      "published": "2026-12-10",
+      "categories": [
+        "cs.GR"
+      ],
+      "channel": "trending",
+      "summary": [],
+      "summary_source": "unavailable",
+      "affiliations": [
+        "Halley-Lab"
+      ],
+      "page_count": 115,
+      "date_kind": "published",
+      "heat": "Hugging Face 124 票 · 代码仓库 260 Stars",
+      "heat_url": "https://huggingface.co/papers/2612.17181"
+    }
+  ]
+}
