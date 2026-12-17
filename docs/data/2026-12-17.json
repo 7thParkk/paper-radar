@@ -1,0 +1,323 @@
+{
+  "date": "2026-12-17",
+  "candidate_count": 788,
+  "papers": [
+    {
+      "id": "2612.23195",
+      "title": "Evidence-Bound Is Not Evidence-Sufficient: Quote-Gated Findings and In-Code Scope Enforcement in an LLM Security-Testing Agent",
+      "authors": [
+        "Juhani Merilehto"
+      ],
+      "abstract": "Agents built on large language models (LLMs) now run security tools against live systems. Their safeguards usually live in the prompt, so the model is trusted to stay in scope and to report only what it observed. We evaluate the opposite design in ARTEX Lite, an open-source agent that enforces both properties in code: every connection passes a deny-by-default scope gate, and a finding is accepted only if each quote it cites occurs verbatim in a stored response. Across 29 runs (29.2M tokens) with two GLM models against OWASP Juice Shop, the VAmPI vulnerable API and a hardened VAmPI control, we adjudicated all 230 accepted findings by hand against their stored evidence. The quote gate works as designed: it rejected 14 of 269 report attempts (fabricated or misremembered quotes), and the agent re-cited correctly in 12 of those. Yet 18 accepted findings (7.8%) are not supported by the evidence they cite, even though every quote is genuine. In 16 of the 18 the claim concerns authentication or authorization, and in 15 the missing piece is a control request, for example an \"alg=none token accepted\" on an endpoint that requires no token at all. In engagement mode, all 26 state-changing requests were approved by the operator first, and no out-of-scope host was contacted. Content the agent does not fetch from the target, from third-party programs or created inside the browser, was the weak seam for both guarantees: 7 of 23 egress tricks reached an out-of-scope canary by switching off the enforced proxy, and echo, curl -w or a page's blob: fetch could launder chosen text past the quote gate. We closed all three paths. Applied to all 230 findings, strict differential-evidence rules catch 16 of the 18 unsupported ones but would send 24 true findings back for more evidence; verbatim grounding is a first layer only.",
+      "url": "https://arxiv.org/abs/2612.23195",
+      "pdf_url": "https://arxiv.org/pdf/2612.23195",
+      "published": "2026-12-16",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Oulu University of Applied Sciences, Smart Automation and Robotics",
+        "University of Turku, Faculty of Technology"
+      ],
+      "page_count": 14,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.22975",
+      "title": "Retry Safety in LLM Agents: Do Models Use or Misuse Idempotency Keys and Record Lookups?",
+      "authors": [
+        "Boao Dong"
+      ],
+      "abstract": "When a side-effecting tool call fails with an unknown outcome, a blind retry can duplicate the effect, while never retrying leaves the work undone. We ask whether LLM agents use three levers an API can offer: a lookup that shows whether the operation happened, an optional idempotency key, and the error message. SafeRetry-Bench pairs fault and control variants of 30 tasks over three backend semantics, and varies whether the lookup shows the record itself or only an aggregate such as a count. Across 6,840 runs of six agent configurations, agents with a record lookup rarely duplicated (0-7% of fault runs with a vague error and no key). With only an aggregate, every agent got worse: some resent (up to 70% unsafe), others stopped (up to 82%), and 95% of the runs that duplicated ended with a success report. The other two levers did not close this gap: error messages traded duplicates for stops, and in exploratory analysis the key helped only agents that sent it with the first write, while three of five models mostly added it only on the retry, where it cannot deduplicate. On the agent side, a two-sentence instruction to read the state before writing raised completion by 32-65 pp, but four of six agents still completed 23-28 pp less often than with a record lookup. Retry safety thus depends on two layers, what the API exposes and what the agent does; on our tasks the record lookup was the more reliable layer for most agents, because it does not depend on the agent anticipating a failure.",
+      "url": "https://arxiv.org/abs/2612.22975",
+      "pdf_url": "https://arxiv.org/pdf/2612.22975",
+      "published": "2026-12-16",
+      "categories": [
+        "cs.DC",
+        "cs.CL"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Cornell University"
+      ],
+      "page_count": 31,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.24445",
+      "title": "Akvan: An AI Worm with no Off Switch --- and No Clear Way to Find One",
+      "authors": [
+        "Yoel Rodrigues",
+        "Nikhilesh Singh",
+        "Alessandro Pegoraro",
+        "Marco Arazzi",
+        "Mohammadreza Rostami",
+        "Vasisht Duddu",
+        "Gianluca Lax",
+        "Lichao Wu",
+        "Alexandra Dmitrienko",
+        "Antonino Nocera",
+        "Ahmad-Reza Sadeghi",
+        "Phillip Rieger"
+      ],
+      "abstract": "As LLMs become more capable and autonomous, cyber threats are evolving beyond human-assisted attacks to autonomous sandbox escapes, real-world compromises, and even self-replicating LLM-powered worms. Research on such worms is still in its infancy, and existing attack demonstrations reveal structural dependencies that are believed to provide security, including the ability to terminate uncontrolled agents (kill switch), centralized inference infrastructure, powerful computing resources, and constrained exploitation capabilities. In this work, we introduce Akvan, an LLM-based worm that eliminates these dependencies to demonstrate that they should not be relied upon. In particular, Akvan is (i) distributed across many low-cost IoT devices, ensuring that no single device is indispensable; (ii) fault-tolerant, continuing to operate even after large fractions of its infected population are removed; (iii) self-improving, generating new exploits when vulnerabilities are patched or new detection rules are deployed, with inherited strategies improving effectiveness across generations; and (iv) scalable, as the LLM generates an exploit script only once per device type, allowing subsequent infections to proceed without further inference. We implement and evaluate a controlled prototype of Akvan in an isolated testbed and show that none of the traditional worm containment strategies can eliminate the threat in practice. As long as some devices remain unprotected, Akvan uses their compute to develop exploits and bypass containment autonomously. Finally, we outline directions for partial mitigation without a targetable endpoint. This work demonstrates that autonomous malware beyond human control is feasible today and that countermeasures are urgently needed.",
+      "url": "https://arxiv.org/abs/2612.24445",
+      "pdf_url": "https://arxiv.org/pdf/2612.24445",
+      "published": "2026-12-16",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Technical University of Darmstadt",
+        "University of Pavia",
+        "Vector Institute",
+        "Mediterranea University of Reggio Calabria",
+        "University of Bristol",
+        "University of Duisburg-Essen",
+        "Graz University of Technology"
+      ],
+      "page_count": 22,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.21445",
+      "title": "Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp",
+      "authors": [
+        "Aravindan Ilango",
+        "Miriam Pena",
+        "Iurii Chuiko",
+        "Hanlong Zheng",
+        "Mike McCall",
+        "Aparup Banerjee",
+        "Syamla Bandla"
+      ],
+      "abstract": "Operating large-scale online services is costly and knowledge-intensive: failures cascade along service dependencies and across regions, often surfacing far from their cause, and diagnosing them requires correlating metrics, logs, and continuous code and configuration changes across fragmented tools. Large language model (LLM) agents that interleave reasoning with tool calls suit this iterative, evidence-driven diagnosis. Yet, although coding agents are widely adopted and studied, operations agents remain harder to deploy: they act on live production systems and lack readily available ground truth. This paper presents WaOps, an LLM-based system for investigations and operations, deployed at WhatsApp, which serves more than three billion people through more than a hundred distributed services. WaOps investigates infrastructure alerts as they fire, handling thousands each month, and assists engineers with routine operational tasks. It maintains operational knowledge as version-controlled skills that run unchanged across agent harnesses, enforces platform-level safeguards through a dedicated agent identity, an audited execution environment, and human approval of high-risk changes, and converts recurring failures and engineer feedback into reviewed improvements. In observational studies, WaOps produced an initial alert analysis within a median of about five minutes, and engineers consulted it on a third of the alerts they opened. Against independently built ground truths, it identified the exact root cause for 41% of alerts, or 65% including directionally correct diagnoses, and misled on only 4%, outperforming a general-purpose agent. Alerts on which engineers consulted it cleared 32% sooner at the median. We discuss limitations and distill lessons on portable operational knowledge, proactive investigation, platform-enforced safeguards, and self-improvement from recurring failures.",
+      "url": "https://arxiv.org/abs/2612.21445",
+      "pdf_url": "https://arxiv.org/pdf/2612.21445",
+      "published": "2026-12-16",
+      "categories": [
+        "cs.AI",
+        "cs.MA",
+        "cs.SE"
+      ],
+      "channel": "personal",
+      "affiliations": [],
+      "page_count": 11,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.24057",
+      "title": "Beyond a Bill: Tracing, Mining and Assessing Packages in the Debian Ecosystem",
+      "authors": [
+        "Nicole Hoess",
+        "Christoph Steiger",
+        "Felix Moessbauer",
+        "Ralf Ramsauer",
+        "Carlos Paradis",
+        "Rick Kazman",
+        "Wolfgang Mauerer"
+      ],
+      "abstract": "Modern software-intensive systems are rarely built from scratch, but combine and adapt existing components. Qualities and vulnerabilities of the sometimes hundreds of components determine many properties of the overall system. Regulations such as the EU Cyber Resilience Act require transparency of such software supply chains through software bills of materials (SBOMs). These list deployed components, but reveal little about their development history and other properties, limiting their utility for proactive quality assurance and risk assessment, where socio-technical aspects are recognised as relevant factors. We propose an SBOM analysis tool particularly relevant for industrial embedded systems that annotates SBOM dependency graphs with maintenance and quality indicators obtained from packaging and project repositories that are rarely linked by SBOMs. We empirically analyse these indicators and combine them in a package attention score, similar to those provided by open-source and commercial risk monitoring tools, to prioritise which packages require further review scrutiny. Across three Debian releases, we correctly trace nearly all packages to their separate packaging and project repositories. While the tool maps 91% and 82% of them automatically, all mappings required manual verification and refinement for reliability, limiting scalability to unseen packages. In our empirical analysis, code size and complexity are robustly associated with severe vulnerabilities, unlike activity and developer metrics. Accordingly, the combined score performs similarly to a simple rule based on vulnerability history and package size. We find SBOM consumption tools can support reviewers more by making package properties transparent than by anticipating vulnerabilities. Our open-source pipeline provides actionable results.",
+      "url": "https://arxiv.org/abs/2612.24057",
+      "pdf_url": "https://arxiv.org/pdf/2612.24057",
+      "published": "2026-12-16",
+      "categories": [
+        "cs.SE"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Technical University of",
+        "University of Hawai‘i at Manoa ̄",
+        "Technical University of Applied Sciences Regensburg"
+      ],
+      "page_count": 12,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.23922",
+      "title": "From LLM Simulations to Targeting Decisions:Cross-Group Calibration",
+      "authors": [
+        "Zhenkang Peng",
+        "Ying Rong",
+        "Renyu Zhang"
+      ],
+      "abstract": "With few experimental observations per customer group, firms may overlook profitable targeting opportunities. We develop Cross-Group Calibration (CGC), which pools differences between observed outcomes and large language model (LLM) predictions to correct group-specific treatment effect estimates. Under linear calibration, we show that CGC outperforms within-group calibration in total targeting reward with probability approaching one as the number of groups grows. This result holds at a fixed sample size per group when groups with the same observed characteristics need sufficiently similar corrections and each group has enough paired LLM predictions. We also derive a lower bound on the expected reward gain for a fixed number of groups. We evaluate CGC with two LLMs using 30 labeled Expedia searches in each of 18 groups. With either model, linear CGC captures about 11% of the optimal reward estimated from the full public sample. Within-group calibration and decisions based on experimental outcomes alone each capture about 1%.",
+      "url": "https://arxiv.org/abs/2612.23922",
+      "pdf_url": "https://arxiv.org/pdf/2612.23922",
+      "published": "2026-12-16",
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ],
+      "channel": "personal",
+      "affiliations": [],
+      "page_count": 48,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.23813",
+      "title": "When HardNegatives Give Away the Answer in Cross-Modal Retrieval",
+      "authors": [
+        "Menghao Fang"
+      ],
+      "abstract": "Selecting distractors that resemble the correct image can make the answer predictable from the candidate set alone. We reconstruct EVD-Bench Hard-10 from its published sampling rule. Choosing the image most similar on average to the other nine achieves 85% accuracy, against 10% by chance. We define gallery leakage as the advantage of the optimal gallery-only predictor over random guessing. We prove that this advantage vanishes if and only if the target distribution is uniform within every gallery of positive probability. Holding the gallery fixed and rotating each image into the target role with its own genuine query enforces this condition. In eight-way retrieval across three electroencephalography (EEG) cohorts, adding gallery centrality to the retrieval score improves accuracy with anchored targets but reduces it under uniform rotation. To retain hard negatives, we introduce Coverage-maximin. It weights galleries to equalize target frequencies across the image pool and guarantee minimum exposure to designated neighbors in multiple visual spaces. Across two text-to-image datasets and one speech-to-image dataset, it covers 100% of the designated hard negatives in both four- and eight-way retrieval. At matched candidate similarity and identical query and scoring budgets, it reduces the root mean squared error in estimating full-protocol Top-1 accuracy by 0.428-0.672 percentage points relative to multi-space Symmetric-Hard. We recommend reporting both gallery-only accuracy and the gain attributable to correctly paired queries.",
+      "url": "https://arxiv.org/abs/2612.23813",
+      "pdf_url": "https://arxiv.org/pdf/2612.23813",
+      "published": "2026-12-16",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "School of Disaster and Emergency Medicine, Tianjin University"
+      ],
+      "page_count": 40,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.24160",
+      "title": "From Offline Trajectories to Online Adaptation: A Multimodal JEPA Pretraining Study on Pokemon Red",
+      "authors": [
+        "Stefano Campese",
+        "Alessandro Moschitti"
+      ],
+      "abstract": "We study self-supervised pretraining for reinforcement learning in a long-horizon, partially-observable environment (Pokemon Red). A multimodal JEPA encoder fusing pixels and game RAM is pretrained on offline trajectories and used as a frozen feature extractor for downstream PPO. On 48 held-out starting states never seen during training, frozen JEPA outperforms generic vision pretraining (DINOv3), random initialization, and full-encoder fine-tuning by 2--8$\\times$ in cumulative reward. Initializing JEPA from DINOv3 weights yields OOD performance comparable in mean to end-to-end DreamerV3 ($4.48 \\pm 0.15$ vs $4.19 \\pm 0.80$), with $\\sim 5\\times$ lower cross-seed standard deviation, indicating substantially higher reproducibility under a simpler two-stage pipeline. Linear probes show fine-tuning catastrophically degrades the pretrained representation: event-progression MSE rises $3.7\\times$ while map and party-HP probes lose 5--68\\%. A data ablation reveals that data diversity matters more than data expertise: trajectories collected by a biased-random policy from diverse starting states yield strictly better pretraining data than trajectories from a trained expert policy on the same start distribution.",
+      "url": "https://arxiv.org/abs/2612.24160",
+      "pdf_url": "https://arxiv.org/pdf/2612.24160",
+      "published": "2026-12-16",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "channel": "explore",
+      "affiliations": [],
+      "page_count": 10,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.23859",
+      "title": "Hinge: Learning Efficient Long-Horizon Software Agents from Compaction Boundaries",
+      "authors": [
+        "Chenghao Sun",
+        "Cheng Fu",
+        "Yongbin Li",
+        "Xinmin Liu",
+        "Yihong Dong",
+        "Jibao Xie",
+        "Xander Xu",
+        "Hu Wei",
+        "Shiwen Ni",
+        "Min Yang",
+        "Yu Ding"
+      ],
+      "abstract": "Long-horizon software engineering agents rely on context compaction to continue beyond a bounded context. However, sparse terminal rewards conflate pre-compaction history with subsequent decisions, making outcome and efficiency credit difficult to localize. Existing critic-based and trajectory-level approaches either estimate long-range credit indirectly or assign the same coarse signal across decisions with different effects. We introduce Hinge, which treats compaction boundaries as natural comparison points. By sampling alternative continuations from a shared pre-compaction history, Hinge distinguishes credit for the accumulated history from credit for subsequent decisions and localizes efficiency feedback to the behavior being compared. With Qwen3.5-9B and a 64k working context, Hinge achieves success rates of 37.66%, 52.40%, and 36.80% on SWE-rebench, SWE-bench Verified, and SWE-bench Multilingual, respectively, outperforming CompactionRL (PPO) and GRPO across all three benchmarks. On tasks solved by both Hinge and GRPO, Hinge further uses 30.7-39.1% fewer environment actions and 7.6-21.7% fewer generated tokens.",
+      "url": "https://arxiv.org/abs/2612.23859",
+      "pdf_url": "https://arxiv.org/pdf/2612.23859",
+      "published": "2026-12-16",
+      "categories": [
+        "cs.AI"
+      ],
+      "channel": "explore",
+      "affiliations": [
+        "University of Chinese Academy of Sciences"
+      ],
+      "page_count": 18,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.23462",
+      "title": "An Empirical Study of Optimization-Type-Aware Test Generation for Compiler Fault Localization",
+      "authors": [
+        "Han Le Bao Do",
+        "HeuiChan Lim"
+      ],
+      "abstract": "Compiler fault localization often relies on passing and failing test programs. However, generating these programs can require expensive mutation search and/or program analysis, including control-flow and data-flow graphs. With the advancement of modern large language models (LLMs), there is ongoing research into the effectiveness of LLMs in generating test programs to localize faults in compiler source code. In this work, we investigate whether LLMs can generate effective test programs using limited bug information, particularly the optimization pass suspected of containing the fault. To investigate this question, we developed OptWit, an LLM-based prototype that uses optimization-specific guidance to generate and validate test programs for compiler fault localization. We evaluated OptWit using OpenAI's GPT-5.2 on 59 real LLVM bugs that span 14 optimization types. We compared its fault-localization and runtime performance against a baseline approach, RecBi. OptWit localized 31 of the 59 bugs within Top-10, compared with 29 for RecBi, while achieving approximately 4.5x lower median runtime on the 54 bugs where both approaches successfully generated passing witnesses. These results suggest that LLM-based witness generation with limited optimization-specific information can achieve competitive fault localization at significantly lower runtime.",
+      "url": "https://arxiv.org/abs/2612.23462",
+      "pdf_url": "https://arxiv.org/pdf/2612.23462",
+      "published": "2026-12-16",
+      "categories": [
+        "cs.PL",
+        "cs.SE"
+      ],
+      "channel": "explore",
+      "affiliations": [
+        "Davidson College"
+      ],
+      "page_count": 8,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.13694",
+      "title": "Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies",
+      "authors": [
+        "Tanuj Khattar",
+        "Adam Zalcman",
+        "Martin Ekerå",
+        "Ryan Babbush",
+        "Craig Gidney"
+      ],
+      "abstract": "Shor's algorithm for the discrete logarithm problem splits into a pre-key phase, in which the quantum computer is primed given a description and a generator of the group, and a post-key phase that depends on the target public key. In this work, we show how to distribute the recovery of an $m$-bit private key across a sufficiently large network of primed quantum computers to reduce the post-key latency from ${\\sim}\\,m/w$ windowed group operations on a single primed machine down to just one such operation, for a window size of $w$ qubits. Using classical networking alone, this latency may be reached for moderate $m$ via Ekerå's multi-run tradeoffs, but this requires a large fleet in which each machine independently executes the pre-key phase, and the lattice-based post-processing limits the scaling in $m$ for fixed $w$. For arbitrary $m$, the fleet size can be reduced by using a quantum network to entangle ${\\sim}\\,m/w$ machines prior to priming. Once this initial entanglement is established, no further quantum communication is needed. The computation reduces to a single-machine run split across the fleet, and the pre-key phase executes almost as quickly as the post-key phase. In both cases, once the machines have been primed, the primed state may be re-used to target many distinct private keys one at a time at the cost of executing only the post-key phase for each target. We estimate that at most 13 quantumly networked machines or at most 37 classically networked machines are sufficient to cut the private-key recovery time down to ${\\sim}\\,21$ seconds on a fast-clock superconducting architecture for the secp256k1 elliptic curve group used by major cryptocurrencies. This increases the success probability of on-spend attacks in Bitcoin from ${\\sim}\\,61\\%$ to ${\\sim}\\,96\\%$ and, for the first time, brings the specter of on-spend attacks to Ethereum.",
+      "url": "https://arxiv.org/abs/2612.13694",
+      "pdf_url": "https://arxiv.org/pdf/2612.13694",
+      "published": "2026-12-08",
+      "categories": [
+        "quant-ph"
+      ],
+      "channel": "trending",
+      "affiliations": [],
+      "page_count": 21,
+      "date_kind": "published",
+      "heat": "Hacker News 181 points · 197 comments",
+      "heat_url": "https://news.ycombinator.com/item?id=50821821"
+    },
+    {
+      "id": "2612.22396",
+      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+      "authors": [
+        "Hao Ai",
+        "Qi Cai",
+        "Jingwen Chen",
+        "Yang Chen",
+        "Chengmin Gao",
+        "Zijian Gong",
+        "Dong Li",
+        "Yehao Li",
+        "Chang Liu",
+        "Tao Mei",
+        "Yingwei Pan",
+        "Yi Peng",
+        "Zhaofan Qiu",
+        "Zhen Shen",
+        "Leilei Shi",
+        "Liwu Xu",
+        "Jing Wang",
+        "Shipeng Wang",
+        "Yimeng Wang",
+        "Ting Yao",
+        "Kai Yu",
+        "Yiheng Zhang",
+        "Rui Zheng"
+      ],
+      "abstract": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely \\textbf{HiDream-O1-Video} and \\textbf{HiDream-A1}, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and diffusion reinforcement learning with multimodal rewards. It supports content-adaptive 5--20-second generation at 1080p and ranks first on the VBench leaderboard with a Total Score of 89.74. In Artificial Analysis's Image-to-Video arena, HiDream-O1-Video-1.1 ranks fourth without audio (1131 Elo) and ninth with audio (1129 Elo). HiDream-A1 extends the same objective to agentic, programmable, and interactive worlds. A coding agent constructs executable environments, and modify entity states, physical parameters, and behavior rules. Successive interventions update a persistent world state. Semantic rollouts guide video diffusion, while entity-grounded World Memory supports visual continuity. We specifically construct a new \\textbf{API World Bench} to evaluate physical consistency, causal response, and counterfactual behavior in video generation across 38 task families and 1,064 episodes.",
+      "url": "https://arxiv.org/abs/2612.22396",
+      "pdf_url": "https://arxiv.org/pdf/2612.22396",
+      "published": "2026-12-14",
+      "categories": [
+        "cs.CV",
+        "cs.MM"
+      ],
+      "channel": "trending",
+      "affiliations": [],
+      "page_count": 28,
+      "date_kind": "published",
+      "heat": "107 upvotes on Hugging Face · 202 stars on GitHub",
+      "heat_url": "https://huggingface.co/papers/2612.22396"
+    }
+  ]
+}
