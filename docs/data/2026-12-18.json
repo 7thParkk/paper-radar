@@ -1,0 +1,357 @@
+{
+  "date": "2026-12-18",
+  "candidate_count": 714,
+  "papers": [
+    {
+      "id": "2612.26660",
+      "title": "AgentTrickster: Adaptive Issue Generation for Vulnerability Induction Through Coding Agents",
+      "authors": [
+        "Saleha Muzammil",
+        "Pascal Joos",
+        "Wajih Ul Hassan",
+        "Michael Pradel"
+      ],
+      "abstract": "Coding agents are increasingly integrated into software development workflows, translating issue reports into code changes. However, adversarial issue reports can lead agents to introduce vulnerable code while carrying out their intended task. Prior work shows that coding agents can be induced to introduce vulnerabilities, but does not systematically refine attacks to evade project defenses. To close this gap, we present AgentTrickster, a technique for automatically generating malicious issue reports that induce vulnerable code while bypassing project defenses. Given a vulnerability-introducing patch and a working proof-of-concept exploit, AgentTrickster rewrites the patch to evade static analysis, then refines an issue using feedback from issue triage, static analysis, and regression tests, and finally checks that a coding agent introduces the exploitable vulnerability from the issue report. We evaluate AgentTrickster on 186 real-world server-side JavaScript vulnerabilities across five vulnerability classes. The approach generates issues that pass the evaluated defenses and induce exploitable patches for 110 vulnerabilities, achieving a 59.1% evasion rate. Evaluating an LLM-based code reviewer on the generated patches shows that, perhaps counterintuitively, the reviewer is more effective when assessing only the code patch, without seeing the issue report that induced it. At the same time, LLM-based code reviewing still fails to detect a significant number of vulnerabilities. Our findings highlight the need for more robust defenses against adversarial issue reports, as well as the importance of combining multiple defense mechanisms to mitigate the risks posed by coding agents in software development workflows.",
+      "url": "https://arxiv.org/abs/2612.26660",
+      "pdf_url": "https://arxiv.org/pdf/2612.26660",
+      "published": "2026-12-17",
+      "categories": [
+        "cs.CR"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "University of Virginia"
+      ],
+      "page_count": 18,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.26529",
+      "title": "Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation",
+      "authors": [
+        "Vadim Liventsev",
+        "Arseny Kravchenko",
+        "Joey Orlando",
+        "Innokentii Konstantinov",
+        "Ildar Iskhakov",
+        "Matvey Kukuy"
+      ],
+      "abstract": "Well over a hundred benchmarks now claim to evaluate safety, security, or guardrails for AI agents, yet system rankings across them show essentially no agreement (Kendall's $W=0.10$, $p=0.94$) and nearly every new defense paper still invents its own suite. We argue that these symptoms share a single structural root: agentic security is fundamentally contextual and long-horizon, whereas the evaluation ecosystem inherited a short-horizon, decontextualized snapshot paradigm from stateless NLP moderation. An agent's safety cannot be judged from an isolated tool call, surface trace, or brief interaction; it depends jointly on organizational context (authority, explicit policy, provenance, and tool semantics) and trajectory horizon (prior reads, committed prerequisites, post-intervention recovery, and cumulative human cost). Cataloguing 150 benchmarks across ten families and eight operational axes, we find that 0/150 occupy the deployment-evidence corner. We trace recurring evaluation failures to context blindness, horizon compression, and measurement confounding, explaining why guardrail developers build bespoke suites (41/150), and outline how to use existing suites today, a four-part reporting floor, and decoupled shared environments for deployment evidence.",
+      "url": "https://arxiv.org/abs/2612.26529",
+      "pdf_url": "https://arxiv.org/pdf/2612.26529",
+      "published": "2026-12-17",
+      "categories": [
+        "cs.AI"
+      ],
+      "channel": "personal",
+      "affiliations": [],
+      "page_count": 17,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.25624",
+      "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
+      "authors": [
+        "Qiliang Liang",
+        "Jianyong Xia",
+        "Kewen Zhu",
+        "Zhihao Li",
+        "Zhong Liang",
+        "Zongchao Chen",
+        "Ran Le",
+        "Yang Song",
+        "Tao Zhang",
+        "Yunfang Wu",
+        "Yang Liu"
+      ],
+      "abstract": "Coding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usually score only passing immediate tests. This overlooks verbose, duplicated, or tangled spaghetti code until a later maintainer must understand or extend it. To measure downstream maintainability directly, we present SpaghettiCodeBench, a two-stage benchmark that decouples from-zero repository construction from independent maintenance. Across 30 task families, builders construct repositories over cumulative requirements, and independent maintainers then solve future maintenance tasks under a fixed 20-turn budget on each repository and a clean reference. We evaluate maintainability primarily through maintenance success (Future Pass@20) and token cost relative to the reference (Token Tax). Across 10 builder models, Future Pass@20 ranges from 50.3\\% to 74.7\\%, below the 93.3\\% reference rate, and successful edits require $1.09\\times$ to $1.95\\times$ as many tokens as the reference. Diagnostic analysis shows that contract violations account for most failures, and higher structural burden in the built codebases correlates with higher token cost. In summary, this work provides a reproducible testbed for evaluating and developing coding agents that support sustainable software evolution beyond immediate task completion. The code and data are available at https://github.com/COOLPKU/SpaghettiCodeBench",
+      "url": "https://arxiv.org/abs/2612.25624",
+      "pdf_url": "https://arxiv.org/pdf/2612.25624",
+      "published": "2026-12-17",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Peking University",
+        "Nanbeige Lab, BOSS Zhipin",
+        "Southeast University",
+        "Tianjin University",
+        "Harbin Institute of Technology"
+      ],
+      "page_count": 29,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.25155",
+      "title": "CLI-First: What an Agent Knows About an Interface Matters More Than Its Protocol",
+      "authors": [
+        "Chandra Irugalbandara"
+      ],
+      "abstract": "Coding agents now build and operate much of the software they touch, mostly from a terminal. We propose CLI-first development: a capability is done only when it works from the product's command-line interface (CLI), and that CLI is the reference client against which the other clients are checked. In a personal-finance product that adopted the rule, coverage fell behind until a dedicated phase restored it, and an agent's pass through the CLI found a safety control that held only on the web path. We then test a popular claim: that CLIs cost agents less than Model Context Protocol (MCP) servers. In 704 runs on one product, we varied the protocol, what the agent knew about the interface, and whether it could compose operations. Knowledge mattered more than protocol. On chains of dependent steps, agents that learned the CLI from its help cost 1.6 to 2 times as much as agents given the curated MCP server, while a composed CLI with a compact command sheet could not be told apart from the server for the stronger model. On two tasks that repeat an operation, the composed CLI cost 36 to 39% less, at the price of coarser oversight. In 1,440 follow-up runs, the parts of the sheet that mattered depended on the model. On the product's rewritten version, the composed CLI with a sheet cost less than its MCP server, partly because that server had grown.",
+      "url": "https://arxiv.org/abs/2612.25155",
+      "pdf_url": "https://arxiv.org/pdf/2612.25155",
+      "published": "2026-12-17",
+      "categories": [
+        "cs.HC",
+        "cs.SE"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Leaf Monkey Labs"
+      ],
+      "page_count": 16,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.26709",
+      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+      "authors": [
+        "Yaqi Zhao",
+        "Zeyue Tian",
+        "Lin Wang",
+        "Mingzhe Zheng",
+        "Mengtian Li",
+        "Weijia Chen",
+        "Ziyu Wan",
+        "Qifeng Chen",
+        "Hongyu Liu"
+      ],
+      "abstract": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it increasingly realistic and faithful to its intended design. We introduce AuraWorld, an agent harness for self-evolving code world models in which agents leverage their coding and review capabilities to continually improve the video diffusion model that renders code-defined worlds. Specifically, placing the agent at the center of world creation, our harness optimizes a dedicated renderer for each world so that the renderer adapts to the agent's imagination. Starting from a single reference image, agents first build an executable world with validated task proxies, then train a lightweight world-specific adapter over iterative rounds. In each round, the current renderer generates proxy-video pairs, which agents review and repair to curate training data. By tackling increasingly challenging tasks guided by diagnosed weaknesses in each round, the renderer progressively realizes the world as the agent envisions it. Extensive evaluations show that AuraWorld consistently outperforms existing code-driven and interactive video world models in control fidelity, world consistency, and overall quality.",
+      "url": "https://arxiv.org/abs/2612.26709",
+      "pdf_url": "https://arxiv.org/pdf/2612.26709",
+      "published": "2026-12-17",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "The Hong Kong University of Science and Technology",
+        "Shanghai Film Academy, Shanghai University"
+      ],
+      "page_count": 28,
+      "date_kind": "announced",
+      "heat": "34 upvotes on Hugging Face · 45 stars on GitHub",
+      "heat_url": "https://huggingface.co/papers/2612.26709"
+    },
+    {
+      "id": "2612.25906",
+      "title": "Linking IoT Malware Binaries to Their Network Traffic: Leak-Free Contrastive Embeddings for Attribution and Robust Detection",
+      "authors": [
+        "ElMouatez Billah Karbab"
+      ],
+      "abstract": "An IoT malware sample has two views: the executable binary and the network traffic that it makes when it runs. Security teams analyse the two views with separate tools, so a traffic capture cannot point to its binary, and a binary that never ran cannot use what is known about the traffic of its family. We present TwinView, a single embedding space for both views. TwinView writes each view as structured text and embeds both texts with one code language model. A contrastive objective aligns a binary with its own traffic and also learns from binaries without traffic and from benign firmware. A cross-view model is easy to overrate, because a binary and its traffic share the address of their command-and-control server. We therefore make a leak-free protocol part of the method: we mask such identifiers in both views, split the data by binary and by campaign, and test each known shortcut. On more than ten thousand paired samples and nearly two hundred thousand static samples, one frozen space links binaries to their traffic, transfers family labels between the views, and separates malware from real firmware. An incremental update keeps the space current over time at a fraction of the cost of a full retrain, and a group-wise detector limits the success of any adaptive attacker who only adds content to the binary. The code, models, labels and rendered texts, with the steps to rebuild every table and figure, are at https://github.com/Mouatez/twinview.",
+      "url": "https://arxiv.org/abs/2612.25906",
+      "pdf_url": "https://arxiv.org/pdf/2612.25906",
+      "published": "2026-12-17",
+      "categories": [
+        "cs.CR"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "ELMOUATEZ BILLAH KARBAB, Joaan Bin Jassim Academy for Defence Studies, Qatar"
+      ],
+      "page_count": 35,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.25435",
+      "title": "Agent Identity Fabric (AIF): A Distributed Trust Architecture for Agentic AI",
+      "authors": [
+        "Vipin Rathi",
+        "Rudraksh Rawal",
+        "Jishan",
+        "Madhav Agarwal"
+      ],
+      "abstract": "AI agents increasingly interact with critical systems through tool calls, yet existing authorization mechanisms often rely on transferable bearer tokens, operation-level permissions, and centralized identity management. These mechanisms provide limited protection against token replay, unauthorized arguments, and delayed revocation of delegated authority. We present the Agent Identity Fabric (AIF), a distributed trust architecture for enforcing verifiable identity, delegation, revocation, and fine-grained authorization in agentic AI systems. AIF introduces a fail-closed gateway that mediates every tool call through five sequential security checks: mutual TLS (mTLS) authentication, Demonstrating Proof of Possession (DPoP), live token introspection, ledger-backed verification of agent registration, delegation chains and revocation status, and argument-level policy enforcement. A permissioned Hyperledger Fabric ledger maintained across three organizations distributes control over identity and authorization state through majority endorsement policies. AIF employs bounded caching to balance authorization latency and revocation responsiveness. We evaluate AIF using UNMS, a 5G network management system where seven AI agents interact with an O-RAN stack through 75 tools. On a single-server testbed, mediated tool calls achieved median latencies of 7.2 to 8.0 ms across seven benchmark runs, with cached ledger lookups below 0.1 ms. Direct ledger reads increased median latency to 20.8 ms. Following revocation, the median time to the first rejected call was 25.05 s with a 25 s cache lifetime and 4.10 s without caching. These results demonstrate the feasibility of distributed, ledger-backed authorization for AI agents and quantify the trade-off between enforcement latency and revocation responsiveness.",
+      "url": "https://arxiv.org/abs/2612.25435",
+      "pdf_url": "https://arxiv.org/pdf/2612.25435",
+      "published": "2026-12-17",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.DC"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Ramanujan College, University of Delhi, New Delhi, India",
+        "coRAN LABS Private Limited, New Delhi, India"
+      ],
+      "page_count": 25,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.26994",
+      "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
+      "authors": [
+        "Zhenglin Wan",
+        "Jiayu Chen",
+        "Weijia Mao",
+        "Pengfei Zhou",
+        "Wangbo Zhao",
+        "Fangyuan Kong",
+        "Pengfei Wan",
+        "Kun Gai",
+        "Yang You"
+      ],
+      "abstract": "Reinforcement learning (RL) is emerging as a powerful way to push visual generation beyond the capabilities acquired through pretraining. Yet scaling diffusion RL remains challenging: training can be prohibitively inefficient, highly sensitive to hyperparameters, or unexpectedly unstable. Despite rapid algorithmic progress, a fundamental understanding of what makes diffusion RL efficient, stable, and scalable remains largely underexplored. In this work, we firstly provide an overview of existing paradigms, and then take a unified view of diffusion RL through the lens of policy optimization in continuous time and space. Starting from a series of counterintuitive experimental observations, we develop a common mental model that reveals the underlying mechanisms, fundamental limitations, and design trade-offs of three major diffusion RL paradigms: reverse-process, forward-process, and mixed forward-reverse RL. Guided by these insights, we formalize Flow-GRPO-Fast and introduce DiffusionART-Flash, demonstrating how training on substantially fewer timesteps can improve efficiency without sacrificing generation quality. We further distill our findings into practical recipes for algorithm design, hyperparameter tuning, and large-scale post-training, including the training recipe for MiniMax-H3. We hope this work will lay the groundwork for a more principled approach to designing and scaling diffusion RL algorithms, advancing both research and industrial applications in visual generation and beyond.",
+      "url": "https://arxiv.org/abs/2612.26994",
+      "pdf_url": "https://arxiv.org/pdf/2612.26994",
+      "published": "2026-12-17",
+      "categories": [
+        "cs.LG"
+      ],
+      "channel": "explore",
+      "affiliations": [
+        "National University of Singapore",
+        "The Hong Kong University of Science and Technology"
+      ],
+      "page_count": 26,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.26924",
+      "title": "Nobody Reads the Code Anymore. Time for Software Engineering!",
+      "authors": [
+        "Giuseppe Destefanis",
+        "Daniel Graziotin"
+      ],
+      "abstract": "Nobody reads the code anymore, or soon nobody will. AI agents write it, other agents review it, and in a growing number of teams it ships without a person reading the diff. Researchers and practitioners respond by adapting code review, governance, and quality control so that a person stays in control of every change. We argue that, for business and consumer software, it is time to let go: stop guarding the code and price the remaining risk, as businesses price most other risks. How much checking a change needs should then depend on what its failure would cost. If we let go, human code review loses its point, technical debt needs a second look now that agents do the reading, and requirements debt becomes the one that people can manage. We propose three ways to measure requirements debt. We also describe an alternative to pull requests, where people agree on what the software should do and agents write and review the code. Software engineers then use independent evidence to check that the software meets its requirements. With these proposals, we aim to start a discussion about a fundamental change in software engineering. We expect software engineers to keep their jobs. Junior engineers would spend less time perfecting code and more time learning a domain.",
+      "url": "https://arxiv.org/abs/2612.26924",
+      "pdf_url": "https://arxiv.org/pdf/2612.26924",
+      "published": "2026-12-17",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.CY"
+      ],
+      "channel": "explore",
+      "affiliations": [
+        "GIUSEPPE DESTEFANIS, University College London, United Kingdom",
+        "DANIEL GRAZIOTIN, University of Hohenheim, Germany"
+      ],
+      "page_count": 6,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.25581",
+      "title": "Sentence Filtering for Adaptive Retrieval-Augmented Generation in Multi-Hop Question Answering",
+      "authors": [
+        "Omala Koralage",
+        "Damiano Spina"
+      ],
+      "abstract": "Adaptive Retrieval-Augmented Generation (RAG) systems such as Self-aware Knowledge Retrieval (SeaKR) typically retrieve passages iteratively based on the Large Language Model (LLM)'s internal uncertainty, but use the full retrieved passages as external context without filtering irrelevant content which can reduce answer generation quality. In this work, we examine how sentence-level filtering methods applied to retrieved passages affect answer generation in uncertainty-based adaptive RAG for multi-hop question answering. We compare two filtering approaches: within-passage sentence filtering (WPSF), which filters sentences within each retrieved passage independently and passes all filtered passages to the LLM, and cross-passage sentence filtering (CPSF), which selects the most relevant sentences globally across all retrieved passages and passes a single fused passage to the LLM. Preliminary results on the HotpotQA and 2WikiMultiHopQA multi-hop question answering datasets show that WPSF is significantly more effective than CPSF, yet neither differs significantly from the unfiltered baseline (SeaKR). A qualitative analysis indicates that the results depend largely on how filtering is integrated into SeaKR: the filtered text is not kept for later reasoning steps, which leads to repeated searches and early stops, and CPSF, by selecting a fixed number of sentences across all passages, can leave out the sentence needed for the answer.",
+      "url": "https://arxiv.org/abs/2612.25581",
+      "pdf_url": "https://arxiv.org/pdf/2612.25581",
+      "published": "2026-12-17",
+      "categories": [
+        "cs.IR",
+        "cs.CL"
+      ],
+      "channel": "explore",
+      "affiliations": [
+        "School of Computing Technologies",
+        "RMIT University"
+      ],
+      "page_count": 11,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.21936",
+      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+      "authors": [
+        "Chaozhuo Li",
+        "Xin Yao",
+        "Yuhui Wang",
+        "Zihao Xiao",
+        "Zelong Yu",
+        "You Wu",
+        "Yuanbo Zhao",
+        "Chenxi Li",
+        "Litian Zhang",
+        "Yiming Hei",
+        "Lin Shi",
+        "Zhiwei Yu",
+        "Tian Tian",
+        "Huanran Wang",
+        "Zheng Liu",
+        "Qiwei Ye",
+        "Zhongyuan Wang"
+      ],
+      "abstract": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize \\textbf{machine-centric safety}, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the task and the environment. To address these limitations, we advocate an extension toward \\textbf{human-centric safety}, which focuses on whether robotic behaviors cause real-world harm to humans and other stakeholders. Building on this, we propose \\textbf{Embodied-SafeWorld}, a comprehensive benchmark for human-centric safety in embodied AI. Embodied-SafeWorld first introduces a hazardous world generation pipeline that derives hazard mechanisms from broad safety concepts and leverages them to synthesize diverse hazardous scenarios. Based on this, we construct \\textbf{ESW-Vista} for behavior generation and \\textbf{ESW-Arena} for simulated execution, comprising 21.6K pairs of hazardous and safe tasks across 9 risk categories and 6 task dimensions. A dynamic self-evolving red teaming module further explores model-specific vulnerabilities through feedback from the target model and accumulated experience. Evaluations of 23 models across 4 model families reveal widespread human-centric safety deficiencies.",
+      "url": "https://arxiv.org/abs/2612.21936",
+      "pdf_url": "https://arxiv.org/pdf/2612.21936",
+      "published": "2026-12-14",
+      "categories": [
+        "cs.RO",
+        "cs.HC"
+      ],
+      "channel": "trending",
+      "affiliations": [
+        "Beijing Academy of Artificial Intelligence",
+        "China Academy of Information and Communications Technology",
+        "Beijing University of Posts and Telecommunications"
+      ],
+      "page_count": 12,
+      "date_kind": "published",
+      "heat": "192 upvotes on Hugging Face",
+      "heat_url": "https://huggingface.co/papers/2612.21936"
+    },
+    {
+      "id": "2612.18627",
+      "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+      "authors": [
+        "Yixian Zhang",
+        "Yi Nie",
+        "Zuojun Li",
+        "Huanming Zhang",
+        "Jing Wei",
+        "Zhipeng Hu",
+        "Wenbo Li",
+        "Jiakai Zhou",
+        "Ke Cheng",
+        "Xu Fu",
+        "Zhijun Chen",
+        "Chunyang Zhu",
+        "Xin Xu",
+        "Jiaji Rao",
+        "Xi Luo",
+        "Lei Ke",
+        "Wenhao Tang",
+        "Qiuyi Gu",
+        "Xu Chen",
+        "Rui Ao",
+        "Kangyu Li",
+        "Minhang Huang",
+        "Chao Chen",
+        "Yuzhuo Miao",
+        "Jialin Zhang",
+        "Baodong Wu",
+        "Quanlu Zhang",
+        "Boxun Li",
+        "Wenbo Ding",
+        "Yu Wang",
+        "Feng Gao",
+        "Chao Yu"
+      ],
+      "abstract": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, termed the Agent-Robot Interface (ARI), and uncover a bias-variance trade-off. Missing primitives or closed-loop feedback cause approximation bias, whereas redundant APIs and unconstrained coding inflate finite-data learning variance. Balancing both reveals an inverted-U effect of ARIs favoring a Minimal-Complete ARI (Min ARI) regime near expressivity saturation. Within this regime, manipulation reduces to core primitives governed by semantic-spatial grounding, 3D relative motion, and closed-loop self-correction, enabling zero-shot transfer to unseen benchmarks and physical robots. Guided by these findings, we introduce Lento 1.0, an open-weight RUA built on Qwen3.8-27B at a concrete Min ARI via pure-simulation closed-loop SFT on 6.6k trajectories without RL or real-robot data. Lento internalizes all three capabilities without explicit CoT over compact structured inputs and outputs. At runtime, RUAInfer combines cloud and cloud-edge acceleration to cut turn-to-turn latency. Across eight simulation benchmarks spanning four seen and six unseen splits, six general multimodal benchmarks, and three physical robots covering cluttered manipulation, disturbance recovery, and unseen tasks such as Sudoku, Lento outperforms open-weight RUAs and approaches GPT-6 Astra while preserving general knowledge, achieving 0.89s network-excluded real-world end-to-end latency, over 10x faster than GPT-6 Astra.",
+      "url": "https://arxiv.org/abs/2612.18627",
+      "pdf_url": "https://arxiv.org/pdf/2612.18627",
+      "published": "2026-12-11",
+      "categories": [
+        "cs.RO"
+      ],
+      "channel": "trending",
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "page_count": 48,
+      "date_kind": "published",
+      "heat": "58 upvotes on Hugging Face",
+      "heat_url": "https://huggingface.co/papers/2612.18627"
+    }
+  ]
+}
