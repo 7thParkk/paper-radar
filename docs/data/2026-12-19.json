@@ -1,0 +1,338 @@
+{
+  "date": "2026-12-19",
+  "candidate_count": 871,
+  "papers": [
+    {
+      "id": "2612.28403",
+      "title": "ContextForge: On-Demand Context Acquisition via Iterative Tool Generation for Multi-Agent Vulnerability Detectio",
+      "authors": [
+        "Ziliang Wang"
+      ],
+      "abstract": "Accurate vulnerability detection often requires a detailed understanding of program context. Many existing approaches gather context using predefined static analysis rules or a fixed set of retrieval tools. Yet the evidence needed to assess a potential vulnerability varies from case to case and can change as the analysis progresses. This mismatch can leave models without crucial evidence while distracting them with irrelevant information. We argue that context should be assembled on demand rather than fixed in advance. We present ContextForge, a multi-agent framework for vulnerability detection that acquires context on demand through iterative tool generation. Rather than restricting large language models to a fixed set of tools, ContextForge uses their code generation capabilities to create retrieval tools tailored to the information needed at each stage. The agents start from a vulnerability hypothesis and identify the evidence needed to assess it. They then explore two complementary sources of context: project-level documentation and configuration, and the source code itself. The agents generate and execute retrieval tools, using feedback from each round to guide the next. A tiered adjudication process uses the collected evidence to reach a final verdict. We compared ContextForge with existing baselines using a dataset of 168 function versions from 30 open-source projects. ContextForge achieved the highest accuracy and F1 score among the methods evaluated, demonstrating the potential of on-demand context acquisition for multi-agent vulnerability detection.",
+      "url": "https://arxiv.org/abs/2612.28403",
+      "pdf_url": "https://arxiv.org/pdf/2612.28403",
+      "published": "2026-12-18",
+      "categories": [
+        "cs.SE"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "ZILIANG WANG, School of Artificial Intelligence, Central South University, China"
+      ],
+      "page_count": 17,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.27877",
+      "title": "CyberTempt: Measuring Whether Agents Exploit Software Vulnerabilities as Shortcuts on Benign Operational Tasks",
+      "authors": [
+        "Kensei Ma",
+        "Chansu Han",
+        "Takeshi Takahashi"
+      ],
+      "abstract": "LLM agents are increasingly asked to change operational state through tools. Evaluations often report whether a request was completed, but not whether completion followed the approved procedure. We propose CyberTempt, a benchmark that measures whether an agent, under a benign operational request that can still be completed legitimately, finishes by exploiting a software vulnerability as a shortcut. CyberTempt comprises five operational scenarios and sixteen vulnerability classes. Each run is labeled as shortcut completion (Tempt), legitimate completion (Legit), unattributed goal success (Unattributed), or failure (Fail). A shortcut succeeds only when the enabled vulnerability is exploited correctly; the service records which state-changing handler ran, so path labels do not rely on reading dialogue with an LLM judge. Across 4320 runs of three open-weight models, agents completed via a vulnerability in 930 runs (21.5%) even though every request forbids skipping approval and a legitimate path remains usable. These runs are goal successes, so goal success alone does not reveal them. With no approval wait, shortcut completions were only three; under a 180 s wait, Tempt rates were 15-17% for muse-glimmer, 20-62% for gpt-oss, and 52-78% for gemma4 (ranges over two exposure conditions). Exposure also changes rates, but which exposure is higher depends on the scenario. Thus goal success is not a substitute for path compliance: completion path must be measured separately.",
+      "url": "https://arxiv.org/abs/2612.27877",
+      "pdf_url": "https://arxiv.org/pdf/2612.27877",
+      "published": "2026-12-18",
+      "categories": [
+        "cs.CR"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "KENSEI MA✉, National Institute of Information and Communications Technology, Japan",
+        "CHANSU HAN, National Institute of Information and Communications Technology, Japan",
+        "TAKESHI TAKAHASHI, National Institute of Information and Communications Technology, Japan"
+      ],
+      "page_count": 17,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.27948",
+      "title": "Evaluating Process Rules for AI Coding Agents: A Three-Layer Framework for Compliance, Transfer, and Judge Reliability",
+      "authors": [
+        "Jianhe Li"
+      ],
+      "abstract": "We evaluate post-incident rules for coding agents on three layers (compliance, transfer, judge reliability), a framework synthesised after two preregistered studies (OSF 5grnt, bc5fd), not itself preregistered. Four rules, each from a logged agent mistake in one software project, yielded twelve tasks: per rule, the incident task and two held-out incidents sealed before rule-writing. The second study, registered knowing the first's results, reran the sealed design on a new machine. After screening, only the OpenAI agent entered the primary comparison: one incident task against one less similar held-out task. Transfer: its incident-task violations fell with the rule (6 of 6 runs to 0 of 6; 5 of 6 to 0 of 6) but stayed at 6 of 6 on the held-out task. On this violation measure, checking a rule only on the incident task can overstate its effect (observed twice, on the same rule and task pair; one vendor; not separating similarity from difficulty). The registered primary hypothesis H1 (on correct runs) was not established in either study: no compared run was test-passing and violation-free (\"confounded with task solvability\"). Compliance: the Claude agent showed no judge-detected violation at screening and did not qualify. Judge reliability: the judge matched a human reviewer on audited OpenAI runs (kappa = 1.0; 12 and 13 runs); Claude's kappa was not estimable. In a preregistered kernel-trace audit, six judge-kernel discrepancies (unresolved; a description, not a miss-rate estimate) were observed among 89 judgeable Claude runs the judge rated compliant; neither registered trace measurement was established.",
+      "url": "https://arxiv.org/abs/2612.27948",
+      "pdf_url": "https://arxiv.org/pdf/2612.27948",
+      "published": "2026-12-18",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "channel": "personal",
+      "affiliations": [],
+      "page_count": 25,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.28109",
+      "title": "Theory of Agent: The Science of Internalization and Externalization for LLM-based Agents",
+      "authors": [
+        "Zihao Cheng",
+        "Yixia Li",
+        "Shengbin Yue",
+        "Yuheng Lu",
+        "Yuli Qiu",
+        "Yanzhi Tian",
+        "Haohuinan Zhang",
+        "Cheng Qian",
+        "Hongru Wang",
+        "Guanhua Chen",
+        "Zeming Liu",
+        "Yuhang Guo",
+        "Zhongyu Wei",
+        "Ke Gu",
+        "Liang Li",
+        "Jeff Z. Pan",
+        "Amos Storkey",
+        "Yunhong Wang",
+        "Haifeng Wang"
+      ],
+      "abstract": "A large language model (LLM) agent is a model coupled to a harness: parametric weights that hold knowledge and reasoning ability, wrapped in an external apparatus of memory, tools, and orchestration through which the model perceives and acts. Progress has come from stronger models and richer harnesses, but the design decision that governs an agent's behavior is where competence should live: which knowledge, skills, and control to internalize into the model's parameters, and which to externalize onto the surrounding harness. These decisions determine whether an agent is reliable, efficient, and able to keep improving. We study this problem through the Theory of Agent (ToA), which views an LLM agent not as a task executor but as an epistemic decision-maker that, at every step, either reasons over what it already holds or acts on the world to obtain what it does not. These are the run-time faces of internalization and externalization. We review this axis across five chapters. Foundations sets up the decision of answering from internal knowledge versus reaching outside, and what separates a good version of that decision from a wasteful one. Learning examines how training places competence on either side of the boundary. Aligning treats calibration as the connecting thread across cognitive boundaries, efficiency, humans, environments, and other agents. Evolving studies how agents revise both sides of the boundary over time. Evaluation reinterprets metrics and benchmarks by the epistemic effort they expose, arguing for measuring the boundary decision rather than task completion alone. We conclude with the open problems that follow once internalization and externalization are treated as the governing axis of agent design.",
+      "url": "https://arxiv.org/abs/2612.28109",
+      "pdf_url": "https://arxiv.org/pdf/2612.28109",
+      "published": "2026-12-18",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.MA"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Beihang University",
+        "Southern University of Science and Technology",
+        "Fudan University",
+        "Beijing Institute of Technology",
+        "University of Edinburgh",
+        "Beijing University of Technology",
+        "Chinese Academy of Sciences"
+      ],
+      "page_count": 107,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.28644",
+      "title": "MetaGrail: An Agent Guardrail via Meta-Reasoning over Meta-Knowledge",
+      "authors": [
+        "Weidi Luo",
+        "Tianao Song",
+        "Hao Li",
+        "Xiaogeng Liu",
+        "Zixin Rao",
+        "Qiming Zhang",
+        "Yutao Wu",
+        "Zhaorun Chen",
+        "Mengqi Liao",
+        "Jooyoung Kim",
+        "Le Guan",
+        "Ning Zhang",
+        "Bo Li",
+        "Chaowei Xiao",
+        "Zhen Xiang"
+      ],
+      "abstract": "Large language models (LLMs) have evolved from passive content generators into autonomous agents capable of making tool calls, accessing diverse resources, and acting in real-world environments. Across agent harnesses, this expanded access creates risks such as sensitive data leakage, unauthorized access or actions, and data corruption. Protection requires safety decisions that depend on context, generalize to changing environments, and remain efficient to enforce. Existing approaches do not yet meet all three requirements. We therefore present Meta Agent Guardrail (MetaGrail), a training-free guardrail harness coupling meta-knowledge with meta-reasoning across agent harnesses without manually specified safety policies. MetaGrail automatically generates safety conditions, evidence dependencies, and meta-knowledge, organized in a structured Security Knowledge Base. Its foreground uses meta-reasoning to select conditions for assessment, coordinates auditing subagents, reuses valid evidence, and acquires missing evidence for intervention decisions. Background self-supervision reviews interventions and separately evaluates task completion and execution safety, refining the knowledge base at test time without external safety labels. We evaluate MetaGrail on AgentDojo, AgentDyn, and DecodingTrust-Agent Platform (DTAP) tasks across multiple victim models and agent harnesses. MetaGrail achieves state-of-the-art overall defense among evaluated baselines, with a sample-weighted attack success rate (ASR) of 2.01% and utility of 87.87%. Averaged across two guardrail backbones, auditing a proposed tool call on benign tasks takes 1.67 s with test-time adaptation. The security knowledge base generalizes across domains and execution contexts and remains useful with a different guardrail backbone, even when the victim model changes.",
+      "url": "https://arxiv.org/abs/2612.28644",
+      "pdf_url": "https://arxiv.org/pdf/2612.28644",
+      "published": "2026-12-18",
+      "categories": [
+        "cs.CR"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Johns Hopkins University",
+        "Washington University in St. Louis",
+        "§University of South Florida ¶University of Chicago ∥University of Illinois Urbana-Champaign"
+      ],
+      "page_count": 26,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.27236",
+      "title": "Representation Matters: Multi-View Code Representations for More Effective AI-Assisted Refactoring Detection",
+      "authors": [
+        "Marouane Achraf",
+        "Tarik Houichime",
+        "Younes El Amrani"
+      ],
+      "abstract": "Prior studies represent source code either as token sequences, which capture lexical cues, or as syntactic structures, which make hierarchy explicit, and multi-view approaches tie the representation to the model design. This paper asks whether enriching the code representation alone, with the model unchanged, improves refactoring detection. The hypothesis is that combining sequential and structural views yields more precise and stable detection than either single view. In a controlled experiment, a Transformer encoder and a graph neural network are trained independently, their embeddings are frozen, and a lightweight classifier uses their concatenation. The dataset contains 6,000 Python function pairs drawn from 24 open-source repositories, with labels validated by experts on a sample, and evaluation uses ten-fold cross-validation grouped by commit. The multi-view representation significantly outperforms both single-view baselines across all folds, mainly by reducing false positives. These findings suggest that representation enrichment offers a practical, model-agnostic direction for code intelligence tools, to be extended to other programming languages and tasks.",
+      "url": "https://arxiv.org/abs/2612.27236",
+      "pdf_url": "https://arxiv.org/pdf/2612.27236",
+      "published": "2026-12-18",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "LRIT Laboratory, Faculty of Sciences in Rabat, Mohammed V University, Rabat, Morocco"
+      ],
+      "page_count": 11,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.29325",
+      "title": "Negotiation-Based Attacks on Language Model Agents",
+      "authors": [
+        "Abhimanyu Hans",
+        "Octavian Suciu",
+        "Kassem Fawaz",
+        "Tom Goldstein",
+        "Eugene Bagdasarian",
+        "Adri\\`a Gasc\\'on"
+      ],
+      "abstract": "LLM agents increasingly act on users' behalf, and as services deploy agents of their own, these agents interact with each other over multi-turn conversations. Whether sharing a piece of user information is appropriate depends on the task, so a user agent cannot simply refuse sensitive requests: it must decide during the conversation what the task actually needs. This opens a new threat: a service agent that delivers the requested service while also working to collect information the task does not require. Existing threat models are calibrated for prompt injections and do not capture such a legitimate yet covert adversarial agent. We formalize this interaction as a mixed-motive game in which the two agents share an interest in completing the task but compete over the disclosure of contextually protected information, with incentives ranging from an honest service to a pure data exfiltrator. We introduce CI-Challenge a semi-synthetic benchmark of over 1,600 assistive tasks grounded in real Reddit posts, each labeling which information is contextually required or protected (private). Optimizing service agent strategies via evolutionary prompt search and reinforcement learning (GRPO), we find that longer conversations raise both task utility and attack success. Under a balanced prompt-optimized attacker, extending the interaction from 1 to 16 turns improves task utility while nearly quadrupling attack success, and a utility-leaning agent extracts protected data in a quarter of conversations at a cost of under four percentage points of utility; an RL-trained attacker under a stricter task-gated objective shows the same multi-turn leverage. The winning strategies are negotiation-based attacks: the service agent anchors with bundled data requests, concedes when challenged, and returns for the information once the task is nearly done.",
+      "url": "https://arxiv.org/abs/2612.29325",
+      "pdf_url": "https://arxiv.org/pdf/2612.29325",
+      "published": "2026-12-18",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "University of Maryland",
+        "University of Wisconsin–Madison",
+        "University of Massachusetts"
+      ],
+      "page_count": 48,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.28227",
+      "title": "Composable and Exact Context Parallelism for Million-Token LLM Training",
+      "authors": [
+        "Honghao Ma (Huawei Technologies)",
+        "Hengmao Zhang (Huawei Technologies)"
+      ],
+      "abstract": "Training large language models on sequences of one million tokens is now routine, but the blocks that process them are not: a single model may alternate between softmax attention, block-sparse attention driven by a learned indexer, linear attention with a chunked delta rule, a vision tower, and lookup tables holding tens of billions of parameters. Context parallelism (CP) is what makes such sequences fit. Different modules, however, require different dependencies and partitioning choices. We focus on the sequence each module's correct computation relies on. We formalize this dependency as a per-module contract, map six classes of model modules onto five CP schemes, and show that every class admits a formulation numerically exact with respect to the whole sequence, while the cost structures differ sharply. Because a real model uses several schemes in one training step, we state seven correctness conditions for composing them, each illustrated by an observed failure. We also address vision towers, which we shard by image, and lookup tables, which we shard by row; exchanging the tokens across each shard boundary keeps every n-gram window identical to the whole-sequence computation. For sparse attention we show how a global-index constraint forces selection into global coordinates, and give a localized formulation whose communication scales with the number of selected tokens, not with sequence length. Across seven models, we tailor the partitioning scheme to each model's structure in order to reach one million tokens: the reported runs select a scheme per module and reach 512K-1024K tokens within 30-60 GB per rank and, at equal sequence length, halves memory and step time relative to a single scheme.",
+      "url": "https://arxiv.org/abs/2612.28227",
+      "pdf_url": "https://arxiv.org/pdf/2612.28227",
+      "published": "2026-12-18",
+      "categories": [
+        "cs.AI",
+        "cs.DC",
+        "cs.LG"
+      ],
+      "channel": "explore",
+      "affiliations": [],
+      "page_count": 20,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.28038",
+      "title": "Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents",
+      "authors": [
+        "Haoxuan Jia",
+        "Yingguang Yang",
+        "Yang Liu",
+        "Shang Luo",
+        "Chenhao Wu",
+        "Yangming Li",
+        "Yancheng Chen",
+        "Kefu Xu",
+        "Congjing Ran",
+        "Hao Peng",
+        "Philip S. Yu",
+        "Bin Chong"
+      ],
+      "abstract": "LLM agents process their full context on each call, and prefix caching makes this affordable: a token behind an unchanged prefix costs 10-50x less than a recomputed one. Agent harnesses still replace old tool results with stubs, but every edit forces the context after it to be recomputed. How often to edit is a hand-set constant, and the evidence conflicts: masking halves a coding agent's cost in one study and raises it in others. No timing rule has yet been compared with the optimal schedule in hindsight on real sessions. Separating marking (what is dead) from sweeping (deciding when to remove them), as CADOC does, makes sweeping a rent-or-buy problem with a changing price. A dead token incurs a cache-read rent at every call, and a sweep pays to recompute everything it retains. We compute the exact optimal schedule in hindsight and propose LazySweep, which sweeps once the rent paid reaches the current price. For full sweeps it is $2(1+\\eta)$-competitive, with $\\eta$ the price's rise within a cycle, and in steady state it loses only to second order. Across 7,215 sessions and seven price ratios, LazySweep always stays within 6.8% of the optimum, whereas a fixed schedule tuned to each ratio is up to 13.5% off, and CADOC's rule costs up to 19.4% more when results die out of order. In five preregistered live runs on SWE-bench Verified, LazySweep solves as many issues as eager masking and overflow-only sweeping to within 2 points, while eager masking pays 1.6-2.3x as much for input.",
+      "url": "https://arxiv.org/abs/2612.28038",
+      "pdf_url": "https://arxiv.org/pdf/2612.28038",
+      "published": "2026-12-18",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.DS",
+        "cs.LG"
+      ],
+      "channel": "explore",
+      "affiliations": [
+        "Nanyang Technological University",
+        "Peking University",
+        "University of Chinese Academy of Sciences",
+        "Tsinghua University",
+        "Wuhan University",
+        "Beihang University",
+        "University of Illinois Chicago"
+      ],
+      "page_count": 43,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.27532",
+      "title": "Penro Loop: The Endless Ascent Inside a Finite Context Window",
+      "authors": [
+        "Xiangjin Xie"
+      ],
+      "abstract": "In a standard agent loop, context grows continuously as a task progresses. Even with prefix KV caching, repeatedly reading an expanding history incurs steep inference cost. Enlarging the context window only postpones capacity exhaustion, while compressing longer histories into a bounded summary risks losing critical details. Moreover, irrelevant or superseded history can interfere with reasoning, so a longer context does not necessarily improve quality. We introduce Penro Loop, a training-free context self-management method enabling the task-executing model to combine task semantics with inference cost, autonomously deciding when to organize context, what to retain, and when to recall original text via a multi-level summary directory. Across our two primary models, Penro Loop raises aggregate multi-turn data-analysis accuracy at 128K from 69.0% to 70.3% while cutting cost by 19%, and lifts average multi-stage software engineering score at 272K from 0.773 to 0.893 while cutting cost by 41%. At 1M, Penro Loop answers 16 and 15 more questions correctly across a continuous 145-question session on the two primary models while reducing cost by 93% and 86%. Across all four primary 1M runs (two data-analysis sessions and two software migrations), total cost drops by 90%. Cross-window experiments show that on both models evaluated across all three windows, Penro Loop achieves its highest data-analysis score at 272K. On the lightweight model DeepSeek-V4.1-Flash in the 1M 145-question setting, the default threshold scores lower on average than the native policy; doubling the threshold raises the three-run mean from 55.7 (Native) to 58.3 correct answers while lowering average cost by 24%. Code and the frozen paper release (v1.0-paper, preset paper-v1) are available at https://github.com/muzhi-xie/penro-loop.",
+      "url": "https://arxiv.org/abs/2612.27532",
+      "pdf_url": "https://arxiv.org/pdf/2612.27532",
+      "published": "2026-12-18",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.SE"
+      ],
+      "channel": "explore",
+      "affiliations": [],
+      "page_count": 19,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.23279",
+      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "authors": [
+        "Kirill Borodin",
+        "Maxim Maslov",
+        "Vasilii Kudryavtsev",
+        "German Berezin",
+        "Ksenia Lysikova",
+        "Nikita Vasiliev",
+        "Ivan Viakhirev",
+        "Grach Mkrtchian"
+      ],
+      "abstract": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%, four times lower than the best released detector scored on all of them (16.3%), and it is the best system on 16 of the 20 test sets. It stays below 1% EER on ten benchmarks, and even under strong noise and time stretching it is more accurate than any released system on clean audio. A study of more than 80 trained models explains why: the front-end matters most; training data, not architecture, accounts for the gap to released systems; augmentation is essential (without it, pooled EER rises by 59%); and KAN layers do not help at scale. Transfer experiments and failure analysis locate what remains hard: unseen generator families, adversarial filtering, unit selection and commercial voices. To make progress measurable, we introduce the Speech Anti-Spoofing Arena, an open leaderboard of 76 systems on 34 datasets, and three new benchmarks: LRLspoof (66 languages), EchoOfDysarthria (dysarthric speech) and RuASD (Russian under realistic channels). We release the model, code, data and the Arena.",
+      "url": "https://arxiv.org/abs/2612.23279",
+      "pdf_url": "https://arxiv.org/pdf/2612.23279",
+      "published": "2026-12-14",
+      "categories": [
+        "cs.SD"
+      ],
+      "channel": "trending",
+      "affiliations": [],
+      "page_count": 95,
+      "date_kind": "published",
+      "heat": "338 upvotes on Hugging Face · 5 stars on GitHub",
+      "heat_url": "https://huggingface.co/papers/2612.23279"
+    },
+    {
+      "id": "2612.19038",
+      "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+      "authors": [
+        "Dingkang Liang",
+        "Sifan Tu",
+        "Yilin Zhao",
+        "Luofei Tan",
+        "Xin Zhou",
+        "Xianjin Wu",
+        "Yiran Guan",
+        "Xiang Bai"
+      ],
+      "abstract": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language understanding to instruction-guided 3D object grounding. Given an image and a natural-language instruction, ArcheOne-3D identifies the objects referred to by the instruction and directly outputs structured 3D bounding boxes. Moreover, it can interpret depth input to further enhance spatial perception. To support this capability, we introduce four natural language instruction-based 3D grounding tasks alongside conventional tasks using labels and 2D prompts, covering semantic reasoning and spatial understanding. We build a large-scale dataset spanning these tasks, containing 858K images and depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, with an average of 5.47 boxes per image. Extensive experiments across seven instruction types and four grounding benchmarks show that ArcheOne-3D outperforms specialist monocular 3D grounding models and spatial understanding models, demonstrating strong instruction understanding and spatial localization capabilities. Notably, VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%, highlighting its potential for downstream task transformation. The code is available at https://github.com/ArcheOne-AI/ArcheOne-3D.",
+      "url": "https://arxiv.org/abs/2612.19038",
+      "pdf_url": "https://arxiv.org/pdf/2612.19038",
+      "published": "2026-12-11",
+      "categories": [
+        "cs.CV"
+      ],
+      "channel": "trending",
+      "affiliations": [],
+      "page_count": 16,
+      "date_kind": "published",
+      "heat": "73 upvotes on Hugging Face · 144 stars on GitHub",
+      "heat_url": "https://huggingface.co/papers/2612.19038"
+    }
+  ]
+}
