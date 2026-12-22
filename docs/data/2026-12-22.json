@@ -1,0 +1,336 @@
+{
+  "date": "2026-12-22",
+  "candidate_count": 755,
+  "papers": [
+    {
+      "id": "2612.29911",
+      "title": "Compiling Natural Language Governance into Executable Enforcement Systems for AI Agents",
+      "authors": [
+        "Sadat Shahriar",
+        "Chao Shang",
+        "Wanyu Du",
+        "Rui Dong",
+        "Min Bai",
+        "Sandesh Swamy"
+      ],
+      "abstract": "AI agentic autonomy must remain within organizational, safety, privacy, and operational constraints while in production. As policy decisions may depend on various surfaces of the agent environment, e.g., tool arguments, user attributes, session state, and semantic signals derived from agent inputs or outputs, natural-language instructions or direct policy-to-code translation alone are inadequate for reliable governance enforcement. We present an environment-aware framework that first constructs policy-relevant agent environments and generates natural-language governance policies over them. Given a policy and its environment, our compiler then builds the information needed for enforcement and translates the policy into executable Cedar, a formal authorization language to write policies. Across 20 domains and 12k policies, our framework achieves 98.9\\% schema-valid compilation and 92.6\\% closed-loop authorization accuracy and shows that reliable agent governance depends on grounding policies in the runtime environment in which they are enforced.",
+      "url": "https://arxiv.org/abs/2612.29911",
+      "pdf_url": "https://arxiv.org/pdf/2612.29911",
+      "published": "2026-12-21",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "AWS AI Labs"
+      ],
+      "page_count": 15,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.30302",
+      "title": "Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents",
+      "authors": [
+        "Haoran Li",
+        "Yulin Chen",
+        "Yuxuan Liu",
+        "Wenbin Hu",
+        "Huihao Jing",
+        "Haochen Shi",
+        "Sirui Zhang",
+        "Sirui Han",
+        "Shuai Wang",
+        "Yangqiu Song"
+      ],
+      "abstract": "Agent skills encode vital domain knowledge and procedures to help agents generalize to unfamiliar tasks. As agents execute skills in real environments, these agents may access sensitive data or invoke system privileges that are unnecessary for the given task. Existing coding-agent benchmarks primarily evaluate whether an agent completes a task successfully, but do not assess whether it completes the task using only the minimal data and privileges required. To assess whether the minimization principle holds, we introduce Workflow Analyzer to identify potential privacy and security vulnerabilities in skill-conditioned coding agents and patch existing tasks to capture these overlooked risks through iterative task evolution. Following Workflow Analyzer, we present Patch-Bench, which contains 100 synthetic coding tasks constructed from existing skill-use tasks with functionally benign but security-relevant minimization requirements. Patch-Bench turns identified potential risks into reproducible and verifiable tests. For each task, we let agents run on Docker environments with independent utility and safety verifiers. This design distinguishes task competence from least-privilege execution. Patch-Bench enables systematic measurement of whether skill-using agents can preserve task utility while minimizing data exposure and operational authority. We conduct comprehensive evaluations on Patch-Bench to validate that existing benign skill-use agents may unintentionally request excessive data access and privileges out of the task scope. The results further suggest that functional success does not guarantee adherence to data-access and privilege boundaries during agent execution. Our code and benchmark are available at https://github.com/teapotliid/patchbench, and the task catalog and leaderboard are hosted at https://teapotliid.github.io/patchbench/.",
+      "url": "https://arxiv.org/abs/2612.30302",
+      "pdf_url": "https://arxiv.org/pdf/2612.30302",
+      "published": "2026-12-21",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "The Hong Kong University of Science and Technology",
+        "National University of Singapore"
+      ],
+      "page_count": 25,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.30548",
+      "title": "SynForge: Agentic AI-assisted Secured High-Level Synthesis for Integrated Circuits",
+      "authors": [
+        "Tishya Sarma Sarkar",
+        "Upasana Mandal",
+        "Sarani Bhattacharya",
+        "Debdeep Mukhopadhyay"
+      ],
+      "abstract": "AI-driven chip design is reshaping electronic design automation (EDA). As Moores Law slows and 3D stacking and chiplet architectures gain traction, AI-enabled toolchains are expected to automate more of the design flow, leaving manual input to specialized tasks. Recent advances in large language models (LLMs) have accelerated hardware-design automation, especially hardware description language (HDL) generation. Yet the key challenge extends beyond code generation: designs must also be reliable, synthesizable, and secure. In cryptographic circuits, even small implementation differences can introduce unintended information leakage through side channels, including in designs intended to be protected. We present an AI-powered EDA framework that generates synthesized gate-level netlists for complex hardware designs. While most existing AI-driven tools focus on behavioral HDL generation, our framework addresses the synthesis stage. To our knowledge, it is the first to generate both generic gate-level and technology-mapped netlists targeting contemporary open-source process design kits (PDKs). Few existing tools address security-aware design, and generated HDL may still contain vulnerabilities. Our framework generates masking-enabled netlists using a retrieval-augmented generation (RAG) knowledge base and a multi-agent pipeline. Specialized agents handle security-primitive selection, synthesis planning, and technology mapping, while the knowledge base supplies security templates and implementation constraints. An iterative generate-check-refine workflow validates candidate netlists for structural correctness, masking compliance, and technology compatibility before finalization. This approach helps reduce hallucinations and enables the generation of synthesis-ready secure hardware.",
+      "url": "https://arxiv.org/abs/2612.30548",
+      "pdf_url": "https://arxiv.org/pdf/2612.30548",
+      "published": "2026-12-21",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Indian Institute of Technology, Kharagpur, India"
+      ],
+      "page_count": 7,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.31144",
+      "title": "Certified Taps: Private White-Box Monitoring for Agentic Supply Chains",
+      "authors": [
+        "Mark Chen",
+        "Andr\\'es F\\'abrega",
+        "James Austgen",
+        "Samuel Breckenridge",
+        "Amy Zhao",
+        "Dani Vilardell",
+        "Sarah Allen",
+        "Giulia Fanti",
+        "Ari Juels"
+      ],
+      "abstract": "Frontier machine learning (ML) labs today increasingly rely on white-box monitoring mechanisms for runtime safety interventions. Such mechanisms introspect into the internals of a model, allowing for more accurate and cost-effective safety decisions. However, modern agentic systems are assembled via complex software supply chains, that combine components from many different providers. Deploying white-box mechanisms across multi-provider agentic systems remains a challenge, as component providers might not offer honest, untampered access to them. As a result, unlike those of frontier labs, safety mechanisms for agentic supply chains are mostly black-box, i.e., oblivious to the internal state of components sourced from other parties. We introduce certified taps (CTs), a new class of white-box monitoring mechanisms that can be securely exposed by an agent or model provider to a downstream relying user to facilitate secure composition of agentic components. CTs carry evidence for relying users that: (1) the underlying CT monitoring mechanism has undergone a third-party evaluation in a protocol that cannot be subverted by a cheating agent provider, and (2) the agent and its CT are deployed without tampering or modification during runtime. Conversely, for agent providers, CTs ensure agent confidentiality, revealing no direct information about agent or model internals. We provide a simple, general-purpose framework for CT construction from any white-box monitoring mechanism. We prove the security of our framework in a cryptographic security model, and use trusted execution environments (TEEs) to experimentally demonstrate our framework's practicality.",
+      "url": "https://arxiv.org/abs/2612.31144",
+      "pdf_url": "https://arxiv.org/pdf/2612.31144",
+      "published": "2026-12-21",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Stanford University",
+        "Carnegie Mellon University"
+      ],
+      "page_count": 19,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.30697",
+      "title": "Canaries in the Harness: Investigating Instruction Compliance in Coding Agents",
+      "authors": [
+        "Christoph Treude"
+      ],
+      "abstract": "Repository instruction files such as AGENTS.md tell coding agents how to work, but checking whether an agent followed them means judging every rule of every run. We ask whether compliance with one planted, automatically checkable instruction can serve as a proxy for compliance with the rest. We introduce harness canaries, planted instructions that can be checked automatically, and evaluate one in 311 completed GPT-4.1 mini runs on 42 tasks, examining seven checkable obligations and three rules that need judgment. Canary failure coincided most strongly with omitted commits (85% vs. 39%), with smaller differences for other checkable obligations and almost none for the three rules that need judgment. These findings suggest that canary failure may be informative about some instruction types but not others, and they motivate research into whether targeted canaries can identify which runs and instructions require more expensive evaluation.",
+      "url": "https://arxiv.org/abs/2612.30697",
+      "pdf_url": "https://arxiv.org/pdf/2612.30697",
+      "published": "2026-12-21",
+      "categories": [
+        "cs.SE"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Singapore Management University"
+      ],
+      "page_count": 5,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.30482",
+      "title": "Managing Per-Thread State in C++ Across Threading APIs and Implementations: An Experimental Study and Guidelines",
+      "authors": [
+        "Daniel Langr"
+      ],
+      "abstract": "Libraries used by multithreaded programs often keep per-thread state in threads created by the program. Whether such state is managed correctly depends on the mechanism for thread-local data, the threading API and its implementation, the form of the library, and how threads are reused and ended. We study this configuration space experimentally for C++ on Linux, with OpenMP in three implementations, C++ threads, POSIX threads, and oneTBB. Based on the findings, we derive guidelines for developers of libraries and programs on managing per-thread state both correctly and efficiently. Their purpose is safer multithreaded software in the future: libraries and programs that follow them can be combined regardless of how their threads are created. The recommended design needs no per-thread calls by the program, only standard C++, and a few nanoseconds per access. To be effective in practice, the guidelines are also provided as instruction files and skills for AI coding agents. In an evaluation with two large language models, they made an agent produce code that passed all checks of the study more often, at 1.2 to 2.3 times as many tokens.",
+      "url": "https://arxiv.org/abs/2612.30482",
+      "pdf_url": "https://arxiv.org/pdf/2612.30482",
+      "published": "2026-12-21",
+      "categories": [
+        "cs.DC",
+        "cs.SE"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Czech Technical University in Prague"
+      ],
+      "page_count": 18,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.29676",
+      "title": "Newer Models, Same Mistakes: Measuring Package Hallucination Across Successive Language Model Releases",
+      "authors": [
+        "Ruining Yang",
+        "Nick Nikiforakis"
+      ],
+      "abstract": "Developers are increasingly relying on large language models (LLMs) to generate code. Existing research indicates that LLMs are prone to hallucinating nonexistent package names. This creates a potential supply chain attack: attackers can register these names on public package registries (such as PyPI) and hijack code generated by an LLM. Although model providers frequently release model updates, it remains unclear whether newer releases produce fewer such package hallucinations than older ones. In this paper, we investigate package hallucination across different model releases through a two-part analysis. First, we review nine related studies, summarizing their evaluation methodologies and synthesizing their agreements and disagreements regarding package hallucination. We find that due to the differences among these studies in their prompts and measurement methods, their results cannot be combined and their comparisons within a model family reach different conclusions. To address this gap, we evaluate the results of 25 releases across six commercial and open-weight model families by using the same prompts. Our results show that newer model releases do not consistently reduce package hallucination. Within the same model family, one upgrade actually increased the hallucination rate on every prompt set, while the subsequent upgrade reduced the rate on every prompt set. Therefore, even if developers use the latest models, they still expose themselves to the risks brought by hallucinated package names. When conducting further analysis on these packages, we found that 241 hallucinated package names were registered on PyPI only after the release of a model that produced them. Our findings indicate that developers must carefully verify each package name before installation, while model providers also need to test each new release for package hallucination prior to deployment.",
+      "url": "https://arxiv.org/abs/2612.29676",
+      "pdf_url": "https://arxiv.org/pdf/2612.29676",
+      "published": "2026-12-21",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.CR"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Stony Brook University"
+      ],
+      "page_count": 13,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.30824",
+      "title": "Where to Recompute: Learning Recoverability for Compute-Efficient LLM Reasoning",
+      "authors": [
+        "Haoyu Wang",
+        "Guangyuan Dong",
+        "Xiaoguang Zhu",
+        "Jiachen Luo",
+        "Haoran Liu",
+        "Liang He"
+      ],
+      "abstract": "Test-time computation strengthens large language model reasoning only when the additional work changes the answer that the system ultimately returns, so deciding where and how much to recompute is central to compute-efficient inference. Existing methods face two challenges in making this decision. First, they target candidate correctness, continuation progress, or search coverage, yet a frozen selector can reject a repair or let a higher-scoring error replace a correct answer, so better generation does not by itself yield a better returned answer. Second, question-level allocation does not directly estimate the post-selection value of retaining a particular prefix and assigning it a continuation budget. To address the first challenge, we propose Recoverability-Aware Value of Computation (RAVEC), which learns the post-selection repair and damage of each prefix intervention from randomized same-parent interventions with a frozen generator and selector, and we prove a selector-gating identity under which changing only the selector can reverse the optimal intervention. To address the second challenge, we develop finite-horizon control over reopening positions, suffix budgets, and stopping, prove that path information improves on the best coarser policy exactly when its decision value exceeds estimation regret, and sharpen within-parent action ordering through parent-centered fitting without additional rollouts. Across 14 open models and 12 benchmarks, RAVEC improves core macro accuracy over adapted persistent-pool search (PB-SMC) by 1.34 points on average at equal expected operations, and at matched accuracy it reduces computation by 20.8% on MATH-500 and 25.4% on LiveCodeBench, and by 8.9% and 10.2% relative to a tuned full-pool PB-SMC variant with broader historical-prefix access.",
+      "url": "https://arxiv.org/abs/2612.30824",
+      "pdf_url": "https://arxiv.org/pdf/2612.30824",
+      "published": "2026-12-21",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "channel": "explore",
+      "affiliations": [
+        "Nankai University",
+        "NExT Research Centre, National University of Singapore",
+        "Stanford University",
+        "Technical University of Munich",
+        "The Chinese University of Hong Kong"
+      ],
+      "page_count": 59,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.30161",
+      "title": "GateTree: Gated Context Sharing for Adaptive Multi-Agent Collaboration",
+      "authors": [
+        "Chen Han",
+        "Xijin Tang",
+        "Wenxiang Jiao",
+        "Yuan Lu",
+        "Guo Yi"
+      ],
+      "abstract": "Parallel multi-agent systems share intermediate findings to coordinate different solution paths. As these paths evolve, however, shared information can become outdated or inapplicable, propagating unsupported assumptions and causing redundant work. Effective collaboration requires selecting information that remains relevant to each branch and adapting its plan accordingly. We introduce GateTree, a multi-agent framework that couples shared-context management with adaptive planning. GateTree maintains two concurrent branches with complementary conservative and exploratory strategies. A GateAgent checks the provenance and scope of shared records and selects context for each branch. An adaptive planner then uses this context and execution feedback to revise branch objectives and verification targets, preserving useful progress while addressing unresolved requirements. Across SWE-bench Pro, text-only HLE, and GAIA2, GateTree achieves the highest average Pass@2 under both backbone models while reducing cost by an average of 30.17% relative to each setting's strongest Pass@2 baseline. Replacing active context management with passive sharing reduces Pass@2 by 11.67 points across three ablation runs. Further analysis shows that selective delivery is most beneficial for long contexts with sparse relevant evidence, whereas full-context delivery can be more effective when relevant evidence is dense.",
+      "url": "https://arxiv.org/abs/2612.30161",
+      "pdf_url": "https://arxiv.org/pdf/2612.30161",
+      "published": "2026-12-21",
+      "categories": [
+        "cs.MA"
+      ],
+      "channel": "explore",
+      "affiliations": [
+        "State Key Laboratory of Mathematical Sciences, Academy of Mathematics and Systems Science, Chinese Academy of Sciences",
+        "School of Advanced Interdisciplinary Sciences, University of Chinese Academy of Sciences"
+      ],
+      "page_count": 28,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.29954",
+      "title": "Early Memories Don't Fade Easily: On the Difficulty of Unlearning Pretraining Knowledge",
+      "authors": [
+        "Ali Ebrahimpour Boroojeny",
+        "Yian Wang",
+        "Varun Chandrasekaran"
+      ],
+      "abstract": "Machine unlearning aims to remove the influence of specific training data from a deployed model. Existing benchmarks introduce the forget set through a brief fine-tuning stage after pretraining, so they primarily evaluate the removal of recently acquired knowledge. In practice, however, deletion requests may concern data encountered during pretraining itself. Whether these two settings are equally difficult remains poorly understood. We study how the stage at which knowledge is acquired affects its subsequent removal. We hypothesize that data introduced earlier and maintained during training can become more strongly integrated with representations that are subsequently reused, whereas data introduced later may induce more localized changes. We theoretically analyze this training-history effect, first characterizing how forget-set influence accumulates along the optimization trajectory and then showing, in a two-layer linear model, that earlier introduction of the forget data leads to greater parameter displacement from the retain-only solution through shared feature directions. We further establish a monotonic ordering in function-space discrepancy and a stage-dependent lower bound on geometric unlearning cost. To test this hypothesis, we train language models from scratch while controlling when the forget set is introduced. Across different models, unlearning methods, and evaluation metrics, we find that knowledge maintained from earlier stages of pretraining is consistently more difficult to remove than the same knowledge introduced later. These results show that two models can fit the same forget data similarly yet differ substantially in how that knowledge is represented in their parameters and how readily it can subsequently be removed, depending on when the data entered training.",
+      "url": "https://arxiv.org/abs/2612.29954",
+      "pdf_url": "https://arxiv.org/pdf/2612.29954",
+      "published": "2026-12-21",
+      "categories": [
+        "cs.LG"
+      ],
+      "channel": "explore",
+      "affiliations": [
+        "University of Illinois at Urbana-Champaign"
+      ],
+      "page_count": 35,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.31363",
+      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+      "authors": [
+        "Yang Liu",
+        "Zhenwei Wang",
+        "Yijia Guo",
+        "Pengfei Wang",
+        "Chenjie Cao",
+        "Junta Wu",
+        "Penghao Zhao",
+        "Jinhao Zhang",
+        "Junran Peng",
+        "Tengfei Wang",
+        "Chunchao Guo",
+        "Zhaoxiang Zhang"
+      ],
+      "abstract": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA). FDA jointly updates a fixed-size recurrent state using all tokens in an incoming frame, with content-adaptive write strengths. This frame-wise delta rule enables bidirectional intra-frame interaction while preserving cross-frame causality. Equipped with the bespoke chunkwise update implementation, it reduces module-level peak memory by approximately 40% compared with token-wise KDA. Anchored sliding-window attention complements recurrent memory with local correspondence, while intermediate camera supervision and residual relative pose refinement support geometric feature learning and trajectory estimation. On the extended SpatialBench Dense benchmark covering 119 scenes from 16 datasets, Direct Mode already surpasses competing streaming and optimization-based methods in AUC@30, depth accuracy, and point-cloud F-Score, improving these metrics by 2.6, 9.7, and 4.6 percentage points, respectively, over the strongest competing result for each metric. Additional reconstruction results are presented in the supplementary videos.",
+      "url": "https://arxiv.org/abs/2612.31363",
+      "pdf_url": "https://arxiv.org/pdf/2612.31363",
+      "published": "2026-12-18",
+      "categories": [
+        "cs.CV"
+      ],
+      "channel": "trending",
+      "affiliations": [
+        "NLPR, MAIS, Institute of Automation, Chinese Academy of Sciences",
+        "Peking University",
+        "Hong Kong Polytechnic University",
+        "University of Science and Technology Beijing"
+      ],
+      "page_count": 25,
+      "date_kind": "published",
+      "heat": "82 upvotes on Hugging Face · 107 stars on GitHub",
+      "heat_url": "https://huggingface.co/papers/2612.31363"
+    },
+    {
+      "id": "2612.27404",
+      "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+      "authors": [
+        "Jin Hyeon Kim",
+        "Seonghu Jeon",
+        "Hyunkoo Lee",
+        "Tongmin Kim",
+        "Junsu Kim",
+        "MinSeo Kim",
+        "Jiwon Kang",
+        "Junhyeok Choi",
+        "Suhwan Choi",
+        "Jaeyoon Jung",
+        "Woojin Cheong",
+        "Jaeeun Lee",
+        "Kyochul Jang",
+        "Jisang Han",
+        "Hyeongmin Lee",
+        "Yuke Zhu",
+        "Danfei Xu",
+        "Jiajun Wu",
+        "Marc Pollefeys",
+        "Sunghwan Hong",
+        "Youngjae Yu",
+        "Seungryong Kim",
+        "Yunsung Lee"
+      ],
+      "abstract": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduce COOK-E (COllaborative Open Kitchen-Evaluation), an HRC benchmark comprising five long-horizon kitchen tasks designed to capture the diverse challenges of real-world collaboration, including sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. We develop an adaptive human partner that integrates a vision-language model (VLM) with a custom-built state engine to facilitate dynamic collaboration. Evaluations of frontier generalist embodied agents, including GPT-6 Astra, Gemini 4 Argon, Claude Opus 5.5, and Claude Fable 5.2, as well as vision-language-action (VLA) models, show that, on average, human-robot teams perform worse than humans working alone in both simulation and the real world. These robot failures do not arise from a single capability bottleneck but rather from the compounding effects of imprecise manipulation, insufficient planning, and high inference latency, which collectively obstruct shared workspaces and require human recovery. Our metrics capture episode completion, team efficiency, human burden, human delayed time, robot contribution, and robot response, providing a comprehensive assessment of collaborative performance.",
+      "url": "https://arxiv.org/abs/2612.27404",
+      "pdf_url": "https://arxiv.org/pdf/2612.27404",
+      "published": "2026-12-16",
+      "categories": [
+        "cs.RO"
+      ],
+      "channel": "trending",
+      "affiliations": [],
+      "page_count": 34,
+      "date_kind": "published",
+      "heat": "51 upvotes on Hugging Face · 21 stars on GitHub",
+      "heat_url": "https://huggingface.co/papers/2612.27404"
+    }
+  ]
+}
