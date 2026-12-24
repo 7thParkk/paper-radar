@@ -1,0 +1,324 @@
+{
+  "date": "2026-12-24",
+  "candidate_count": 810,
+  "papers": [
+    {
+      "id": "2612.37414",
+      "title": "From Detection to Fixing: A Root-Cause-Driven Agentic Repair Framework for RTL Power Side-Channel Leakage",
+      "authors": [
+        "Yingjie Xia",
+        "Hao Tong",
+        "Li Kuang",
+        "Jiaji He",
+        "Qian Peng"
+      ],
+      "abstract": "RTL power side-channel (PSC) leakage assessment can detect leakage weaknesses in chip design, but automated repair from these observations remains limited: leakage observations do not reveal the leakage root cause; large language models (LLMs) still lack the knowledge required for PSC leakage repair; a repair may itself introduce new leakage. To address these limitations, this paper presents a root-cause-driven agentic repair framework for RTL PSC leakage. First, the framework adopts a root-cause localization method based on leakage propagation graph analysis, which traces secret-related paths backward and aggregates leakage observations into repair root causes to reduce area overhead. Second, we build a security rule library for PSC leakage repair from prior studies and repair cases, refine its applicability conditions and constraints through local RTL validation, and use it to guide the planning, repair, and review agents. Finally, we adopt a verification-feedback mechanism that re-checks every repaired design with functional regression, synthesis, and leakage reassessment, iterating until no residual leakage is detected or the iteration budget is exhausted. Across all four evaluated cores, the repaired designs pass whole-core TVLA and occupy 4.4%-38.9% less mapped area than the smallest compared TVLA-passing baseline for each core. Through FPGA testing of the repaired AES, the first key byte cannot be recovered by the first-order correlation power analysis (CPA) with 100,000 power traces, showing significant improvement in leakage protection. Our code and data will be made available.",
+      "url": "https://arxiv.org/abs/2612.37414",
+      "pdf_url": "https://arxiv.org/pdf/2612.37414",
+      "published": "2026-12-23",
+      "categories": [
+        "cs.CR"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Hangzhou Dianzi University",
+        "Central South University",
+        "Tianjin University"
+      ],
+      "page_count": 7,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.36199",
+      "title": "DeFusion: Decompiling Large Neural Networks from Optimized x86 Binaries",
+      "authors": [
+        "Lianjing Wang",
+        "Rufeng Liu",
+        "Yufeng Zhang",
+        "Kenli Li",
+        "Zhenbang Chen",
+        "Ji Wang"
+      ],
+      "abstract": "Deployed neural networks are often distributed solely as optimized, stripped binaries. Compilation obscures high-level model information, including operator types, computation graph topology, tensor shapes, operator attributes, and model parameters. Recovering this information is essential for white-box security analysis of deployed neural networks. However, existing neural-network binary decompilation methods primarily target conventional convolutional neural networks (CNNs) and cannot handle large-scale neural networks such as Transformers and large language models (LLMs). The primary challenges arise from complex operator fusion introduced by modern AI compilers. In this work, we present DeFusion, the first decompilation framework capable of decompiling LLMs from optimized x86 binaries. DeFusion combines the semantic reasoning capabilities of LLMs with precise static and dynamic program analysis to recover primitive operators within fused operators, their topology, attributes, and tensor shapes, model parameters, and the overall computation graph. We evaluate DeFusion on 18 neural networks spanning CNNs, Transformers, and LLMs, including models with more than seven billion parameters. DeFusion successfully decompiles all 18 models end to end and recovers complex fused operators containing up to eleven primitive operators. These results demonstrate that DeFusion extends neural-network binary decompilation beyond conventional CNNs to Transformers and LLMs.",
+      "url": "https://arxiv.org/abs/2612.36199",
+      "pdf_url": "https://arxiv.org/pdf/2612.36199",
+      "published": "2026-12-23",
+      "categories": [
+        "cs.CR",
+        "cs.LG"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "LIANJING WANG, Hunan University, China",
+        "RUFENG LIU, Hunan University, China",
+        "YUFENG ZHANG, Hunan University, China",
+        "KENLI LI, College of Information Science and Engineering, National Supercomputing Center in Changsha",
+        "Hunan University, China",
+        "ZHENBANG CHEN, College of Computer, National University of Defense Technology, China",
+        "JI WANG, National University of Defense Technology, China"
+      ],
+      "page_count": 25,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.37007",
+      "title": "S3C2 Summit 2026-02: Industry Secure Supply Chain Summit",
+      "authors": [
+        "Ranindya Paramitha",
+        "Michel Cukier",
+        "William Enck",
+        "Christian K\\\"astner",
+        "Alexandros Kapravelos",
+        "Dominik Wermke",
+        "Laurie Williams"
+      ],
+      "abstract": "The software supply chain enables practitioners to engineer scalable software systems, yet it also presents attack vectors. The recent rise of Artificial Intelligence (AI) and Large Language Models (LLMs) has brought benefits for securing the software supply chain, but also poses security risks. At the same time, software supply chain attacks are not only becoming more frequent but also more sophisticated. These opportunities and challenges encouraged efforts to strengthen software supply chain security by both the software industry and the U.S. government. Various practices and initiatives have been implemented to address the rapidly evolving software supply chain landscape. To foster collaborations and facilitate a focused discussion among industry practitioners on software supply chain security, three researchers from the NSF-backed Secure Software Supply Chain Center (S3C2) organized an Industry Secure Software Supply Chain Summit on February 12th, 2026. This Summit focused on six major topics in software supply chain security: malicious commits, LLMs and the software supply chain, end-of-life/deprecated/unmaintained/abandoned components, vulnerable dependencies, build infrastructure, and culture. This report summarizes the main ongoing themes that build on previous summits and highlights the new ideas/themes that have emerged in this particular Summit.",
+      "url": "https://arxiv.org/abs/2612.37007",
+      "pdf_url": "https://arxiv.org/pdf/2612.37007",
+      "published": "2026-12-23",
+      "categories": [
+        "cs.CR"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "North Carolina State University, Raleigh, NC, USA",
+        "University of Maryland, College Park, MD, USA",
+        "§Carnegie Mellon University, Pittsburgh, PA, USA"
+      ],
+      "page_count": 10,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.37651",
+      "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+      "authors": [
+        "Yifeng Ding",
+        "Zhe Wang",
+        "Haoyu Zhai",
+        "Xinzhuo Li",
+        "Xiaona Zhou",
+        "Ismini Lourentzou",
+        "Lingming Zhang",
+        "Gang Wang"
+      ],
+      "abstract": "Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities. Integrating security review into these agents requires feedback that supports successful repair within a limited execution budget. In this paper, we introduce PurpAgent Harness, the first scaffold that seamlessly integrates security reasoning into coding agents. Its key idea is to translate repository evidence into explicit security obligations that guide verification and repair in the original coding trajectory. We further develop PurpAgent 27B by applying mutual supervised fine-tuning on synthesized coding and security-review trajectories, equipping a single model to perform both agent roles natively. On SusVibes, PurpAgent Harness improves the joint functional and security pass rate (SecPass) by 2.15-14.52 percentage points over mini-SWE-agent across seven LLM backends, while maintaining or improving the functional pass rate (FuncPass) in general. Within the same harness, PurpAgent 27B achieves 36.56% FuncPass and 17.74% SecPass, improving over its base model by 11.29 and 6.99 percentage points, respectively, and leading open-source models of comparable size on both metrics. Third-party red-teaming further shows that PurpAgent Harness increases the proportion of Secure Apps from 35.0% to 55.0% with PurpAgent 27B, demonstrating improved robustness against adaptive exploitation attempts.",
+      "url": "https://arxiv.org/abs/2612.37651",
+      "pdf_url": "https://arxiv.org/pdf/2612.37651",
+      "published": "2026-12-23",
+      "categories": [
+        "cs.CR",
+        "cs.CL",
+        "cs.LG",
+        "cs.SE"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "University of Illinois Urbana-Champaign"
+      ],
+      "page_count": 12,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.36500",
+      "title": "VERA: Verified Evidence Retrieval and Alignment for RAG-based Vulnerability Detection",
+      "authors": [
+        "Jingdong Zhang",
+        "Zengguan Tian",
+        "Ruyun Wang",
+        "Yu Yu",
+        "Hongyu Zhang",
+        "Chen Lyu"
+      ],
+      "abstract": "Large language models (LLMs) show promise for automated vulnerability detection, but Retrieval-Augmented Generation (RAG) detectors remain unreliable in deployment-oriented settings. The bottleneck is often an evidence mismatch rather than context quantity: existing pipelines retrieve entire functions or coarse code chunks by lexical overlap or generic code similarity, mixing vulnerability-determining statements with irrelevant logic. Such contexts may resemble queries without aiding decisions. We propose VERA (Verified Evidence Retrieval and Alignment), an evidence-aligned RAG framework for vulnerability detection. VERA (1) constructs a knowledge base of path-validated vulnerability evidence slices from vulnerable code, fixing patches, and program structure, (2) trains a retriever with classifier-conditioned soft usefulness labels to optimize retrieval for decision utility rather than generic code similarity, and (3) separates retriever learning from classifier adaptation through disjoint data roles and fresh classifier reconstruction to reduce confirmation bias and co-adaptation. On PrimeVul and the external SVEN dataset, VERA achieves the best F1 in the main comparison, reaching 0.8048 and 0.6946, respectively, and outperforming the strongest non-VERA baseline by 5.24 and 4.68 F1 points. On the DiverseVul held-out set, VERA reaches an F1 of 0.7059 with Qwen-7B, improving over adaptation without retrieval by 8.34 F1 points. In zero-shot RAG, VERA-Retriever improves PrimeVul precision by 25.75 percentage points and raises F1 from 0.4226 to 0.6590 over Vul-RAG. Ablation studies show that verified evidence construction, usefulness-aligned retrieval, and fresh classifier reconstruction provide complementary gains. Our results suggest vulnerability-oriented RAG should prioritize verifiable, decision-relevant historical evidence over larger, less targeted context.",
+      "url": "https://arxiv.org/abs/2612.36500",
+      "pdf_url": "https://arxiv.org/pdf/2612.36500",
+      "published": "2026-12-23",
+      "categories": [
+        "cs.SE"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Shandong Normal University, Jinan, China",
+        "Institute of Information Engineering, Chinese Academy of Sciences, Beijing, China",
+        "Chongqing University, Chongqing, China"
+      ],
+      "page_count": 13,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.35593",
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "authors": [
+        "Chang Nie",
+        "Xiaoyu Liu",
+        "Yuhao Ji",
+        "Shaoqi Dong",
+        "Yuxuan Du",
+        "Chaoyou Fu"
+      ],
+      "abstract": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low-latency GUI control with on-demand deliberate planning. Third, we pair a compact rolling context with on-demand recall of raw interaction history, bounding context length without losing memory details. Coupling these designs enables responsive desktop collaboration and reliable long-horizon computer use. We conduct experiments to validate the effectiveness of MiniSkydive. On desktop tasks, MiniSkydive matches deliberative CUAs on OSWorld-Verified with 18.4% fewer steps while surpassing the real-time CUA Freefall by 28.1%. On our controlled real-time benchmark Skydive-Arena, we reveal a clear gap between current open-source agents and closed-source Skydive, yet MiniSkydive still surpasses the real-time CUA Open-Skydive by 22.6% in normalized score. For streaming interaction on OmniInteract, it outperforms all full-duplex and omni-modal baselines (e.g., Gemini 2.5 Flash Live and MiniCPM-o 4.5) by at least 12.9% in Global IA-QTF1, delivering a more responsive and reliable user experience.",
+      "url": "https://arxiv.org/abs/2612.35593",
+      "pdf_url": "https://arxiv.org/pdf/2612.35593",
+      "published": "2026-12-23",
+      "categories": [
+        "cs.CL"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Nanjing University"
+      ],
+      "page_count": 26,
+      "date_kind": "announced",
+      "heat": "87 upvotes on Hugging Face · 851 stars on GitHub",
+      "heat_url": "https://huggingface.co/papers/2612.35593"
+    },
+    {
+      "id": "2612.35982",
+      "title": "Prompting Strategies and Confidence Filtering in Agentic LLM Vulnerability Detection: An Empirical Study",
+      "authors": [
+        "Michele Lizzit",
+        "Marino Miculan",
+        "Vincenzo Riccio"
+      ],
+      "abstract": "Large Language Model (LLM) agents are increasingly used for vulnerability detection. They often leverage confidence filters and non-neutral prompts, e.g., instructing the model to act like an expert, telling it that a vulnerability is present, or framing the task as identifying \"the one real bug\" among false leads. However, the effects of these strategies on detection performance and cost have not been systematically evaluated empirically. We conduct a controlled study using a fixed agentic vulnerability scanner, varying how the investigating LLM is prompted and how confidence is used to filter its findings. We evaluate three non-neutral prompting strategies, individually and in combination (i.e., expert persona, assumption injection, and needle framing), alongside two confidence-filtering mechanisms. We assess prompting strategies and confidence filters on two open-weight LLMs across 11 real-world Python repositories containing confirmed Remote Code Execution CVEs from EyeballVul and replicate the main comparisons on VulnGym. Non-neutral prompting yields modest, model-dependent F1 improvements while increasing costs, with the assumption injection prompting strategy emerging as the most promising component. Filtering reports with a checklist of concrete exploit evidence consistently outperforms filtering by the model's self-reported confidence in all considered settings (ROC-AUC 0.68 to 0.70 against 0.47 to 0.54). Our findings suggest treating aggressive vulnerability-detection prompts as configurations to test, not templates to copy blindly, and grounding confidence in explicit exploit evidence rather than model self-report.",
+      "url": "https://arxiv.org/abs/2612.35982",
+      "pdf_url": "https://arxiv.org/pdf/2612.35982",
+      "published": "2026-12-23",
+      "categories": [
+        "cs.SE",
+        "cs.CR"
+      ],
+      "channel": "personal",
+      "affiliations": [],
+      "page_count": 29,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.36734",
+      "title": "Experts, Generalists, or Distillation? Reinforcement Learning Post-Training Recipes for Planning",
+      "authors": [
+        "Augusto B. Corr\\^ea",
+        "Luckeciano C. Melo",
+        "Andr\\'e G. Pereira",
+        "Levi H. S. Lelis"
+      ],
+      "abstract": "LLMs have recently improved in their planning capabilities. The biggest improvements have occurred since reasoning models came into play. However, the reason for this improvement is not fully understood. Training recipes used for frontier models are rarely available to the public, and their data mixtures are often kept secret. In this paper, we present empirical results with open-weight models to better understand how LLMs can improve their planning capabilities. We focus on reinforcement learning (RL) post-training, the training stage most frequently credited with improvements in reasoning tasks for LLMs. We study three different recipes for RL post-training. First, we study its use for training expert models, where one model is trained for a single domain. This is analogous to the most common approaches in planning, where we try to learn a heuristic function, a policy, or another source of knowledge targeted to a single domain. Second, we analyze the possibilities of training generalist models that are trained over multiple domains at once. Lastly, we study the recent multi-teacher on-policy distillation (MOPD) approaches. The idea is to combine the two previous approaches: we first train expert domain models and then we distill these models into a single generalist model. We run an empirical study of these three recipes on domains of the IPC 2023 Learning Track using two open-weight models, Gemma 4 E4B and Ministral 3 3B Reasoning. In our results, both the generalist and the distilled models outperform the experts across all tested comparisons, including when normalizing for compute and the number of training updates. Between the two, MOPD offers a low-cost way to unify existing experts while preserving shorter reasoning traces, while joint RL post-training generalizes further, especially on larger tasks and fresh unseen domains.",
+      "url": "https://arxiv.org/abs/2612.36734",
+      "pdf_url": "https://arxiv.org/pdf/2612.36734",
+      "published": "2026-12-23",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "channel": "explore",
+      "affiliations": [
+        "OATML, University of Oxford",
+        "Federal University of Rio Grande do Sul",
+        "University of Alberta",
+        "Alberta Machine Intelligence Institute (Amii)"
+      ],
+      "page_count": 19,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.37066",
+      "title": "Code Review Comment Smells: Bridging Context-Aware LLM Classification and Practitioner Perspectives",
+      "authors": [
+        "\\c{S}\\\"ukr\\\"u Eren G\\\"ok{\\i}rmak",
+        "Semih \\c{C}a\\u{g}lar",
+        "Eray T\\\"uz\\\"un"
+      ],
+      "abstract": "Context: Code review comment smells are recurring patterns of low-quality feedback. Detecting them may require the surrounding discussion. Objective: We investigate how review context, exemplar selection, and retrieval-augmented generation (RAG) affect smell detection and how practitioners perceive our taxonomy. Method: We evaluated three large language models on 448 manually labeled OpenStack Nova comments, reporting median macro-F1 across five runs per configuration. We surveyed 43 practitioners about our taxonomy of six smells and three useful intents. Results: Adding replies to the diff-only baseline raised macro-F1 for GPT-5-mini (0.4244 to 0.4521) and LLaMA-3.3 (0.3908 to 0.4221), but not for DeepSeek-V4-Pro. Including other pull request threads unconditionally reduced performance. Limiting them to 15 comments with referential keywords outperformed replies alone in seven of twelve comparisons. Neither manual nor BM25-based exemplar selection reliably outperformed zero-shot prompting. RAG did not improve macro-F1 in our configuration. In our survey, 86.0% endorsed the taxonomy for human comments and 72.1% for automated comments. Asked to select one or both proposed tools, 83.7% chose real-time feedback on draft comments. Conclusions: Review tools should prioritize detecting Incorrect and Vague comments. These were the most common smells that a majority rated negatively, yet our best classifier typically labeled them as useful.",
+      "url": "https://arxiv.org/abs/2612.37066",
+      "pdf_url": "https://arxiv.org/pdf/2612.37066",
+      "published": "2026-12-23",
+      "categories": [
+        "cs.SE"
+      ],
+      "channel": "explore",
+      "affiliations": [
+        "ŞÜKRÜ EREN GÖKIRMAK, Bilkent University, Turkey",
+        "SEMIH ÇAĞLAR, Bilkent University, Turkey",
+        "ERAY TÜZÜN, Bilkent University, Turkey"
+      ],
+      "page_count": 36,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.35758",
+      "title": "Just-in-Time Speculative Decoding",
+      "authors": [
+        "Ayoub Hammal",
+        "Pierre Zweigenbaum",
+        "Caio Corro"
+      ],
+      "abstract": "Speculative decoding accelerates generation from large language models (LLMs) by using a draft model that iteratively proposes continuations that can be verified in parallel by the target model. State-of-the-art draft models are trained offline for a specific target model. In this work, we introduce just-in-time speculative decoding, a novel approach to accelerate generation where the draft model is learned online during generation. Our method fits a kernel regression model on hidden representations of the target LLM. After each verification step, our draft model can be updated efficiently using the exact closed-form solution of the online training objective. Our approach requires no offline training and can be applied to any target model off-the-shelf. On seven LLMs from $0.6$B to $70$B parameters, our method speeds up generation by $2.0\\times$ to $2.7\\times$, outperforming other training-free methods while being competitive with trained draft models.",
+      "url": "https://arxiv.org/abs/2612.35758",
+      "pdf_url": "https://arxiv.org/pdf/2612.35758",
+      "published": "2026-12-23",
+      "categories": [
+        "cs.CL"
+      ],
+      "channel": "explore",
+      "affiliations": [
+        "Université Paris-Saclay, CNRS, LISN",
+        "INSA Rennes, IRISA, CNRS, Université de Rennes"
+      ],
+      "page_count": 18,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.35514",
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "authors": [
+        "Runpei Dong",
+        "Xialin He",
+        "Saurabh Gupta",
+        "C. Karen Liu"
+      ],
+      "abstract": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills. From scratch, with language specifications and no motion priors or walking policy, SIMON solves 98.4% of 1,856 simulated scenes in one session/group (100.0% across eight), beating a learned-walking agent (76.5%) and a local tracker (56.6%). Transferred context lifts first-attempt manipulation success from 34.7% to 77.3% (vs. 20.7% isolated). On public benchmarks with onboard vision, zero demos, and zero weight updates, SIMON solves 89/90 SIMPLE layouts agent-free over HERO-S (90/90 online, vs. 87/90 ATLAS, 84/90 best 100-demo policy) and reaches 48.3% on 40-task HumanoidDojo under disclosed low-level control (vs. 30.8% best 50-demo policy; 48.8% vs. 4.8% GPT-6-Astra on default starts). Beyond simulation, SIMON enables three applications: compiling skills into an agent-free generator yields ~600K episodes for agentic sim-to-real (53/60 real trials); running on hardware without simulation enables test-time RGB-D learning across six two-stage tasks (60.0% over 10 trials/task; 54.0% on five unseen tasks without task priors); and rollout revision improves agentic motion retargeting by +2.1% to +4.8%.",
+      "url": "https://arxiv.org/abs/2612.35514",
+      "pdf_url": "https://arxiv.org/pdf/2612.35514",
+      "published": "2026-12-21",
+      "categories": [
+        "cs.RO"
+      ],
+      "channel": "trending",
+      "affiliations": [
+        "Stanford University, Amazon FAR"
+      ],
+      "page_count": 35,
+      "date_kind": "published",
+      "heat": "78 upvotes on Hugging Face",
+      "heat_url": "https://huggingface.co/papers/2612.35514"
+    },
+    {
+      "id": "2612.30173",
+      "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+      "authors": [
+        "Wei Wang",
+        "Xinchen Yu",
+        "Junchen Zhu",
+        "Chunze Lin",
+        "Qing Luan",
+        "Li Yi"
+      ],
+      "abstract": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation. Robots with proactive standing roles in open spaces shared with people must operate continuously as people come and go. Such roles include engaging passersby, welcoming customers at storefronts, and guiding visitors. The environment continues to change while the robot deliberates, and people may interrupt or revise their requests during execution. The robot must maintain autonomy across successive interactions. We present AstraBrain-Agent, a real-time agentic robotics architecture with a fault-isolated, dual-rate runtime harness governed by five explicit invariants. System~1 handles live spoken interaction and safety stops, while System~2 manages the role asynchronously. The runtime combines bounded event-sourced memory, causal ownership of outputs to prevent stale decisions from taking effect, and declarative skills with enforced guardrails. Its design is independent of the skill executor and supports reuse across robot embodiments. It also allows for future extensions, including manipulation policies and gated self-improvement. We hold the foundation models fixed across comparisons to isolate the effects of the architecture. In extended on-robot runs, AstraBrain-Agent operates stably, with no observed increase in foreground interaction latency during concurrent reasoning. We also conduct controlled ablations of self-action provenance and task guidance. Finally, we present a reproducible evaluation protocol that keeps the environment active during deliberation and uses a minimal-pair benchmark for proactive social interaction.",
+      "url": "https://arxiv.org/abs/2612.30173",
+      "pdf_url": "https://arxiv.org/pdf/2612.30173",
+      "published": "2026-12-18",
+      "categories": [
+        "cs.RO",
+        "cs.HC"
+      ],
+      "channel": "trending",
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "page_count": 21,
+      "date_kind": "published",
+      "heat": "56 upvotes on Hugging Face",
+      "heat_url": "https://huggingface.co/papers/2612.30173"
+    }
+  ]
+}
