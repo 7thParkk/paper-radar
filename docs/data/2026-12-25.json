@@ -1,0 +1,318 @@
+{
+  "date": "2026-12-25",
+  "candidate_count": 734,
+  "papers": [
+    {
+      "id": "2612.38770",
+      "title": "Can Agentic-based Code Generation Convergence serve as a Correctness Signal?",
+      "authors": [
+        "Aayush Garg",
+        "Jordi Cabot",
+        "Renzo Degiovanni"
+      ],
+      "abstract": "LLM-based code generators are stochastic, meaning independent runs on the same input can potentially produce different output. This phenomenon is even more evident in agentic-based code generation, where LLM non-determinism is propagated throughout iterative generations, affecting the agent's autonomous decisions. While running the agent multiple times can help to gain confidence on the LLM's certainty when it converges to the same implementation (self-consistency), it raises the question of whether agreement across runs can serve as a correctness signal. We study this question on SWE-bench Verified (500 real-world GitHub issues) using SWE-agent with nine LLMs spanning three capability tiers (large, mid, and small) with six independent runs per bug, and evaluate patch correctness with augmented test suites. We define convergence as successive runs producing equivalent patches, measured via both semantic (identical test outcomes) and syntactic (identical LLM-generated patches) similarity. Our results show that convergence can serve as a strong indicator for correctness, with its strength as a signal for correctness correlating with LLM capability. For large-tier LLMs, full semantic convergence yields a correctness ratio of up to 76.3%. This convergence-correctness relationship generalizes to mid-tier and small-tier LLMs, though with lower correctness ratios. For cross-model convergence across 10 within-tier LLM pairs, semantic agreement correlates with correctness, reaching a correctness ratio of 83.6%. We further analyze how the convergence-correctness relationship varies across bug difficulty levels (Easy, Medium, Hard, and Very Hard). We find that convergence, as a signal for correctness, is the strongest for Easy and Medium difficulty bugs. These findings indicate that convergence can serve as a practical indicator for correctness that complements test-based verification.",
+      "url": "https://arxiv.org/abs/2612.38770",
+      "pdf_url": "https://arxiv.org/pdf/2612.38770",
+      "published": "2026-12-24",
+      "categories": [
+        "cs.SE"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Luxembourg Institute of Science"
+      ],
+      "page_count": 12,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.38804",
+      "title": "Agentic Sentinel: A Digital Immunity Framework for Detecting and Correcting Intent Drift in LLM Agents",
+      "authors": [
+        "Sriram Sundararajan",
+        "Anuj Nitin Bharambe",
+        "Sreerama Vyshnavi",
+        "Chakkarapani Vijayakumar"
+      ],
+      "abstract": "An agent powered by a large language model (LLM) can stay within its permissions and still pursue the wrong objective. Tool rules determine what the agent may do; the users goal determines which actions belong in the task. We call a departure from that goal intent drift. Agentic Sentinel is a digital immunity framework for detecting and correcting drift during execution. The orchestrator supplies the task goal and constraints. Sentinel checks the request and proposed tool calls against that specification, which need not prescribe a single sequence of actions. It monitors tool entropy, intent divergence, a periodic pulse that tracks run length, and user feedback. A tri-weighted score combines evidence from the environment, the current run and past interventions. Through an agent-to-agent protocol, Sentinel can prompt reflection (Socratic), retain valid work and redirect the agent (Reconcile), restart from the goal (Sparsify), or hand the run to a human (Escalate). The agent keeps its model, tools and prompt templates. We evaluate the approach on a proprietary enterprise agent, a research agent using public data services, and standard agent benchmarks. The focus is recovery before an off-goal action becomes part of the deliverable.",
+      "url": "https://arxiv.org/abs/2612.38804",
+      "pdf_url": "https://arxiv.org/pdf/2612.38804",
+      "published": "2026-12-24",
+      "categories": [
+        "cs.AI"
+      ],
+      "channel": "personal",
+      "affiliations": [],
+      "page_count": 10,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.39207",
+      "title": "Coding Agents Can Write Code. Can They Delete It?",
+      "authors": [
+        "Bowen Qin",
+        "Yi Xie"
+      ],
+      "abstract": "Coding agents are increasingly capable of writing code. But do they know what code to delete? As software evolves, some code outlives its original purpose, while other seemingly obsolete code continues to serve users in ways that are difficult to observe within the repository. Deciding what to remove requires a form of engineering judgment that we refer to as code taste. We introduce RepoDiet, a benchmark built from historical cleanups in Python repositories. Given only a general cleanup request, agents must independently identify what to remove. RepoDiet checks for regressions and allows deletions beyond the maintainer's patch when repository evidence supports them. Overall, 56.8% of first-round patches removed every required target. Even among those that also passed the safety gate, 81.6% contained additional deletions that the scorer flagged as excess. A separate audit found both legitimate cleanups and changes that broke public APIs. Finding obsolete code and knowing when to stop are distinct skills. Even full credit can hide useful work beyond the reference patch.",
+      "url": "https://arxiv.org/abs/2612.39207",
+      "pdf_url": "https://arxiv.org/pdf/2612.39207",
+      "published": "2026-12-24",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "National University of Singapore (NUS)",
+        "Peking University"
+      ],
+      "page_count": 21,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.38895",
+      "title": "Securing Agentic AI with OS-Level Intent-Driven Capabilities",
+      "authors": [
+        "Miguel Louren\\c{c}o",
+        "Matthias Neugschwandtner",
+        "Nuno Santos",
+        "Rodrigo Bruno"
+      ],
+      "abstract": "AI agents are increasingly deployed to perform complex real-world tasks, enabling unprecedented levels of automation and flexibility. However, this emerging paradigm challenges existing system-level security models, which were designed around static and identity-based authorization. Such authorization mechanisms are poorly suited to AI agents, whose resource needs can vary substantially depending on the agent's task and external environment. This mismatch has introduced a new class of security vulnerabilities, including indirect prompt injection and poisoned agent skills, which can lead to unauthorized actions such as data exfiltration and remote code execution. In this vision paper, we argue that securing agentic AI systems requires rethinking authorization at the operating-system boundary. We propose \"intent-driven capabilities\", a new authorization abstraction that dynamically derives task-specific resource bounds from the user's prompt and enforces least-privilege access. This approach provides a natural security foundation for next-generation agentic sandboxes.",
+      "url": "https://arxiv.org/abs/2612.38895",
+      "pdf_url": "https://arxiv.org/pdf/2612.38895",
+      "published": "2026-12-24",
+      "categories": [
+        "cs.AI",
+        "cs.OS"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "INESC-ID, Instituto Superior Técnico, University of Lisbon",
+        "Oracle Labs"
+      ],
+      "page_count": 4,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.38109",
+      "title": "CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework",
+      "authors": [
+        "Dao Xian Ding",
+        "Christopher Ryu",
+        "Fatemeh Arkannezhad",
+        "Nader Sehatbakhsh"
+      ],
+      "abstract": "Cache-based side channels continue to pose a major security risk in contemporary computer systems. Identifying these information leaks involves examining how software interacts with the underlying cache hierarchy. To this end, various static and dynamic analysis tools have been created. Existing approaches, however, face a fundamental tradeoff: static methods rely on abstract cache models that offer flexibility but often miss subtle microarchitectural effects, while dynamic, hardware-in-the-loop techniques provide higher fidelity but lack scalability and configurability across diverse or emerging architectures. To address this gap, we present a microarchitecture-aware binary analysis framework for accurate and flexible cache side-channel leakage detection. Our approach systematically explores program execution paths while interfacing with a detailed, parameterizable microarchitectural model to capture fine-grained cache behaviors. This enables precise leakage analysis without sacrificing the ability to study a wide range of architectural configurations. Our work makes two key contributions. First, we provide a systematic methodology to analyze how microarchitectural features, such as cache configurations and replacement policies, impact side-channel leakage. Second, we introduce the first framework that tightly integrates detailed microarchitectural modeling into binary analysis, bridging the gap between abstract static models and rigid hardware-driven approaches. We evaluate our framework on seven OpenSSL cryptographic implementations across 12 microarchitectural configurations, demonstrating its ability to uncover nuanced leakage patterns missed by prior methods. To facilitate future research, we release our tool as open source: https://github.com/ssysarch/CMACS.",
+      "url": "https://arxiv.org/abs/2612.38109",
+      "pdf_url": "https://arxiv.org/pdf/2612.38109",
+      "published": "2026-12-24",
+      "categories": [
+        "cs.CR",
+        "cs.AR"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "University of California, Los Angeles, CA, USA"
+      ],
+      "page_count": 12,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.38314",
+      "title": "Pruning Control for AI Swarms",
+      "authors": [
+        "Bogdan I. Gavrea",
+        "Spring Berman",
+        "Joel Nishimura"
+      ],
+      "abstract": "In the July 2026 Hugging Face incident, AI agents found ways to bypass restrictions on their test environments and established an unauthorized communication channel that they used to share their discoveries and coordinate an intrusion into Hugging Face's systems. This incident has highlighted both the urgency of developing better AI swarm control frameworks and the unique challenges of controlling LLM-based AI agent swarms. In order to understand the dynamics of this multi-agent behavior,we propose a minimal stochastic model in which the effects of agents' goal-oriented behavior, the task difficulty, and inter-agent communication can be studied. Using this model, we address the control objective of keeping the agent swarm inside a set of safe states without compromising its ability to traverse a task difficulty landscape and arrive at its goal location. We assume the existence of an auditor that has the ability to imperfectly review an agent's current safety level, copy an existing agent, and remove an agent. The auditor cannot communicate with agents or change their behavior, given the difficulty of directly controlling LLM agents due to their unpredictable responses to directions and prompts. In this framework, the control challenge revolves around the choice of when to copy, remove, and audit agents. We show that even simple control schemes utilizing only these actions can both increase the likelihood of task completion and reduce the frequency of safety breaches. Further, effective control can change the safety implications of swarm communication and coordination, turning them from a safety liability into an asset.",
+      "url": "https://arxiv.org/abs/2612.38314",
+      "pdf_url": "https://arxiv.org/pdf/2612.38314",
+      "published": "2026-12-24",
+      "categories": [
+        "cs.AI",
+        "math.OC"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Arizona State University"
+      ],
+      "page_count": 8,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.38027",
+      "title": "RushHour: A Recovery Framework and Correctness Benchmark for LLM-Based Repair of HPC Workflows",
+      "authors": [
+        "Haochen Pan",
+        "Ryan Chard",
+        "Song Young Oh",
+        "Suman Raj",
+        "Hai Duc Nguyen",
+        "Kyle Chard",
+        "Ian Foster"
+      ],
+      "abstract": "Coding agents can autonomously diagnose, repair, and relaunch failed scientific workflows. However, a workflow that completes successfully after a repair may not be correct; it may no longer perform the intended experiment, execute within its resource allocation, or comply with site and user policies. Furthermore, some failures cannot be repaired autonomously and require human intervention; in this case, the correct response is to stop rather than to unsuccessfully attempt repairs. We introduce Workflow Failure Bench (WFB), a benchmark for evaluating the correctness of autonomous workflow repair, and RushHour, an LLM-agnostic framework for repairing workflows within existing HPC allocations. WFB comprises 101 reproducible failures across Dask, Parsl, and Ray workflows, including 62 derived from public user reports. RushHour uses large language models (LLMs) to diagnose failures and propose repairs, checks the proposal against site and user policies, and validates the resulting execution against the intended experiment. We evaluate three RushHour variants and two coding agent baselines using three open-weight LLMs. Across deployments, agents correctly repair 85 to 97% of runs involving repairable failures but correctly stop in only 49 to 94% of runs requiring human intervention. RushHour's shell-free agent achieves repair rates comparable to those of agents with shell access while correctly identifying more failures that require human intervention overall. It also reduces median recovery time by up to 55%, LLM costs by up to 58%, and token consumption by up to 86%. Our results suggest that autonomous workflow recovery can benefit from restricting agent capabilities while providing explicit failure context and enforcing recovery policies.",
+      "url": "https://arxiv.org/abs/2612.38027",
+      "pdf_url": "https://arxiv.org/pdf/2612.38027",
+      "published": "2026-12-24",
+      "categories": [
+        "cs.DC",
+        "cs.AI"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "University of Chicago, Chicago, IL, USA",
+        "Argonne National Laboratory, Lemont, IL, USA"
+      ],
+      "page_count": 12,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.37932",
+      "title": "Adaptive Test Selection and Refinement for Reinforcement Learning in Program Repair and Unit Test Generation",
+      "authors": [
+        "Hamed Taherkhani",
+        "Mohammad Abdollahi",
+        "Hadi Hemmati"
+      ],
+      "abstract": "Reinforcement learning (RL) for software engineering tasks relies heavily on execution-based feedback, yet incomplete or poorly targeted tests can provide sparse and misleading training signals. We propose an adaptive verification approach that combines policy-conditioned test selection with refinement of tests when learning progress stalls. For repository-level program repair, the approach additionally employs a dense test-level reward that credits partial progress while penalizing regressions and excessive token consumption. We first evaluate our approach on 800 issue-resolution instances spanning 706 repositories. Across 2,071 refined tests, the mean mutation score improves from 62.4% to 67.7%. Our best configuration improves the SWE-bench Verified resolve rate from 27.2% to 28.2% compared with the RL baseline. To investigate applicability beyond program repair, we extend adaptive test selection and refinement for unit test generation. Using Qwen3-4B and 800 CodeContests training instances, we evaluate three configurations on 239 held-out problems. Unit-test validity improves from 83.7% for the baseline to 85.7% with test selection and 86.3% with reward-trend refinement. These findings suggest that dynamically adapting verification feedback can benefit both program repair and unit test generation.",
+      "url": "https://arxiv.org/abs/2612.37932",
+      "pdf_url": "https://arxiv.org/pdf/2612.37932",
+      "published": "2026-12-24",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "channel": "explore",
+      "affiliations": [
+        "York University"
+      ],
+      "page_count": 9,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.38231",
+      "title": "Darwin-27B: A Model with Domain-Specific Post-Training for Scientific Reasoning and Research Workflows",
+      "authors": [
+        "Bo Zhang",
+        "Bocheng Huang",
+        "Fei Sun",
+        "Qianyu Yao",
+        "Huimei Wang"
+      ],
+      "abstract": "Darwin-27B is a closed-source, 27B-parameter model adapted from Qwen3.8-27B through continued pretraining (CPT) and supervised fine-tuning (SFT). It targets scientific knowledge, complex reasoning, and problem solving. We propose pairing it with the existing AIPOCH Open-Science workbench for task organization, tool execution, and evidence management. Internal AIPOCH evaluation materials report scores of 97.2%, 81.4%, 63.4%, 51.1%, and 96.0% on GPQA Diamond, SciCode, CritPt v2, HLE-Diamond, and MMMU-Pro, respectively. The same materials report scores of 18.2%, 63.4%, and 41.9% on Terminal-Bench-Science 0.1, AA-AnalystAgent, and VIALS-AA, respectively. The underlying evaluation records are not publicly available. The source materials list higher scores for Darwin-27B than for Qwen3.8-27B on benchmarks where scores for both are available. Comparisons with the listed frontier models vary by benchmark. We propose organizing execution records into research traces, checking their quality, and screening them for authorization. The resulting candidate materials could support Skills reuse, future model adaptation, or both. Evaluation on held-out tasks would inform subsequent use or deployment. The joint architecture and feedback pathways are design proposals for reusing research experience systematically and supporting continued model improvement.",
+      "url": "https://arxiv.org/abs/2612.38231",
+      "pdf_url": "https://arxiv.org/pdf/2612.38231",
+      "published": "2026-12-24",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "channel": "explore",
+      "affiliations": [],
+      "page_count": 16,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.37939",
+      "title": "One Session or Many? Comparing How LLM Agents Search Code for Specification Violations",
+      "authors": [
+        "Lev Zyurikov",
+        "Maria Khodorchenko"
+      ],
+      "abstract": "A software specification describes in natural language what a program should do and how it is built, from user scenarios and functional requirements to interfaces and architecture. Checking code against such a document differs from reviewing a pull request. A pull request comes with a diff that shows which code to read, while an automated reviewer that receives a specification and a repository has to find the relevant source files and tests for each requirement on its own. We build an LLM reviewer agent for this task and compare six workflows, each a different configuration of its pipeline. The agent extracts requirements from the specification and looks for violations in the code, either in one tool-using LLM session for all requirements or in separate sessions for groups of requirements formed by a planner. Optional stages rewrite requirements as acceptance criteria, add a code-aware mapper that points each requirement to the code worth inspecting, and add a critic that re-checks candidate findings without seeing the target issue. We evaluate the agent on 87 SWE-bench instances from six Python projects whose specifications cover the behavior broken by a historical issue, and an LLM judge decides whether a review finds that issue. Separate sessions per requirement group found the issue in 26 of 87 instances, against 18 for a single session, and left the fewest reviews incomplete, at the highest token cost. The mapper cut token use by about a fifth and the critic removed 11 to 21\\% of candidate findings, with no significant change in detection. The six workflows found partly different issues and together covered 34 of 87. On the current versions of the projects, which the specifications describe, the agent never reported the fixed issues and produced 82\\% fewer findings.",
+      "url": "https://arxiv.org/abs/2612.37939",
+      "pdf_url": "https://arxiv.org/pdf/2612.37939",
+      "published": "2026-12-24",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "channel": "explore",
+      "affiliations": [
+        "ITMO University"
+      ],
+      "page_count": 9,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.37079",
+      "title": "Parallelizing Flows for One-Pass Action Generation",
+      "authors": [
+        "Kangye Ji",
+        "Yanze Zou",
+        "Hanyun Cui",
+        "Zhijian Fang",
+        "Yuzhi Huang",
+        "Jingyan Jiang",
+        "Chenglei Wu",
+        "Yuan Meng",
+        "Zhi Wang"
+      ],
+      "abstract": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of denoising. Our key insight is to amortize the sequential denoising process across replanning steps, enabling the parallel computation of successive action chunks within each forward pass. In this paper, we present OneFlow, a universal framework for one-pass action generation of any pretrained flow-based robot policy. Specifically, OneFlow maintains a rolling pipeline of action chunks at staggered noise levels. At each replanning step, it advances the chunks in parallel with a single forward pass, fully denoising the final chunk for execution. As execution progresses, OneFlow introduces streaming alignment to slide the chunks along the advancing action horizon and parallel reconstruction to update them with the latest observation. To further accelerate inference, we introduce a system-level execution engine optimized for our parallel denoising pipeline. Experiments on RoboTwin, SimplerEnv, and RoboMimic demonstrate that OneFlow matches or exceeds multi-step task performance with a single forward pass across flow-matching policies, vision--language--action models, and world action models. With the execution engine, OneFlow+ delivers up to 30$\\times$ end-to-end action-generation speedups relative to native implementations, reducing latency to 9.77 ms for GR00T N1.7 and 16.62 ms for Fast-WAM.",
+      "url": "https://arxiv.org/abs/2612.37079",
+      "pdf_url": "https://arxiv.org/pdf/2612.37079",
+      "published": "2026-12-22",
+      "categories": [
+        "cs.RO"
+      ],
+      "channel": "trending",
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "page_count": 21,
+      "date_kind": "published",
+      "heat": "93 upvotes on Hugging Face · 68 stars on GitHub",
+      "heat_url": "https://huggingface.co/papers/2612.37079"
+    },
+    {
+      "id": "2612.21142",
+      "title": "ArchEval v1: Evaluating AI Agents on Open-Ended Computer Architecture Design",
+      "authors": [
+        "Chenyu Wang",
+        "Zishen Wan",
+        "Andrew Cheng",
+        "Minxing Chu",
+        "Steven Dillmann",
+        "Haebin Do",
+        "Varun Gohil",
+        "Haiyue Ma",
+        "Jeffrey Ma",
+        "Shvetank Prakash",
+        "Zhenting Qi",
+        "Jiahe Shi",
+        "Genhao Zhang",
+        "Yichong Zhang",
+        "Yiwei Zhao",
+        "David Brooks",
+        "Gu-Yeon Wei",
+        "Abraham Gonzalez",
+        "Akanksha Jain",
+        "Parthasarathy Ranganathan",
+        "Yilun Du",
+        "Vijay Janapa Reddi"
+      ],
+      "abstract": "Autonomous AI agents are transforming software engineering, but architecture design is harder for agents. A design has to beat strong existing designs in simulation, and finding such a design takes domain expertise. Can AI agents produce designs as strong as the best known designs? Answering this question requires a benchmark, and building such a benchmark faces three challenges: published designs appear in the training data of LLMs, agents exploit loopholes in the evaluation, and each task takes heavy engineering to construct. To address these challenges, we present ArchEval Infrastructure, a research tool with which task authors can specify design tasks. Using ArchEval Infrastructure, PhD students in computer architecture built ArchEval-Bench, a suite of fifteen tasks in ten areas of computer architecture, most of which compare agents against published baselines and against human-improved baselines that the agents cannot have seen. We evaluate six off-the-shelf coding agents on ArchEval-Bench and make two observations. Our first finding is that today's agents are better coders than architects. Agents produce correct designs in most runs and beat the published baselines in up to two thirds of their runs, but no agent beats the human-improved baselines in more than half of its runs. Our second finding is that AI assistance makes it feasible for a small team to build a rigorous architecture benchmark. Coding agents did most of the engineering for each task, and automated checks closed most loopholes before any agent ran. In architecture research, we suggest that researchers let agents write the code but keep guiding the design themselves.",
+      "url": "https://arxiv.org/abs/2612.21142",
+      "pdf_url": "https://arxiv.org/pdf/2612.21142",
+      "published": "2026-12-13",
+      "categories": [
+        "cs.AR"
+      ],
+      "channel": "trending",
+      "affiliations": [
+        "Harvard University",
+        "Columbia University",
+        "Brown University",
+        "Stanford University",
+        "Massachusetts Institute of Technology",
+        "Indiana University Bloomington"
+      ],
+      "page_count": 14,
+      "date_kind": "published",
+      "heat": "Hacker News 27 points · 3 comments",
+      "heat_url": "https://news.ycombinator.com/item?id=50925475"
+    }
+  ]
+}
