@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-28",
+  "candidate_count": 173,
+  "papers": [
+    {
+      "id": "2612.41443",
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "authors": [
+        "Guian Fang",
+        "Dongyue Lu",
+        "Shengju Qian",
+        "Hanlin Chen",
+        "Dixuan Lin",
+        "Junchao Huang",
+        "Lutao Jiang",
+        "Yuchao Gu",
+        "Xin Wang",
+        "Mike Zheng Shou"
+      ],
+      "abstract": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely without one at inference. For the input, VAE-Free In-Context Structure Conditioning learns geometry from references with randomly changed colours and reuses the encoded structure across denoising steps, while a user-set adherence strength decides how closely each reference is followed, even after distillation to four steps. For the output, a Feature-Coupled Streaming Decoder maps the internal features of the frozen backbone straight to pixels with 2D convolutions and fuses them over time to keep motion smooth. At the same overall quality as an otherwise identical model with the 3D VAE, PixRenderer runs twice as fast on a single GPU, needs nearly half the peak memory, and responds 2.3x sooner. On two workstation GPUs, it reaches real time at 25.65 FPS. It also outperforms streaming renderers of similar size in general rendering, long-horizon rollouts, and geometry-conflict control, showing that speed need not come at the expense of quality or control.",
+      "url": "https://arxiv.org/abs/2612.41443",
+      "pdf_url": "https://arxiv.org/pdf/2612.41443",
+      "published": "2026-12-24",
+      "categories": [
+        "cs.CV"
+      ],
+      "channel": "trending",
+      "affiliations": [
+        "NUS",
+        "LIGHTSPEED",
+        "CUHK(SZ)",
+        "SLAI",
+        "HKUST(GZ)"
+      ],
+      "page_count": 15,
+      "date_kind": "published",
+      "heat": "36 upvotes on Hugging Face · 243 stars on GitHub",
+      "heat_url": "https://huggingface.co/papers/2612.41443"
+    },
+    {
+      "id": "2612.39578",
+      "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+      "authors": [
+        "Yuxue Yang",
+        "Chenjie Cao",
+        "Yisu Zhang",
+        "Xuhui Zuo",
+        "Yuyang Yin",
+        "Junta Wu",
+        "Lue Fan",
+        "Chunchao Guo",
+        "Tengfei Wang",
+        "Zhaoxiang Zhang"
+      ],
+      "abstract": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organization, and consistent cross-view synthesis through three designs. First, frame-wise VAE latents and bidirectional joint attention decouple views from sequential clips to compose discrete, continuous, and hybrid layouts in one pass. Second, Rank-Based Rotary Positional Encoding (RankRoPE) replaces frame indices with pose ranks for trajectory smoothness, permutation invariance, and spatial memory across revisits. Third, unified 3D rendering guidance injects point-cloud or 3D Gaussian Splatting (3DGS) priors alongside Plücker rays and camera-only training to preserve generative priors across unobserved and corrupted regions. We further adapt WorldVerse into a 4-step autoregressive variant for streaming, long-horizon exploration. Experiments show that WorldVerse excels in single-image exploration with precise camera control and spatial memory, sparse-view novel view synthesis, and 3DGS enhancement. Our project page is available at https://world-verse.github.io.",
+      "url": "https://arxiv.org/abs/2612.39578",
+      "pdf_url": "https://arxiv.org/pdf/2612.39578",
+      "published": "2026-12-23",
+      "categories": [
+        "cs.CV"
+      ],
+      "channel": "trending",
+      "affiliations": [
+        "University of Chinese Academy of Sciences",
+        "Institute of Automation"
+      ],
+      "page_count": 20,
+      "date_kind": "published",
+      "heat": "37 upvotes on Hugging Face · 34 stars on GitHub",
+      "heat_url": "https://huggingface.co/papers/2612.39578"
+    }
+  ]
+}
