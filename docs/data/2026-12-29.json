@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-29",
+  "candidate_count": 157,
+  "papers": [
+    {
+      "id": "2612.41456",
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "authors": [
+        "Yiran Guan",
+        "Cheng Wang",
+        "Yuhan Liu",
+        "Pei Fu",
+        "Zhenbo Luo",
+        "Jian Luan",
+        "Dingkang Liang",
+        "Xiang Bai"
+      ],
+      "abstract": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while the model draws on the same states to answer questions and decide when to respond as frames arrive. Uspace thus requires no external geometry module, as the MLLM itself serves as the online 3D reconstructor. Since online geometry relies on correspondence across frames while standard ViTs process frames independently, we introduce StreamLink, which adds early temporal modeling to the vision encoder and links each frame to past frames before its tokens enter the LLM. We train Uspace on a mixture of geometric and spatial instruction data, and find that geometric supervision in turn improves spatial reasoning. Uspace-4B matches the streaming reconstruction model CUT3R in Co3Dv2 pose and surpasses it in KITTI video depth, while the same weights reach 74.2 on VSI-Bench, the best among the compared spatial MLLMs. It further attains an answer-timing accuracy of 96.1% on Stream3D-Bench and processes each streamed frame in about 33 ms on a single GPU. These results suggest that 3D reconstruction and spatial reasoning, long handled by separate models, can be served by one simple MLLM.",
+      "url": "https://arxiv.org/abs/2612.41456",
+      "pdf_url": "https://arxiv.org/pdf/2612.41456",
+      "published": "2026-12-24",
+      "categories": [
+        "cs.CV"
+      ],
+      "channel": "trending",
+      "affiliations": [
+        "Huazhong University of Science and Technology",
+        "SeerRay-Lab, Xiaomi"
+      ],
+      "page_count": 21,
+      "date_kind": "published",
+      "heat": "88 upvotes on Hugging Face · 73 stars on GitHub",
+      "heat_url": "https://huggingface.co/papers/2612.41456"
+    },
+    {
+      "id": "2612.37032",
+      "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+      "authors": [
+        "Yifan Yang",
+        "Yanlin Jin",
+        "Bowen Yang",
+        "Yunliang Wang",
+        "Zishuo Li",
+        "Zhaowen Zhou",
+        "Changtao Miao",
+        "Zhao Zhang",
+        "Qun Zhang",
+        "Yingtian Xu",
+        "Bo Zhang",
+        "Zhe Li",
+        "Kai Zhu"
+      ],
+      "abstract": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact. Touch-AoE unifies this supervision using measured geometry and touch. We define the Ego Hand Interface (EHI) to represent hand pose, a surface interaction field (SIF), contact, and relative tactile response on a shared hand mesh. We introduce FeelFormer, a model that jointly predicts these fields for both hands from four consecutive RGB frames and camera intrinsics. We train it using hand poses, object motion capture, and tactile glove measurements synchronized with egocentric video. Our public evaluation spans 14 datasets. Bidirectional appearance pairing and regional contrastive learning reduce aligned joint error by 2.0 mm on real gloved video and raise response cIoU by 9.0 percentage points on edited bare-hand video. FeelFormer improves response vIoU over tactile specialists. Two high-precision systems provide geometry and touch for Touch-AoE GT. Qualitative examples on in-the-wild egocentric video show FeelFormer generalizing to novel objects in unseen scenes. We validate the transferability and scaling effects of FeelFormer Annotations for tactile forecasting on a physical dexterous hand. We publicly release FeelFormer, Touch-AoE GT, and FeelFormer Annotations.",
+      "url": "https://arxiv.org/abs/2612.37032",
+      "pdf_url": "https://arxiv.org/pdf/2612.37032",
+      "published": "2026-12-22",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "channel": "trending",
+      "affiliations": [
+        "Institute of Automation, Chinese Academy of Sciences"
+      ],
+      "page_count": 19,
+      "date_kind": "published",
+      "heat": "34 upvotes on Hugging Face · 20 stars on GitHub",
+      "heat_url": "https://huggingface.co/papers/2612.37032"
+    }
+  ]
+}
