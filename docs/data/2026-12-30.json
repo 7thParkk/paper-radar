@@ -1,0 +1,330 @@
+{
+  "date": "2026-12-30",
+  "candidate_count": 1257,
+  "papers": [
+    {
+      "id": "2612.42463",
+      "title": "BinVulGen: Automatic Generation of Vulnerability Datasets by Certified Injection of Defects Using LLMs",
+      "authors": [
+        "Sima Arasteh",
+        "Pegah Jandaghi",
+        "Aaron Portnoy",
+        "Mukund Raghothaman",
+        "Christophe Hauser"
+      ],
+      "abstract": "The application of machine learning to vulnerability discovery requires large, representative training datasets. Creating such datasets, however, is often the most time-consuming part of developing and benchmarking vulnerability detection tools. Existing approaches rely on laborious manual curation of historical vulnerabilities or include synthetic codebases with artificially injected bugs. Recent efforts have attempted to automate this process, but these automation systems cannot guarantee that the resulting codebases compile or that the injected bugs are certified as exploitable vulnerabilities. Consequently, current datasets are either too small for effective training, unrepresentative of real-world bugs, or compromised by uncompilable and unverified samples. We introduce BinVulGen, an automated system that constructs a large dataset of vulnerable real-world programs, guaranteeing successful compilation and the validated presence of a specific vulnerability type. BinVulGen leverages large language models (LLMs) to inject realistic vulnerabilities into existing real-world functions, and certifies the presence of the vulnerability in the modified functions by performing differential fuzzing of the original and mutated versions.Using this pipeline, we construct a dataset of 5,402 vulnerable samples spanning both source code and binary representations, covering six vulnerability classes: heap-use-after-free (CWE-416), double-free (CWE-415), stack buffer overflow (CWE-121), heap buffer overflow (CWE-122), memory leaks (CWE-401), and invalid heap frees (CWE-590). We further validate the utility of this dataset by training four state-of-the-art machine learning-based vulnerability detection models, two operating at the source code level and two at the binary level; evaluation on both synthetic and real-world vulnerability datasets demonstrates the effectiveness of our approach.",
+      "url": "https://arxiv.org/abs/2612.42463",
+      "pdf_url": "https://arxiv.org/pdf/2612.42463",
+      "published": "2026-12-29",
+      "categories": [
+        "cs.CR"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "University of Southern California",
+        "Dartmouth College"
+      ],
+      "page_count": 16,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.43345",
+      "title": "FACET: Leveraging Bidirectional Program Slicing and LLMs for Vulnerability Detection",
+      "authors": [
+        "Het Riteshkumar Shah",
+        "Dhruv Sharma",
+        "Arun Balaji Buduru",
+        "Pankaj Jalote"
+      ],
+      "abstract": "Vulnerability detection in C/C++ code is difficult because vulnerabilities often arise from data-flow and control-flow relationships spanning multiple locations rather than individual statements. While LLMs show promise due to their ability to capture higher-level semantics, existing LLM-based approaches operate on raw function text, forcing models to implicitly infer vulnerability-relevant dependency chains within large, noisy contexts, a limitation that is especially acute on benchmarks like PrimeVul, where vulnerable and patched functions differ by only a few lines. We propose FACET (Forward-And-backward Code Embedding Transformer), a framework that explicitly models dependencies via bidirectional program slicing: backward slices capture the origins and preconditions of program state, while forward slices capture downstream effects and propagation. A fine-tuned LLM encodes both slice types, and cross-attention fuses their representations before CWE classification. We hypothesized that explicit bidirectional dependency modeling would outperform raw-text fine-tuning and retrieval-augmented baselines. We evaluate FACET on PrimeVul across five open-source LLM backbones and find that it consistently outperforms the compared methods, suggesting that the benefits of its slicing-based architecture are not specific to a particular backbone. These results demonstrate that explicit bidirectional program slicing offers a more robust strategy for vulnerability detection than relying on raw code or external retrieval context alone.",
+      "url": "https://arxiv.org/abs/2612.43345",
+      "pdf_url": "https://arxiv.org/pdf/2612.43345",
+      "published": "2026-12-29",
+      "categories": [
+        "cs.CR",
+        "cs.SE"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Indraprastha Institute of Information Technology Delhi, New Delhi, Delhi, India"
+      ],
+      "page_count": 8,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.41467",
+      "title": "What Counts as a Match in Vulnerability Detection? A Dataset with Fine-Grained Annotations Linking Root-Cause Lines to Weakness Types",
+      "authors": [
+        "Kaixuan Men",
+        "Xiang Gao",
+        "Tianlin Li",
+        "Qingao Dong",
+        "Kai Huang",
+        "Xudong Ma",
+        "Yongkai Tian",
+        "Jiahao Fan",
+        "Yang Liu",
+        "Jie Luo"
+      ],
+      "abstract": "A large language model (LLM) can correctly flag a vulnerable function while pointing to the wrong lines or attributing the vulnerability to the wrong weakness type. Evaluating only the predicted label gives such a response as much credit as a correct diagnosis. To distinguish these outcomes, we introduce DiagVul, a dataset of 140,140 C/C++ functions spanning 439 Common Weakness Enumeration (CWE) categories. Our multi-agent framework distinguishes root-cause lines from sink and context lines, links each root cause to the corresponding CWE, and explains how the vulnerability arises. For non-vulnerable functions, it documents the relevant safeguards. In a manual audit, verification rates exceeded 90% for every annotation field. We evaluate ten LLMs using Diagnosis Rate (DR), the percentage of vulnerable functions for which a single response flags the vulnerability, identifies at least one reference root-cause line, and ranks the corresponding CWE first. Seven models exceed 60% recall in binary detection, yet DR peaks at 6.36% for open-weight models and 17.97% for closed-source models. On a subset of PrimeVul, DeepSeek-Coder-V2-Lite ranks first among six models by label agreement but falls to fifth when we score the same responses by DR. We observe a similar reversal across six fine-tuning strategies for Qwen3.5-9B. Single-stage training on binary labels alone yields the highest average precision for detection (70.59%) but the lowest DR (5.15%). Two-stage fine-tuning on DiagVul, first with explanations and then with concise diagnostic targets, more than triples DR to 17.45%. Compared with the base model, the fine-tuned model also localizes vulnerabilities more accurately across long-tail and unseen CWE categories and correctly diagnoses more newly disclosed vulnerabilities.",
+      "url": "https://arxiv.org/abs/2612.41467",
+      "pdf_url": "https://arxiv.org/pdf/2612.41467",
+      "published": "2026-12-29",
+      "categories": [
+        "cs.CR",
+        "cs.SE"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "KAIXUAN MEN, Beihang University, China",
+        "XIANG GAO, Beihang University, China",
+        "TIANLIN LI, Beihang University, China",
+        "QINGAO DONG, Beihang University, China",
+        "KAI HUANG, Singapore Management University, Singapore",
+        "XUDONG MA, Beihang University, China",
+        "YONGKAI TIAN, Beihang University, China",
+        "JIAHAO FAN, Beihang University, China",
+        "YANG LIU, Beihang University, China"
+      ],
+      "page_count": 26,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.44815",
+      "title": "Understanding and Improving the Reliability of Completion Claims in Agentic Program Repair",
+      "authors": [
+        "Xikai Yan",
+        "Chenxi Lin",
+        "Xiaolin Sun",
+        "Dong Sun",
+        "YanJun Ma",
+        "Jiawei He"
+      ],
+      "abstract": "LLM-based coding agents are increasingly deployed for repository-level program repair, and developers act on their completion claims to decide whether to review a patch, schedule another attempt, or close the issue. However, a passing patch and a trustworthy completion claim are different outcomes: agents can report success after nearly every attempt, and evaluations that score only patch acceptance cannot reveal how much a success claim tells a developer. To address this limitation, we propose an evidence-carrying evaluation framework that treats each delivery as a patch paired with a claim and explicitly separates the reporting decision from patch generation and from the evidence supporting each recorded outcome. Holding submitted patches fixed, we replay reporting policies on 1,296 archived assignments, screen direct repairs with new issue-specific behavioral checks that the agents unseen, and audit patch and execution identity behind every label, thereby isolating what a check filters from what a revision changes. We validate the framework on 24 SWE-bench Verified issues across twelve agent--model configurations and three repair workflows. We show that the direct success signal retains only 263 passing patches against 261 expected under uniform selection (at most 269 attainable), while an independent behavioral check raises claim precision from 43.5\\% to 54.3\\% without losing any supported claim. Furthermore, a provenance audit of 2,341 executions reveals that five official-gate claims remain unverified. These results demonstrate that reliable repair evaluation must establish what a check filters, what a revision changes, and which execution supports the reported outcome.",
+      "url": "https://arxiv.org/abs/2612.44815",
+      "pdf_url": "https://arxiv.org/pdf/2612.44815",
+      "published": "2026-12-29",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "CHENXI LIN, Tongji University, China"
+      ],
+      "page_count": 21,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.43901",
+      "title": "Do LLM Vulnerability Detection Agents Respond to Retrieved Evidence? A Counterfactual Audit with TrustLens",
+      "authors": [
+        "Gaoyuan Du",
+        "Nasir U. Eisty",
+        "Siwei Cui",
+        "Xueping Li"
+      ],
+      "abstract": "Context: Large language model (LLM) vulnerability detection agents read repository code before judging whether it is vulnerable. Objective: We test whether their verdicts respond to the recorded defect, the vulnerability an official fix removed. Method: TrustLens audits read-only agents on vulnerable/patched program pairs, logs the code they read, and locates findings to separate responses to that defect from alarms (vulnerable verdicts) about other code. We audit 14 models on C/C++ function-slice pairs (the defective function, its callers, and its callees) and selected systems on 150 full repositories, 150 vulnerabilities fixed after the newest model's training cutoff, and 99 Java pairs. Results: With few tool calls and truncated outputs (a short-budget protocol), none of ten systems responds detectably. Under an extended protocol with more tool calls and located findings, Claude Opus 5.5 responds strongly and Opus 4.8 moderately. GPT-6 Sol, GLM-5, and DeepSeek-V3.2 instead change where they place alarms and respond on the defective function. Qwen3-Coder-30B and Devstral-2 show no detectable slice-corpus response, although all seven open the defective file on most alarms. On slices, only Opus 4.8, asked about any vulnerability, responds significantly more as an agent than as a single prompt. Full repositories raise Opus 4.8's response. On post-cutoff repositories, the responding systems can respond without a memorized fix, although recognition may aid Opus 4.8 on slices. All but DeepSeek-V3.2 respond detectably on Java. Verbalized confidence barely signals errors. Conclusions: Because the short-budget protocol, verdict-level scoring, and slices can each change the conclusion, evaluators should report them.",
+      "url": "https://arxiv.org/abs/2612.43901",
+      "pdf_url": "https://arxiv.org/pdf/2612.43901",
+      "published": "2026-12-29",
+      "categories": [
+        "cs.CR",
+        "cs.SE"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "University of Tennessee",
+        "Texas A&M University",
+        "College Station, TX, USA"
+      ],
+      "page_count": 33,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.42034",
+      "title": "From Permission Grants to Agent Delegation: How Users Understand and Manage AI Agent Authorization",
+      "authors": [
+        "Yi Evie Zhang",
+        "Yujin Zhang",
+        "Yuchen Wu",
+        "Yumeng Wang",
+        "Ge Wang"
+      ],
+      "abstract": "Authorization is foundational to agent security, defining what agents may access and do on users' behalf. Yet how users understand and govern this authority remains underexplored. Guided by Human-Centered AI, we conducted a landscape analysis of 18 commercial web-based agents and interviews and co-design sessions with 14 participants. Commercial designs exhibited bundled permissions, limited disclosure, unclear revocation, and opaque data practices. Participants drew contextual boundaries around resources and actions, raised concerns about agents' unintended actions, and distinguished granting a capability from approving its use. They sought granular setup permissions alongside controls over agent behavior during execution. These findings frame authorization as ongoing human-agent authority delegation requiring contextual and revisable boundaries. We derive design implications such as protective defaults and consequence-aware oversight, and propose Human-Centered Agent Authorization as a research agenda.",
+      "url": "https://arxiv.org/abs/2612.42034",
+      "pdf_url": "https://arxiv.org/pdf/2612.42034",
+      "published": "2026-12-29",
+      "categories": [
+        "cs.HC",
+        "cs.AI"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Siebel School of Computing and Data",
+        "University of Illinois Urbana",
+        "University of California, Irvine",
+        "University of Illinois",
+        "University of Illinois at"
+      ],
+      "page_count": 24,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.42349",
+      "title": "LLM-Based High-Precision Detection of Vulnerable Method APIs in Third-Party Libraries",
+      "authors": [
+        "Geng Li",
+        "Wang Lingxiang",
+        "Raymond Lin",
+        "Na Meng",
+        "Ying Zhang"
+      ],
+      "abstract": "As modern Java applications increasingly depend on open-source libraries, vulnerable method APIs (VMs) in third-party components have become critical attack vectors in the software supply chain, enabling adversaries to compromise downstream applications. Many software composition analysis tools rely on pre-specified VM specifications derived from vulnerability-fixing commits (VFCs) or CVE descriptions. However, existing VM specifications are often inaccurate: they either over-approximate by treating all methods modified or removed as vulnerable, or under-approximate by relying on sparse CVE descriptions and thus miss truly vulnerable methods. To address that limitation, we conduct an empirical study of 627 VMs across 184 libraries by systematically analyzing CVE descriptions and their corresponding VFCs. Our findings show that (1) CVE descriptions rarely localize VMs: only 10% name both the vulnerable class and method, and 73% give no location at all; and (2) VFCs are noisy: only 15% of the methods they edit are vulnerable, so treating every edited method as a VM yields false positives. Building on these observations, we created VMSpot, a novel framework powered by the large language model (LLM) GPT-OSS-120B, to localize VMs given a CVE description and its VFC: it reconstructs method-level entities from the VFC and ranks them conditioned on the CVE description. On the 184-entry dataset, VMSpot achieves 0.86 MAP and 0.89 MRR, outperforming all prompt-based baselines and the Codex coding agent, and it reaches 0.91 MAP and 0.93 MRR on a temporal holdout of 30 CVE entries disclosed after the evaluated LLMs' training cutoffs. Across four LLM backbones, the open-source GPT-OSS-120B performs comparably to closed-source models. VMSpot bridges the information gap in vulnerability databases, and helps improve the accuracy of VM identification.",
+      "url": "https://arxiv.org/abs/2612.42349",
+      "pdf_url": "https://arxiv.org/pdf/2612.42349",
+      "published": "2026-12-29",
+      "categories": [
+        "cs.CR",
+        "cs.SE"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Computer Science Department, Wake Forest University, Winston-Salem, NC, USA"
+      ],
+      "page_count": 13,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.42596",
+      "title": "SUPACODER: A Biren GPU Kernel Agent with Execution-Feedback Reinforcement Learning",
+      "authors": [
+        "Yuanqing Liu",
+        "Liucheng Duan"
+      ],
+      "abstract": "Large language models have achieved remarkable progress in CUDA and Triton GPU kernel generation. Extending this capability to specialized programming environments requires backend-specific training data and execution validation. We present SUPACODER, a GPU kernel generation agent trained with hardware execution feedback for the T-Mode programming model of BIRENSUPA. To facilitate model training and evaluation, we build a dataset of 4000 standardized T-Mode kernel tasks derived from production-grade Biren GPU acceleration libraries. Each task includes an independent reference implementation, a compilation and execution evaluator, and mutation tests to validate the evaluator's ability to filter invalid implementations. Built upon the Qwen3.8-27B model, we first apply supervised fine-tuning to teach the model the SUPA programming paradigm, followed by execution-feedback reinforcement learning using Group Relative Policy Optimization to yield SUPACODER. Evaluated on 160 test tasks, SUPACODER increases the compilation pass rate from 20.63% to 74.38% and the correctness rate from 5.00% to 46.25% relative to the base model.",
+      "url": "https://arxiv.org/abs/2612.42596",
+      "pdf_url": "https://arxiv.org/pdf/2612.42596",
+      "published": "2026-12-29",
+      "categories": [
+        "cs.LG",
+        "cs.DC"
+      ],
+      "channel": "explore",
+      "affiliations": [],
+      "page_count": 13,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.41927",
+      "title": "AutoSE: A Local-First Software Engineering Agent for Small Open-Weight Models",
+      "authors": [
+        "Aviral Gupta",
+        "Arihant Tripathy",
+        "Ch Pavan Harshit",
+        "Aneesh Sambu",
+        "Karthik Vaidhyanathan"
+      ],
+      "abstract": "LLM-based coding agents can now resolve real repository issues, but they are designed around large hosted models. Developers who cannot share proprietary code, or cannot afford frontier inference, must instead rely on small open-weight models on their own hardware. This setting violates assumptions that current agents make: local runtimes often serve a far smaller context window than the model supports and silently discard the oldest messages, small models emit malformed tool calls, and a model's claim that a task is complete is frequently wrong. We present AutoSE, an open-source tool that developers install with one command and run, through a web dashboard or a terminal, against the models on their own machine. The tool discovers local runtimes by itself, budgets against the context window that the runtime actually serves, routes each request to a workflow whose depth matches the task, accepts completion only when a requirements ledger parsed outside the model confirms it, and keeps every side effect reviewable and reversible. In a benchmark study on 42 recent SWE-rebench tasks with two local models, AutoSE resolved as many tasks as mini-swe-agent and OpenHands. On 20 long-horizon DeepSWE tasks with a larger 27B model, AutoSE passed 29% of the target tests and the other agents at most 1.9%, though none resolved a task. Further, a user study with 21 developers running AutoSE with local models on their own computers showed promising results in perceived usefulness and ease of use.",
+      "url": "https://arxiv.org/abs/2612.41927",
+      "pdf_url": "https://arxiv.org/pdf/2612.41927",
+      "published": "2026-12-29",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "channel": "explore",
+      "affiliations": [
+        "Software Engineering Research Center (SERC), IIIT Hyderabad, India"
+      ],
+      "page_count": 4,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.43564",
+      "title": "FastLoop: Accelerating Inference of Looped Language Models",
+      "authors": [
+        "David Berghaus",
+        "Rafet Sifa",
+        "Volkan Cevher",
+        "Arber Zela"
+      ],
+      "abstract": "Looped language models reuse a block of layers several times per token, which lets a small model match the accuracy of larger ones with a smaller GPU memory footprint. Standard inference, however, runs a token's loops one after another, keeps a separate key-value cache for every loop and processes the prompt at full depth. We present FastLoop, a training-free inference library for looped models, with a CUDA engine and ports to llama.cpp and MLX. FastLoop runs the loops of consecutive tokens in parallel, keeps per-loop caches only for recent tokens and prefills the prompt with a single loop. The parallel decoder is exact: in exact arithmetic, it provably emits the same tokens as sequential decoding, for greedy decoding and top-p sampling alike. The two cache shortcuts are approximations, so we evaluate them on downstream tasks. On Dory1.0-4B, FastLoop decodes more than twice as fast as four-loop decoding at close to one-loop memory, with no significant accuracy loss on reasoning, instruction-following, long-context and agentic benchmarks. With FastLoop, Dory needs about as much memory as Qwen3.5-4B and matches Qwen3.5-9B on AIME 2025 and SWE-bench Verified. The parallel decoder also speeds up Ouro and Huginn. Code: https://github.com/David-Berghaus/fastloop",
+      "url": "https://arxiv.org/abs/2612.43564",
+      "pdf_url": "https://arxiv.org/pdf/2612.43564",
+      "published": "2026-12-29",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "channel": "explore",
+      "affiliations": [
+        "Lamarr Institute for Machine Learning and Artificial Intelligence, Bonn, Germany",
+        "University of Bonn, Bonn, Germany"
+      ],
+      "page_count": 24,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.42213",
+      "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+      "authors": [
+        "Yuning Gong",
+        "Chenjie Cao",
+        "Tengfei Wang",
+        "Yisu Zhang",
+        "Xuhui Zuo",
+        "Junta Wu",
+        "Zhenwei Wang",
+        "Yuanyuan Gao",
+        "Yangfu Li",
+        "Hao Yu",
+        "Yanci Zhang",
+        "Chunchao Guo"
+      ],
+      "abstract": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraAlign) to reduce cross-view surface separation and establish a coherent scene scaffold. A tailored feed-forward Gaussian predictor (TerraInit) then initializes scene attributes to improve rendering at novel viewpoints while preserving the recovered geometry. For scene refinement, our location-wise scene-welding strategy (3D Spot-Welding) samples scene locations one at a time. At each location, we render directional views spanning the surroundings and restore them with a single-step, reference-conditioned diffusion transformer (TerraFix). We keep the restored targets fixed and perform multiple Gaussian updates to consolidate local texture details before moving on. Experiments on 50 scenes show higher mean visual-quality and aesthetic scores and lower mean tracking and flow-cycle errors than the compared reconstruction baselines. Ablation studies support the roles of depth alignment and learned initialization, while target reuse reduces restoration calls relative to per-step refresh. Project page: https://ealicesora.github.io/TerraWeld/",
+      "url": "https://arxiv.org/abs/2612.42213",
+      "pdf_url": "https://arxiv.org/pdf/2612.42213",
+      "published": "2026-12-25",
+      "categories": [
+        "cs.CV"
+      ],
+      "channel": "trending",
+      "affiliations": [
+        "Sichuan University",
+        "The Hong Kong University of Science and Technology",
+        "Zhejiang University",
+        "East China Normal University"
+      ],
+      "page_count": 26,
+      "date_kind": "published",
+      "heat": "27 upvotes on Hugging Face",
+      "heat_url": "https://huggingface.co/papers/2612.42213"
+    },
+    {
+      "id": "2612.38446",
+      "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+      "authors": [
+        "Tianshan Zhang",
+        "Arsh Chawla",
+        "Akira Zhao",
+        "Yue Yang",
+        "Hao Tang",
+        "Zeyu Zhang"
+      ],
+      "abstract": "Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move. However, recent RUAs reason for thousands of tokens before every move, so a single round takes seconds even on a datacenter GPU. We present JevBot, an RUA built on a decision model that generates no text: in each round, it answers eight choice questions about the next keyframe of the arm in one forward pass, and a motion planner moves the arm there. To train a model that does not reason, we introduce robot-use reinforcement learning (RURL): after supervised training on keyframes from demonstrations, the model learns from its own rollouts in simulation with a binary task reward. On RLBench-18, JevBot reaches 59.1% success at 0.331 s per round on one A800, and on a real robot it succeeds in 100 of 120 trials without any real-robot data.",
+      "url": "https://arxiv.org/abs/2612.38446",
+      "pdf_url": "https://arxiv.org/pdf/2612.38446",
+      "published": "2026-12-23",
+      "categories": [
+        "cs.RO"
+      ],
+      "channel": "trending",
+      "affiliations": [],
+      "page_count": 24,
+      "date_kind": "published",
+      "heat": "16 upvotes on Hugging Face · 9 stars on GitHub",
+      "heat_url": "https://huggingface.co/papers/2612.38446"
+    }
+  ]
+}
