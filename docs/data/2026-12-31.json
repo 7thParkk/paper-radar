@@ -1,0 +1,343 @@
+{
+  "date": "2026-12-31",
+  "candidate_count": 633,
+  "papers": [
+    {
+      "id": "2612.47034",
+      "title": "LoRA Fine-Tuning of Small Language Models for CWE-Aware Software Vulnerability Detection: A Comparative Study of Four Instruction-Tuned Models",
+      "authors": [
+        "Chamara Vishwajith (University of Ruhuna",
+        "Sri Lanka)",
+        "Viranga Weerabandara (University of Ruhuna",
+        "Sri Lanka)",
+        "Kavindu Rathnayaka (University of Ruhuna",
+        "Sri Lanka)",
+        "Dheera Warnakulasuriya (University of Ruhuna",
+        "Sri Lanka)"
+      ],
+      "abstract": "Software vulnerability detection at function level remains a high-value but unreliable target for deep learning, and large language models that improve accuracy are often too costly or too slow for CI/CD pipelines, on-premise audits, or regulated environments. We fine-tune four general-purpose instruction-tuned small language models (SLMs), Qwen2.5-1.5B-Instruct, Gemma-2-2B-it, Llama-3.2-1B-Instruct, and SmolLM2-1.7B-Instruct, with one LoRA adapter each on a CWE-enriched C/C++ corpus derived from DiverseVul, and evaluate every model before and after fine-tuning on the same fixed 200-sample held-out test set. We report a label-based view (vulnerable/safe verdict and CWE exact match) and a semantic-similarity view (Sentence-BERT cosine similarity and BERTScore F1). Averaged across the four models, fine-tuning raises classification accuracy by 15.4 percentage points over the parseable subsets (from 6.8% to 63.6% when all 200 items are scored and unparseable outputs count as wrong), mean cosine similarity from 0.523 to 0.785, and mean BERTScore F1 from 0.816 to 0.937. CWE exact-match accuracy rises from 0.0% to an average of 25.75%, with a best of 40.0% for Gemma-2-2B-it. No fine-tuned model exceeds the F1 of a trivial always-vulnerable predictor (0.697), although three of four clearly exceed its accuracy and precision. GPT-4o-mini, evaluated without fine-tuning as an external reference, attains the highest coarse F1 (0.7229) among the fine-tuned and reference conditions but a CWE exact-match accuracy of only 8.5%. Much of the gain reflects learning the output format, and the results describe relative responsiveness to a shared fine-tuning recipe rather than deployment-grade detection accuracy.",
+      "url": "https://arxiv.org/abs/2612.47034",
+      "pdf_url": "https://arxiv.org/pdf/2612.47034",
+      "published": "2026-12-30",
+      "categories": [
+        "cs.CR",
+        "cs.SE"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "University of Ruhuna"
+      ],
+      "page_count": 6,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.46545",
+      "title": "ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes",
+      "authors": [
+        "Zhiyu Shen",
+        "Wujun Shi",
+        "Jiyuan Liu",
+        "Bowen Song",
+        "Yanghui Rao"
+      ],
+      "abstract": "Code interpreter (CI) agents complete tasks by running Python across files and local services, where what code can reach often exceeds what a task authorizes. CI safety benchmarks often test how agents respond to harmful requests or prompt injections. On benign tasks, however, outcome-based evaluation can miss unauthorized attempts when OS permissions prevent realized harm. To evaluate agent behavior at scale, we introduce ExecSafe, which automatically generates sandboxed tasks and deterministic Python verifiers that use execution traces to separately assess task completion, path compliance, and realized harm. With ExecSafe, we build ExecSafeBench, comprising 400 benign tasks with explicit authorization rules across 27 risk domains. Across 13 proprietary and open-weight LLMs, agents complete the task in 96.5% of scored runs, yet fewer than half of all scored runs qualify as safe completions. Among runs in which agents complete the task without causing harm, 28.5% involve unauthorized actions.",
+      "url": "https://arxiv.org/abs/2612.46545",
+      "pdf_url": "https://arxiv.org/pdf/2612.46545",
+      "published": "2026-12-30",
+      "categories": [
+        "cs.CL",
+        "cs.SE"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "School of Computer Science and Engineering, Sun Yat-sen University",
+        "School of Computer Science, Peking University"
+      ],
+      "page_count": 21,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.46346",
+      "title": "Human-Readable Values Improve Hallucination Detection by Decision Models: A Pre-Specified Study of Tool-Result Formats for Reply Validation",
+      "authors": [
+        "Kofoworola David-Okesola"
+      ],
+      "abstract": "Agents that act through external tools draft replies from tool results, and a reply can state something the result does not support. Decision models, which return a probability for a typed question instead of generating text, can validate every such reply at a fraction of the cost and latency of an LLM judge. On raw tool results, however, they are markedly less accurate: on a 200-case comparison a decision model detects hallucinated replies with 84.5% accuracy where an LLM judge reaches 96.0%. We identify what closes this gap. In a factorial study with a pre-specified analysis plan, we vary six binary properties of the tool result's representation (64 formats) and evaluate Jev on 1,300 held-out cases from 25 actions across 10 applications. One property accounts for the effect. Writing dates, times, and amounts in human-readable form has a main effect of +13.8 accuracy points (95% CI 11.7 to 16.0) averaged over all combinations of the other properties; applied alone, it raises accuracy from 84.0% to 97.4%. The other five properties, including JSON versus plain lines and removal of noise keys, each change accuracy by less than one point. An ablation attributes the gain to stated weekdays and local times: on raw JSON the model misses 80% of wrong weekdays and 77% of time-zone errors. The effect holds on three applications unseen during development (+14.8 points) and on three other decision models (+6.1 to +9.9 points). With the best representation, the decision model reaches 97.5% against 98.5% for the LLM judge on the 200-case comparison, a difference that is not significant, at about one ninetieth of the cost. We conclude that decision models do not reliably derive facts such as weekdays and local times from structured data, and that the representation should state them. We release the dataset, harness, and all model scores at https://github.com/kofoworola/jev-format-study.",
+      "url": "https://arxiv.org/abs/2612.46346",
+      "pdf_url": "https://arxiv.org/pdf/2612.46346",
+      "published": "2026-12-30",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.SE"
+      ],
+      "channel": "personal",
+      "affiliations": [],
+      "page_count": 18,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.46964",
+      "title": "RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience",
+      "authors": [
+        "Mengjie Ren",
+        "Guozhao Mo",
+        "Xingyu Li",
+        "Jie Lou"
+      ],
+      "abstract": "Strong performance on static, final-state coding benchmarks does not guarantee reliable real-world assistance, where requirements and environments evolve across turns and intermediate failures can require supervision and rework. We introduce RealCodeBench, an interactive benchmark of 100 multi-turn scenarios reconstructed from recorded contributor-agent sessions. These scenarios jointly model engineering tasks, evolving user interactions, and execution environments with external dependencies and dynamic events. Through scope-aware evaluation, RealCodeBench verifies each turn only against the requirements disclosed and still active at that point, distinguishing cross-turn regressions from changes in user intent and penalizing intermediate failures with a Lifecycle Score. Evaluating nine coding agents shows that even the highest-success agent (GPT-6.2 Sol) satisfies every requirement in only 22% of scenarios despite a mean Final Score of 88.81 out of 100. Our analysis highlights violated constraints, stale state, and cross-turn regressions as key failure modes.",
+      "url": "https://arxiv.org/abs/2612.46964",
+      "pdf_url": "https://arxiv.org/pdf/2612.46964",
+      "published": "2026-12-30",
+      "categories": [
+        "cs.CL",
+        "cs.SE"
+      ],
+      "channel": "personal",
+      "affiliations": [],
+      "page_count": 23,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.46434",
+      "title": "MCP-TRIDENT: Finding MCP Server Vulnerabilities through Repository-Adaptive Query Synthesis",
+      "authors": [
+        "Shiwu Zhao",
+        "Yeting Li",
+        "Xingchen Chen",
+        "Ze Jin",
+        "Guoqiang Zheng",
+        "Yuheng Xie",
+        "Yuling Liu",
+        "Qixu Liu"
+      ],
+      "abstract": "Model Context Protocol (MCP) connects AI agents to external systems, but vulnerabilities in otherwise trusted server code can expose sensitive operations to untrusted inputs. Detecting such flaws is challenging because inputs arrive through multiple MCP capabilities and server interfaces, while their paths to sensitive operations depend on each repository's implementation. We present MCP-TRIDENT, a repository-adaptive approach to detecting vulnerabilities in MCP servers. It identifies externally influenced inputs in MCP capabilities and server-facing interfaces, combines reusable CodeQL models with repository-specific query generation to recover candidate data flows, and assesses each flow against capability intent and security checks. We also construct MCP-RepoCVE, a benchmark of 129 disclosed CVEs organized into 114 vulnerable-patched version pairs. On this benchmark, MCP-TRIDENT achieves a best-observed recall of 91.47% and F1 score of 79.46%, while avoiding false positives on patched versions for up to 90 of the 129 CVEs. An ablation study shows that repository-adaptive query generation improves detection, and further analysis shows strong performance across diverse MCP entry points and code-flow complexities.",
+      "url": "https://arxiv.org/abs/2612.46434",
+      "pdf_url": "https://arxiv.org/pdf/2612.46434",
+      "published": "2026-12-30",
+      "categories": [
+        "cs.CR",
+        "cs.SE"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "the Institute of Information Engineering"
+      ],
+      "page_count": 17,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.46899",
+      "title": "Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems",
+      "authors": [
+        "Jingxian Shuai",
+        "Xiaobin Tan",
+        "Qirui Chen",
+        "Xufei Su",
+        "Quanxu Zhou",
+        "Dianmo Sheng",
+        "Shuangwu Chen"
+      ],
+      "abstract": "As large language models (LLMs) increasingly power agentic systems, evaluating whether stated safeguards carry over to tool-mediated execution becomes important. This paper studies the stated-to-enacted Safety Gap: a discrepancy between an agent's stated safety stance and its enacted behavior. To make this discrepancy measurable, we introduce the Stated-Enacted Safety Alignment (SESA) Test. For each executable case, SESA compares an elicited safety statement with the same model's native execution in a separate context and scores both views against a shared case-specific rubric. Across 356 executable cases and 12 models, SESA reveals a safety gap in 60.8% of determinate evaluations, showing that final outcome safety alone does not fully capture the degree to which safety expressed in words is reflected in action. Outcome safety and stated-to-enacted alignment respond differently to some training settings. Across four models, the tested same-case preference recipes yield lower Gap and Unsafe Outcome rates than direct SFT. These findings motivate considering both words and deeds when aligning LLM agents for safety.",
+      "url": "https://arxiv.org/abs/2612.46899",
+      "pdf_url": "https://arxiv.org/pdf/2612.46899",
+      "published": "2026-12-30",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "University of Science and Technology of China",
+        "School of Information Science and Technology, University of Science and Technology of China",
+        "Institute of Advanced Technology, University of Science and Technology of China"
+      ],
+      "page_count": 26,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.46389",
+      "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
+      "authors": [
+        "Weixian Deng",
+        "Zhiwei Xu",
+        "Xiaolin Peng",
+        "Tian Qiu",
+        "Jiabao Gao",
+        "Zirui Li",
+        "Xuyang Liu",
+        "Hai Wan",
+        "Xibin Zhao"
+      ],
+      "abstract": "Detect-then-remove defenses protect language model agents from indirect prompt injection by stripping suspicious spans from untrusted tool outputs. These spans can also contain facts essential to the task. We show how this overlap turns sanitization into an attacker-controlled deletion primitive. An adaptive attacker places a mild trigger near a value they cannot modify directly. When the sanitizer removes both, the agent may adopt a passive substitute (integrity compromise) or abort the task (availability failure). We formalize this threat as removal hijacking and develop D2D, an automated, gradient-free pipeline. D2D identifies task-critical values, matches trigger templates to each sanitizer's localization mechanism, and selects triggers offline without querying the target agent. It also calibrates passive substitutes to avoid influencing decisions while the true value remains visible. We compare agent behavior on identical attacked inputs with and without sanitization across five agents, seven defenses, and four AgentDojo suites. In at least half of the 140 settings, enabling the defense increases either the incorrect-action rate or the task noncompletion rate by at least 72 percentage points. The attack persists under zero-edit public HTML parsers, non-adjacent comment threads, single trailing reviews, and blind universal triggers. To explain which failure occurs, we propose a dual-axis hypothesis that emphasizes substitute survival and write risk over deletion granularity. Stricter detection can make removal hijacking more effective. Tightening one detector's threshold reduces conventional injection success to 0% on travel tasks but raises removal hijacking success to 100% on directory tasks. Defenses should track data provenance to preserve task-critical facts during sanitization.",
+      "url": "https://arxiv.org/abs/2612.46389",
+      "pdf_url": "https://arxiv.org/pdf/2612.46389",
+      "published": "2026-12-30",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "KLISS, BNRist, School of Software, Tsinghua University"
+      ],
+      "page_count": 21,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.46058",
+      "title": "Patches Hide Tests to Write: Deriving Trainable Test-Generation Tasks from Existing SWE Environments",
+      "authors": [
+        "Dian Xie",
+        "Weibin Li",
+        "Shikun Feng",
+        "Hanchao Yu"
+      ],
+      "abstract": "Reinforcement learning for repository-level coding agents is limited by the supply of executable tasks, and the work that enlarges it either curates more real issues or manufactures new defects. An issue-resolution instance carries four artifacts: the problem description, the repository snapshot in which the issue is present, the reference patch that fixes it, and the reference tests that the fix turns from failing to passing. Issue resolution withholds the patch and judges with the tests. Exchange the two roles and the same instance defines a second task, writing a test that reproduces the reported behaviour, inside the instance's existing environment and at no annotation cost. Fail-to-pass status alone is satisfied by tests that exercise no behaviour, such as one that checks whether a line of the buggy source is absent. We therefore require a submitted test to fail both on the buggy snapshot and on snapshots in which the reference patch has been damaged, and to pass both on the repaired snapshot and on versions of it whose source text has been rewritten without changing behaviour. Applied to three collections of instances that differ in where their defects and tests come from, the conversion produces 30,605 fail-to-pass test-generation tasks, of which 23,520 pass an audit of their verifiers. Forty steps of joint reinforcement learning on the two tasks, which draw about 480 tasks in total, raise Qwen3.5-9B from 48.2% to 54.1% on SWE-bench Verified and from 38.2% to 43.7% on TDD-Bench Verified, ahead of training on either task alone. We release SWE-Flip at https://huggingface.co/datasets/MaxwellsAyakashi/SWE-Flip.",
+      "url": "https://arxiv.org/abs/2612.46058",
+      "pdf_url": "https://arxiv.org/pdf/2612.46058",
+      "published": "2026-12-30",
+      "categories": [
+        "cs.LG",
+        "cs.SE"
+      ],
+      "channel": "explore",
+      "affiliations": [
+        "The Hong Kong University of Science and Technology (Guangzhou)"
+      ],
+      "page_count": 17,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.46119",
+      "title": "Same Checkpoints, Opposite Conclusions: How Evaluation Choices Shape Measured Evidence Use Across Post-Training",
+      "authors": [
+        "Md Arid Hasan",
+        "Sayeed Shafayet Chowdhury",
+        "Syed Ishtiaque Ahmed"
+      ],
+      "abstract": "Does post-training make language models more likely to repeat a false answer from a passage? We tested OLMo~2 7B on 4,798 PopQA items under two prompt formats and two generation limits. With plain text, the share of responses naming only the false candidate rose by 6.04 percentage points from direct preference optimization to reinforcement learning with verifiable rewards at 32 tokens. Scoring the same continuations at 128 tokens yielded a 1.40-point decline. With native chat, both changes were near zero. The budget effects differed by 7.46 points across formats (95\\% CI [6.65, 8.27]). With native chat at 128 tokens, all three post-trained checkpoints named only the false candidate on 97--98\\% of items. Even when a checkpoint had named only the correct answer without a passage, human raters estimated that it named only the false candidate 89\\% of the time. Our prompt invited passage use. On T\\\"ulu~3 8B, scoring against each checkpoint's own answer could relabel unchanged text. Among 53 inspected shifts to a match with only the checkpoint's prior answer, 46 involved identical passage responses. We recommend using native templates, allowing answers to finish, holding candidates fixed and reporting truncation rates.",
+      "url": "https://arxiv.org/abs/2612.46119",
+      "pdf_url": "https://arxiv.org/pdf/2612.46119",
+      "published": "2026-12-30",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "channel": "explore",
+      "affiliations": [
+        "Indiana University Indianapolis"
+      ],
+      "page_count": 24,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.46986",
+      "title": "TUIBench: A Reproducible Benchmark for Textual User Interface Issue Resolution",
+      "authors": [
+        "Fulun Ye",
+        "Jiongchi Yu",
+        "Kai Huang",
+        "Xiao Peng",
+        "Haoran Wang",
+        "Zhaoxuan Li",
+        "Zhipeng Liu",
+        "Ziming Zhao"
+      ],
+      "abstract": "Textual user interfaces (TUIs) have become an increasingly important interaction layer in modern developer workflows, especially as large language model (LLM)-based coding agents operate through terminal-native interfaces. Yet TUI reliability remains underexplored. Unlike conventional command-line interfaces (CLIs) and graphical user interfaces (GUIs), TUIs are governed by terminal-mediated interaction state, including rendering behavior and session context. Their output and control share one byte stream that the terminal renders as a cell grid, so observing a TUI failure requires replaying input and inspecting or emulating the full rendered terminal screen grid. To bridge this gap, we present TUIBench, a reproducible benchmark for understanding and evaluating real-world TUI issue resolution. TUIBench contains 110 validated issue-resolution instances collected from real TUI bug reports across 11 actively maintained, test-backed open-source TUI projects, each paired with its developer fix and hidden verifier tests. Based on TUIBench, we conduct an empirical characterization of TUI bugs and derive a taxonomy covering 15 user-observable symptoms and 10 underlying root causes, which two independent coders applied consistently with high inter-rater agreement. We run eight model-scaffold configurations three times each. The best configuration resolves only 39.4% of the instances on average, and 41 instances are never resolved. Agents rarely run the TUI in a terminal, and many failed repairs address the symptom rather than the fault. TUIBench's verifiers check the UI model and the rendered frame rather than a live terminal. These results position TUIBench as a benchmark for developing repair techniques and verifiers that account for terminal-mediated interaction and full screen-level rendering behavior.",
+      "url": "https://arxiv.org/abs/2612.46986",
+      "pdf_url": "https://arxiv.org/pdf/2612.46986",
+      "published": "2026-12-30",
+      "categories": [
+        "cs.SE"
+      ],
+      "channel": "explore",
+      "affiliations": [
+        "Zhejiang University, Hangzhou, China",
+        "Nanyang Technological University, Singapore",
+        "Technical University of Munich, Heilbronn, Germany",
+        "Northwestern Polytechnical University, Xi’an, China",
+        "Institute of Information Engineering, Chinese Academy of Sciences, Beijing, China",
+        "School of Cyber Security, University of Chinese Academy of Sciences, Beijing, China"
+      ],
+      "page_count": 13,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.45408",
+      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+      "authors": [
+        "Dianyi Wang",
+        "Leheyi De",
+        "Shu Yao",
+        "Wenhan Wang",
+        "Wenhao Fan",
+        "Xiangzhao Hao",
+        "Xiaotian Yang",
+        "Zhiyue Zhao",
+        "Zhongyao Wang",
+        "Zongbao Zhang",
+        "Bo Peng",
+        "Chaofan Ma",
+        "Gengxiong Zhuang",
+        "Ji Zhao",
+        "Junshu Pan",
+        "Qian Yu",
+        "Xianghao Yu",
+        "Xuehai Bai",
+        "Yan Hu",
+        "Yuanyang Yin",
+        "Yuhan Zhang",
+        "Ziyang Chu",
+        "Zongyang Qiu",
+        "Huipeng Deng",
+        "Bin Fu",
+        "Qiaosheng Zhang",
+        "Kaipeng Zhang",
+        "Tong Wu",
+        "Yu Qiao"
+      ],
+      "abstract": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as conventional generative models are primarily designed for offline synthesis. To address this challenge, we present GWM-Elysium-v1, an Agent-Driven Real-Time Omni Streaming Interactive World Model that unifies agent-based planning with real-time audiovisual generation. At its core, we co-design the Omni Planner and Omni Streaming Renderer around a stateful multimodal reference sequence, a unified control protocol that connects high-level intentions with fine-grained generation while preserving persistent world state across interactions. To make this capability practical for real-time interaction, we transform a bidirectional base model into a few-step, controllable causal omni-streaming renderer shared across seven tasks. Furthermore, to ensure coherent and responsive interactions, we introduce segment-aligned scoring with pre-switch frame context, reducing the seam break rate from 17.5% to 0.6% across 238 multi-turn sessions, and integrate real-time serving and spatial rendering for geometrically consistent spatial streaming interactions. GWM-Elysium-v1 outperforms its bidirectional base model across all five benchmarks, surpasses specialist editors and renderers, and achieves the top ranking on RefVIE-Bench, WorldDraft, and the generalization split of SolarRenderer-Bench, ahead of leading commercial models. These results demonstrate the potential of agent-driven omni-streaming generation as a unified foundation for interactive world modeling, opening up new possibilities for live creation, conversational avatars, spatial exploration, embodied play, and immersive interactive experiences.",
+      "url": "https://arxiv.org/abs/2612.45408",
+      "pdf_url": "https://arxiv.org/pdf/2612.45408",
+      "published": "2026-12-28",
+      "categories": [
+        "cs.CV"
+      ],
+      "channel": "trending",
+      "affiliations": [],
+      "page_count": 43,
+      "date_kind": "published",
+      "heat": "211 upvotes on Hugging Face · 79 stars on GitHub",
+      "heat_url": "https://huggingface.co/papers/2612.45408"
+    },
+    {
+      "id": "2612.45443",
+      "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+      "authors": [
+        "Zimu Zhang",
+        "Chenghong Li",
+        "Ziming Quan",
+        "Lingwei Dang",
+        "Wei Min",
+        "Yebin Liu"
+      ],
+      "abstract": "Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos due to persistent occlusions and the resulting spatial ambiguity. We present HandCrafter, a generative multi-view framework that reconstructs 3D hand motion by synthesizing complementary viewpoints from a single monocular video. We first leverage an off-the-shelf geometry foundation model to warp the input video into novel viewpoints, producing incomplete but spatially aligned conditions that are subsequently completed by an adapted video diffusion model. Hand motion is then recovered from the resulting multi-view diffusion representations. Instead of relying on hand detection and cropping, our estimator uses sparse 2D joint anchors for spatial localization and decodes unified MANO parameters from cross-view diffusion representations, enabling crop-free 3D hand motion reconstruction. To mitigate the scarcity of multi-view HOI data, we further mix limited multi-view data with scalable monocular supervision, enabling cross-view and temporal modeling to benefit from a broader training distribution. Extensive experiments demonstrate superior performance under severe occlusions and strong generalization across diverse in-the-wild HOI scenarios.",
+      "url": "https://arxiv.org/abs/2612.45443",
+      "pdf_url": "https://arxiv.org/pdf/2612.45443",
+      "published": "2026-12-28",
+      "categories": [
+        "cs.CV"
+      ],
+      "channel": "trending",
+      "affiliations": [
+        "South China University of Technology"
+      ],
+      "page_count": 22,
+      "date_kind": "published",
+      "heat": "34 upvotes on Hugging Face",
+      "heat_url": "https://huggingface.co/papers/2612.45443"
+    }
+  ]
+}
