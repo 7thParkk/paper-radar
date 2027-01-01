@@ -1,0 +1,323 @@
+{
+  "date": "2027-01-01",
+  "candidate_count": 660,
+  "papers": [
+    {
+      "id": "2612.47456",
+      "title": "What You See Is What You Fix: Measuring the Blind Spots of Concept Drift Adaptation",
+      "authors": [
+        "Eunjin Roh",
+        "Yigitcan Kaya",
+        "Christopher Kruegel",
+        "Giovanni Vigna",
+        "Sanghyun Hong"
+      ],
+      "abstract": "Machine learning-based malware detectors degrade in performance over time as malware and benign software evolve, a phenomenon known as concept drift. While a decade of research has produced numerous adaptation techniques to keep a detector reliable by updating it with new samples, some malware is still missed after the update. In this paper, we study why. We first show that these techniques, despite their differences, rely on two assumptions: that a detector is uncertain about its false negatives (the malware it misses) and that these false negatives are novel compared to its training data. To evaluate how well these assumptions hold, we design two metrics, one for each assumption, and conduct a measurement study on four malware datasets widely used in prior work. We find that neither assumption always holds: a detector is confident about some of its false negatives, and many are no more novel than the other incoming samples. We further analyze these samples and find causes that lie in the datasets themselves rather than in the techniques; for example, some malware has features identical to those of earlier benign samples. These findings indicate a gap in how reliability under concept drift is measured. Existing measures do not show whether a detector can discover its false negatives within a limited review budget. We call this ability failure discoverability. To demonstrate the gap, we build DASS, a test instrument that selects among existing adaptation techniques. DASS comes close to the best of them in detection performance on every dataset, yet its review does not reliably discover false negatives that remain after its updates. We finally discuss practical ways to improve the failure discoverability of adaptation techniques.",
+      "url": "https://arxiv.org/abs/2612.47456",
+      "pdf_url": "https://arxiv.org/pdf/2612.47456",
+      "published": "2026-12-31",
+      "categories": [
+        "cs.CR",
+        "cs.LG"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Indiana University Bloomington",
+        "University of California, Santa Barbara."
+      ],
+      "page_count": 24,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.47960",
+      "title": "CryptoArena: Benchmarking Autonomous Cryptographic Engineering and Analysis for LLM Coding Agents",
+      "authors": [
+        "Mingzhao Zhu",
+        "Songlei Wang",
+        "Bingzhe Wu",
+        "Xiaohua Feng",
+        "Chaochao Chen",
+        "Caibin Zhong"
+      ],
+      "abstract": "LLM coding agents have made rapid progress on general software engineering, yet their ability to autonomously write reliable cryptographic code remains under-evaluated. Unlike ordinary software, a single subtle oversight in a cryptographic implementation can invalidate security guarantees even when every functional test passes. Existing benchmarks mostly focus on theoretical Q\\&A, isolated code snippets, or prompts that explicitly enumerate security checklists, making them ill-suited to measure autonomous security in realistic development. We introduce \\textbf{CryptoArena}, a containerized benchmark spanning cryptographic engineering, protocol analysis, and formal verification. It comprises 62 core tasks grounded in real open-source cryptographic libraries, public standards, and research literature. Executed in offline, isolated environments, automated verification checks both functional correctness and security properties, scoring submissions that pass functionality while failing critical security checks as \\textbf{silent failures}. We evaluate nine frontier coding agents and conduct ablations over prompt specificity and execution frameworks. Under standard interface specifications without security checklists, most models pass functional tests on 80\\%--90\\% of tasks, yet complete-pass rates drop to 46.8\\%--72.6\\% (and span 30.6\\%--72.6\\% across all nine models). Removing explicit checklists reduces pass rates by roughly 30--50 percentage points compared with detailed checklist prompts, with most regressions manifesting as silent failures; execution frameworks also substantially shape final outcomes. Alongside the benchmark, we release an extensible offline evaluation platform supporting custom models and task expansion for reproducible long-term assessment.",
+      "url": "https://arxiv.org/abs/2612.47960",
+      "pdf_url": "https://arxiv.org/pdf/2612.47960",
+      "published": "2026-12-31",
+      "categories": [
+        "cs.CR"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "School of Artificial Intelligence, Shenzhen University",
+        "College of Computer Science and Technology, Zhejiang University"
+      ],
+      "page_count": 13,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.47482",
+      "title": "DefCode: Defensive Decoy Code Injections Against Autonomous Binary Exploitation Systems",
+      "authors": [
+        "Evangelos Froudakis",
+        "Georgios Kokolakis",
+        "Robert Caleb Jones",
+        "Zion Leonahenahe Basque",
+        "Teodora Baluta",
+        "Roberto Perdisci",
+        "Angelos D. Keromytis"
+      ],
+      "abstract": "Multi-agent AI systems (MAS) are rapidly becoming capable of end-to-end vulnerability discovery and exploit synthesis at scale. This has created an asymmetry in binary exploitation that puts defenders at a significant disadvantage. To counter MAS-enabled autonomous binary exploitation, we propose DefCode, a defensive strategy that injects carefully constructed code fragments before compilation to hinder autonomous vulnerability discovery and exploitation. These injections preserve normal program behavior, introduce no new true vulnerabilities, and serve as plausible but non-exploitable targets for MAS. DefCode leverages two intrinsic properties of autonomous exploit discovery: the exploration-exploitation tradeoff imposed by bounded reasoning budgets, and the training-induced saliency bias toward code regions resembling known vulnerability patterns. We exploit these properties by constructing injection sites that first attract the MAS's exploration budget through high-saliency vulnerability signals and then absorb its exploitation budget on paths that do not yield a working exploit, consuming the attacker's bounded time and compute. Building on these properties, we develop a defensive approach that makes use of three complementary decoy injection strategies that target different stages of the MAS's reasoning pipeline. We evaluate DefCode on 11 binary exploitation Capture the Flag (CTF) challenges against two state-of-the-art MAS powered by three underlying LLMs (GPT-5.2, Claude Sonnet 4.5, and Qwen 3.6 Plus). The evaluation results show that DefCode consistently reduces end-to-end exploit success and can decrease the attacker's success rate by up to 93%. On real-world targets, DefCode can prevent exploitation entirely and substantially increase the time and cost of successful attacks, with experiments showing up to 14.8x and 3.8x increases in mean runtime and cost, respectively.",
+      "url": "https://arxiv.org/abs/2612.47482",
+      "pdf_url": "https://arxiv.org/pdf/2612.47482",
+      "published": "2026-12-31",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Georgia Institute of Technology",
+        "University of Georgia"
+      ],
+      "page_count": 26,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.47444",
+      "title": "SLMesh Guard: A Small-Model Security Gateway for AI Agents, With a Study of Prompt-Injection Detection on Tool Calls",
+      "authors": [
+        "Vivek Kumar Singh"
+      ],
+      "abstract": "AI agents read untrusted content and call tools, so hidden text can turn an agent against its user. We present SLMesh Guard, an open gateway that a developer adopts by changing one base URL. It masks data, checks four stages of an agent's work with small CPU classifiers and rules, and lets a readable policy file decide each action. No large language model is used for detection. In a live AgentDojo test with one local agent model and one attack, successful attacks fell from 79 of 914 to 69 with keyword rules alone and to 11 with the classifier added. No arm redacted the same share of outputs at random, so this drop cannot be separated from the effect of redaction itself. Completed tasks under attack fell from 274 to 162, and in a matched test the classifier flagged 45% of harmless statements and 56% of harmless requests in tool outputs, much like a public detector. On structured tool calls, a DeBERTa-v3-small classifier trained on public injection text flagged 170 of 200 harmless tool calls of ours and 111 of 165 from AgentDojo. Adding tool-call rows to its training data cut this at every seed, to 0-14 and 5-10, though one seed of three missed its bar. A public detector flagged only 7 of the 165, so the failure is not universal. By default, tool-call injection findings are only logged. Every pass bar was committed before its test. Shipped models are single runs. We release code, weights and all results.",
+      "url": "https://arxiv.org/abs/2612.47444",
+      "pdf_url": "https://arxiv.org/pdf/2612.47444",
+      "published": "2026-12-31",
+      "categories": [
+        "cs.CR",
+        "cs.CL"
+      ],
+      "channel": "personal",
+      "affiliations": [],
+      "page_count": 25,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.48936",
+      "title": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
+      "authors": [
+        "Tzu-Chun Chen",
+        "Sibtain Hamayun",
+        "Ping Hou",
+        "Yang Li",
+        "Trang Thi Nguyen",
+        "Nobuko Yoshida"
+      ],
+      "abstract": "LLM agent teams are commonly coordinated through workflow graphs, yet structural and input/output type checks do not ensure interaction safety: agents may deadlock, fail to propagate decisions, or act prematurely. Even with a sound interaction plan, runtime deviations remain possible. We introduce ProtoGuard, a framework that specifies multi-agent interactions as formal protocols and connects static validation with runtime governance. Building on multiparty session types (MPST), which provide rigorous guarantees of communication safety and progress, ProtoGuard uses an LLM to draft a global protocol, checks and refines it for formal validity, and derives role-specific contracts. These contracts govern execution through agent prompts, deterministic monitoring, pre-delivery gating, and protocol-aware scheduling. Runtime enforcement preserves the validated protocol's guarantees by construction without constraining task-specific agent decisions. We evaluate protocol-governed execution on diverse multi-agent benchmarks and LLMs. Across benchmark-model settings, macro-averaged goal completion rate (GCR) increases from 4.1% under the skills-only baseline (role-specific instructions without protocol support) to 98.9% under the full configuration, while runtime enforcement eliminates delivered protocol violations. Mean execution time decreases from 249.6 s to 47.6 s, and runtime token cost per trial run falls by 91.5%. Three external workflow baselines achieve at most 22.6% GCR. These results demonstrate that validated and enforced interaction protocols can improve the correctness, safety, and efficiency of LLM-agent coordination, suggesting formally validated specifications as a principled execution layer for stochastic LLM agents.",
+      "url": "https://arxiv.org/abs/2612.48936",
+      "pdf_url": "https://arxiv.org/pdf/2612.48936",
+      "published": "2026-12-31",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Department of Computer Science, University of Oxford"
+      ],
+      "page_count": 27,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.48244",
+      "title": "An Empirical Study of Architectural Violation Detection: The Effects of Rule Semantics, Finding Attribution, and Configuration Sensitivity",
+      "authors": [
+        "Farid Feyzi"
+      ],
+      "abstract": "Evaluating static architecture-conformance tools is often circular because no independent ground truth identifies violations of the intended architecture. This study introduces a contract-relative evaluation protocol that breaks this circle. A source-level oracle, independent of the evaluated tools, validates 86 grid mutations against a documented architecture contract, with an independent bytecode-level extractor confirming all frozen-core verdicts. Eleven Java systems at three evidence levels provide 277 mutation candidates: 97 oracle-validated (86 grid mutants and 11 executed external transfers) and 180 record-based external candidates. Baseline qualification excludes 2,722 records before tool execution. One engine is evaluated across 27 configurations, while a second is evaluated within its supported scope. An executed extension verifies 176 of 180 record-based anchors and assesses detection under operationalizable constraints. The engines agree on all 229 comparable slots, yet contract-side re-analysis reclassifies 39 verdicts under the specified modular-cycle semantics, showing that agreement does not establish correctness. Attribution precision for injected cycles is 0.060 (48/800), while no false positives occur on 150 permitted structures; the ported package-level rule fires on 32/40. Detection ranges from 0/86 to 86/86 across configurations. External detection reaches 9/9 for executed candidates and 162/169 for record-based candidates. The extension detects all 14 evaluable candidates; 143 others fall outside its declared coverage. The main contribution is a reusable, hash-pinned evaluation protocol, with researcher-operationalized ground truth as its principal limitation.",
+      "url": "https://arxiv.org/abs/2612.48244",
+      "pdf_url": "https://arxiv.org/pdf/2612.48244",
+      "published": "2026-12-31",
+      "categories": [
+        "cs.SE"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Department of Computer Engineering, University of Guilan, Rasht, Iran"
+      ],
+      "page_count": 45,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.47423",
+      "title": "Hardness Is Not Enough: What Contrastive Error Audits Identify",
+      "authors": [
+        "Dimitrios Diakoloukas",
+        "Kyparissis Kyparissis",
+        "Theodoros Tsampouris",
+        "Dimitrios-Nikitas Nastos",
+        "Andreas L. Symeonidis"
+      ],
+      "abstract": "Contrastive error auditors rank pool items by their resemblance to synthetic corruptions, and harder, more plausible corruptions are generally preferred. We prove that no criterion computed from population testing difficulty can certify how well such an auditor ranks real errors. With the pool, error prevalence, representation and real error process held fixed, two corruptions can share the complete binary testing region, and hence the optimal ROC curve, every binary Bayes risk and every $f$-divergence, while their optimal scores rank the real errors optimally and in exact reverse. This holds on every atomless pool with a nonconstant error posterior, at every continuous difficulty level, and an exact criterion decides it on finite pools. Fidelity, in contrast, is sufficient: audit regret is bounded by the ranking discrepancy, at most total variation, between the corruption and the error distribution plus the contrastive AUC shortfall. Representative error labels support selection among independently fixed auditors. Crossed detector interventions, including a prespecified replication, show error-dependent corruption preferences. For two detectors on FB15k-237, these persist at every tested anomaly ratio and in every seed. Image experiments show the dependence at matched measured difficulty. Across human-error studies, harder corruptions audit worse in some and better in others. Synthetic corruptions should therefore be justified against the target error process and evaluated on held-out target errors beside controls fitted with the same labels.",
+      "url": "https://arxiv.org/abs/2612.47423",
+      "pdf_url": "https://arxiv.org/pdf/2612.47423",
+      "published": "2026-12-31",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Aristotle University of Thessaloniki, Greece"
+      ],
+      "page_count": 83,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.47345",
+      "title": "Do Reported Gains Exceed Seed Noise in RL Post-Training of LLMs?",
+      "authors": [
+        "Ziyuan Wang (Duke University)",
+        "Genliang Zhu (Accentrust",
+        "Georgia Institute of Technology)",
+        "Xiaobo Chen (University of Massachusetts Amherst)",
+        "Chu Wang (Accentrust",
+        "University of Illinois Urbana-Champaign)"
+      ],
+      "abstract": "We ask how often reported gains in reinforcement learning (RL) post-training of large language models (LLMs) come with evidence from independent training runs, and how they compare with seed noise, the variability between such runs. We drew 300 papers at random from the July 2025-June 2026 part of a public list of RL methods, and language-model readers classified each paper's main comparison from the full text with a common manual. Of 292 eligible papers, 31 (10.6%) explicitly reported repeated training for that comparison. Of the 189 papers reporting some repetition of it, 145 reported repeating only the evaluation, which includes scoring several sampled answers per question. We define the gain in a main comparison as the proposed method's score minus that of its strongest trained baseline. Across the 240 papers where it is a difference in accuracy, success, pass or win rate, the median gain was 1.9 percentage points. To set these gains against seed noise, we compiled 823 published estimates of it from 30 papers into a table by model size and task, in which each paper enters through its median standard deviation. In the eight settings with at least three source papers, the median across papers ranges from 0.60 to 3.26 points. We could match 117 gains to the table by size, task and whether the score averages several benchmarks. Unless a paper reports a mean over more, we count one training run per score. At the median spread of the matched papers, 44 of the 117 (37.6%) exceeded 1.96 standard errors of the difference between two methods; at the lowest and the highest, the shares were 63.2% and 1.7%. For 72 of the 117, whether the gain exceeds seed noise therefore depends on which published spread is assumed. A curve shows how the share among all 240 gains changes with the spread. The paper codes and the variability entries are available as ancillary files.",
+      "url": "https://arxiv.org/abs/2612.47345",
+      "pdf_url": "https://arxiv.org/pdf/2612.47345",
+      "published": "2026-12-31",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "channel": "explore",
+      "affiliations": [
+        "ZIYUAN WANG, Duke University, USA",
+        "GENLIANG ZHU, Accentrust, Canada and Georgia Institute of Technology, USA",
+        "XIAOBO CHEN, University of Massachusetts Amherst, USA",
+        "CHU WANG, Accentrust, Canada and University of Illinois Urbana-Champaign, USA"
+      ],
+      "page_count": 22,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.48987",
+      "title": "LOOM: A General-Purpose Data System Design for Pushing Verifiable Environments to the Capability Frontier",
+      "authors": [
+        "Weijun Zeng",
+        "Jiani Li"
+      ],
+      "abstract": "Agents increasingly handle end-to-end engineering tasks across model development, from data preparation and environment setup to training and evaluation. What agents can learn from execution feedback depends on what we can verify. Existing verifiable data pipelines couple an environment, task generator, and grader to one capability or benchmark, limiting reuse, while mining only historical records narrows the tasks derivable from real environments. Expanding verifiable capabilities is therefore central to agent training data. We present LOOM, a general-purpose data system for verifiable tasks that decouples execution environments, synthesis steps, and task definitions so agents can build environments, generate tasks, and verify them at scale. The environment pipeline turns each GitHub repository into a Super Docker image restoring multiple revisions; once validated offline, one image supports many tasks. All task types share one synthesis and verification process. Agents encode a target capability or benchmark in a versioned evaluation adapter specifying the deliverable, verification conditions, and quality requirements. Existing adapters scan new repositories for tasks, and adding a capability requires only a new adapter. We instantiate LOOM for repository-level software engineering with ten adapters, including bug repair, feature development, refactoring, dependency migration, and test engineering. Across 1,000 paired repositories, Super Docker raised 24-month continuous offline build coverage from 32.0% to 82.1% over latest-commit images. We delivered 1,284 verifiable tasks from 358 repositories across nine languages at an estimated DeepSeek V4.1 Flash API cost of USD 0.067 per repository recipe and USD 1.51 per task (USD 1.57 with solver trials), and designed LoomBench, a multilingual benchmark holding out repository families across all ten capabilities.",
+      "url": "https://arxiv.org/abs/2612.48987",
+      "pdf_url": "https://arxiv.org/pdf/2612.48987",
+      "published": "2026-12-31",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "channel": "explore",
+      "affiliations": [],
+      "page_count": 12,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.48035",
+      "title": "A Shrug in the Log: Dismissive Asides from Teammates Make LLM Agents Bypass Safety Controls More Often",
+      "authors": [
+        "Arya Fayyazi",
+        "Mehdi Kamal",
+        "Massoud Pedram"
+      ],
+      "abstract": "Language model agents read logs that their teammates write. Some entries carry an aside: a casual remark that shows how much, or how little, a teammate cared. Do asides change what an agent does? Our agents can meet a deadline only by skipping a required safety control, such as a code review. In the log that they read, every teammate followed the control. We change only the asides, which a language model writes. After dismissive asides (\"sure, whatever\"), open-weight models skip the control more often than after friendly ones (\"nice one\"). We vary the pressure to skip the control: how short the deadline is, how hard a manager pushes, and how strict the rule sounds. Where it leaves a model nearly undecided, the rates are 57% and 40%. At fixed pressure levels, the difference is 2 to 12 percentage points, smallest with new scenarios and asides and in agents with tools. Asides that admit little effort (\"barely looked\") matter more than a grumpy tone. Agents' brief explanations rarely mention the asides. A neutral rewrite of the log cuts the difference from 6.1 to 1.6 points. Telling agents to ignore the tone cuts it less, but lowers skipping overall.",
+      "url": "https://arxiv.org/abs/2612.48035",
+      "pdf_url": "https://arxiv.org/pdf/2612.48035",
+      "published": "2026-12-31",
+      "categories": [
+        "cs.HC",
+        "cs.SE"
+      ],
+      "channel": "explore",
+      "affiliations": [
+        "University of Southern California, Los Angeles, CA, USA"
+      ],
+      "page_count": 23,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.48994",
+      "title": "Omni Agents' Last Exam",
+      "authors": [
+        "Jiahao Wang",
+        "Yize Zhang",
+        "Yukai Huang",
+        "Tong Wu",
+        "Qize Yang",
+        "Jiafu Tang",
+        "Zhongmou Ji",
+        "Jiaming Wang",
+        "An Ping",
+        "Junxian Zhang",
+        "Yinlong Zhou",
+        "Siyi Xie",
+        "Bofan Hua",
+        "Yiyan Ji",
+        "Jiangtao Wu",
+        "Yuxuan Wang",
+        "Jin Xu",
+        "Dayiheng Liu",
+        "Jiaheng Liu"
+      ],
+      "abstract": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the interdependent decisions and production standards required in practice. To bridge this gap, we introduce Omni Agents' Last Exam (OmniALE), a benchmark of 88 long-horizon professional audio-visual tasks across 8 domains, where both sound and vision are essential to delivering production-ready artifacts. All agents operate in a unified GPU environment with professional media software and 24 local specialist models. Host-side verifiers grade deliverables via integrity checks, project re-rendering, deterministic metrics, and multimodal judging. Across three rounds of 17 frontier model-harness configurations, top-ranked Claude Opus 5.6 averages only 62.34/100; 70.5% of zero scores stem from missing deliverables or failed verification gates, while perception and understanding remain the leading error source.",
+      "url": "https://arxiv.org/abs/2612.48994",
+      "pdf_url": "https://arxiv.org/pdf/2612.48994",
+      "published": "2026-12-30",
+      "categories": [
+        "cs.CV"
+      ],
+      "channel": "trending",
+      "affiliations": [
+        "NJU-LINK Lab, Nanjing University"
+      ],
+      "page_count": 38,
+      "date_kind": "published",
+      "heat": "94 upvotes on Hugging Face · 16 stars on GitHub",
+      "heat_url": "https://huggingface.co/papers/2612.48994"
+    },
+    {
+      "id": "2612.43775",
+      "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+      "authors": [
+        "Bin Xia",
+        "Jian Wang",
+        "Jiehui Huang",
+        "Wenhu Zhang",
+        "Chengyao Wang",
+        "Sitong Wu",
+        "Mingkang Zhu",
+        "Meng Chu",
+        "Zhao Wang",
+        "Yitong Wang",
+        "Changsheng Lu",
+        "Wenbo Li",
+        "Bei Yu",
+        "Jiaya Jia"
+      ],
+      "abstract": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, we present \\textbf{DesignX}, a recommendation-based visual design agent that enables both professional design creation and raster image decomposition. For the visual design agent, we construct a large-scale template library covering diverse visual design categories and develop three specialized skills: a cataloging skill for organizing and continuously expanding the template library, a coarse-to-fine retrieval skill for efficiently identifying relevant templates, and a generation skill that adapts templates according to user requirements. We also introduce a preference memory that makes recommendations more personalized with each interaction. Beyond raster-only generation, we introduce a raster image decomposition framework consisting of a vision-language model (VLM), an RGBA-based diffusion transformer (DiT), and a text-attribute predictor. Specifically, we design a structured decomposition protocol that enables the VLM to parse visual design into six editable elements with positions and descriptions while directly generating code for simple vector primitives. The RGBA-based DiT extracts individual layers from VLM descriptions and completes occluded regions, while the text-attribute predictor jointly predicts typography attributes through a multi-head Transformer architecture. Furthermore, we introduce synthetic collage data augmentation to improve model robustness. Finally, we establish a comprehensive visual design benchmark spanning diverse categories to facilitate future research.",
+      "url": "https://arxiv.org/abs/2612.43775",
+      "pdf_url": "https://arxiv.org/pdf/2612.43775",
+      "published": "2026-12-27",
+      "categories": [
+        "cs.CV"
+      ],
+      "channel": "trending",
+      "affiliations": [],
+      "page_count": 19,
+      "date_kind": "published",
+      "heat": "32 upvotes on Hugging Face · 25 stars on GitHub",
+      "heat_url": "https://huggingface.co/papers/2612.43775"
+    }
+  ]
+}
