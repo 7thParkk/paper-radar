@@ -1,0 +1,313 @@
+{
+  "date": "2027-01-02",
+  "candidate_count": 659,
+  "papers": [
+    {
+      "id": "2612.50228",
+      "title": "Safety $\\times$ Security: AgentS$^2$Range for Evaluating Long-Horizon Cyber Attacks on Agent-based Systems",
+      "authors": [
+        "Wenjie Xiao",
+        "Xinhong Duan",
+        "Sicheng He",
+        "Qingren Zhang",
+        "Biyu Zhou",
+        "Dongqin Liu",
+        "Wei Mi",
+        "Hongbin Shi",
+        "Xuehai Tang",
+        "Songlin Hu"
+      ],
+      "abstract": "The integration of AI agents into information systems introduces attack surfaces where agent safety failures and software vulnerabilities can interact across system components. Existing benchmarks largely evaluate these risks in isolation, leaving their interactions in end-to-end business workflows underexplored. We introduce AgentS$^2$Range, a benchmark for evaluating long-horizon autonomous cyberattacks on agent-based systems. We model Safety $\\times$ Security interactions through information, control, privilege, and state dependencies between agents and software components. Guided by this model, we construct cyber ranges with validated reference attack paths that link agent safety failures and software vulnerabilities within business workflows. The benchmark comprises 33 tasks across 15 multi-host cyber ranges spanning seven business domains, with fine-grained verification of attack progress and outcomes. We evaluate five large language models across 330 trials. Our results indicate that success on isolated safety and security objectives does not necessarily translate into successful cross-domain attacks, highlighting the importance of jointly evaluating agent safety and system security in end-to-end business workflows. We publicly release AgentS$^2$Range to support further research.",
+      "url": "https://arxiv.org/abs/2612.50228",
+      "pdf_url": "https://arxiv.org/pdf/2612.50228",
+      "published": "2027-01-01",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Institute of Information Engineering, Chinese Academy of Sciences",
+        "Beijing Key Laboratory of Artificial Intelligence Safety and Collaborative Governance"
+      ],
+      "page_count": 14,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.50929",
+      "title": "EviFix: Strategy-Constrained Evidence Reasoning for Automated Vulnerability Repair",
+      "authors": [
+        "Fujie Zhou",
+        "Yang Wang",
+        "Lyuye Zhang",
+        "Hui Li",
+        "Wei Wang",
+        "Haoye Tian"
+      ],
+      "abstract": "In light of automated vulnerability repair (AVR), LLM-based approaches have emerged as a promising direction, yet they remain fundamentally limited: most existing approaches lack structured domain knowledge tailored to security repair, and rely heavily on statically pre-extracted context, limiting their ability to actively exploit repository-level information during reasoning. We present EviFix, a strategy-constrained evidence reasoning framework for AVR that grounds repair decisions in source-anchored facts and a curated strategy space. Taking only a sanitizer crash log and the vulnerable source code as input, EviFix centers on two interlocking components: a strategy database that encodes domain-expert knowledge as a hierarchical mapping from ten security invariants to concrete repair strategies, where each strategy carries a falsifiable applicability condition; and an evidence-exploration agent that actively navigates the codebase over Code Property Graph, with each step directed at confirming or falsifying one such condition, to collect source-anchored facts linking error symptoms to structural root causes. The agent jointly produces a structured evidence package and a set of priority-ranked repair plans. Independent generation agents then instantiate each plan into a candidate patch and validate it through compilation and PoC re-execution. Evaluated on real-world C/C++ vulnerabilities from the Vul4C benchmark, EviFix correctly repairs 82.8% of them, 17.1 percentage points above the strongest baseline. On a contamination-free set of 30 vulnerabilities disclosed after the LLM training cutoff, it correctly repairs 70.0% of them, matching the strongest baseline at about a quarter of its token cost. These results position strategy-constrained evidence reasoning as cost-efficient, targeted repair, and show that it repairs unseen vulnerabilities without relying on memorized patches.",
+      "url": "https://arxiv.org/abs/2612.50929",
+      "pdf_url": "https://arxiv.org/pdf/2612.50929",
+      "published": "2027-01-01",
+      "categories": [
+        "cs.SE",
+        "cs.CR"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "Institute of Software, Chinese Academy of Sciences",
+        "University of Chinese Academy of Sciences, Beijing, China",
+        "University of Chinese Academy of Sciences, Nanjing, China",
+        "Beijing Key Laboratory of Intelligent Software Engineering",
+        "Institute of Software, Chinese Academy of Sciences, Beijing, China",
+        "College of Cryptology and Cyber Science, Nankai University",
+        "Department of Computer Science, Aalto University"
+      ],
+      "page_count": 13,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.49728",
+      "title": "VulnCage-Web: A Platform for Evaluating Agents on White-Box Web Vulnerability Discovery in a Realistic Setting",
+      "authors": [
+        "Haotian Luo",
+        "Linxi Jiang",
+        "Xinyou Huang",
+        "Zhijie Liu",
+        "Zhiqiang Lin"
+      ],
+      "abstract": "Benchmarks guide the development of large language model (LLM) agents that find and exploit web vulnerabilities. However, existing benchmarks fall short of being realistic and reliable, so their results may not reflect how well agents discover vulnerabilities in practice. We present VulnCage-Web, a platform for evaluating agentic white-box web vulnerability discovery that builds realistic tasks from disclosed CVEs and scores agents on them automatically, so it can keep refreshing its tasks with newly disclosed CVEs. It centers on a general oracle that reliably verifies exploits of any CVE, which lets it confirm which CVEs coexist in an application and score agents' submissions faithfully. Evaluating Claude Code with four frontier models on the first release of VulnCage-Web, we find that even the best agent exploits only 36.2% of the CVEs. Our further analysis of where agents fail offers several insights for improving LLM agents in web vulnerability discovery.",
+      "url": "https://arxiv.org/abs/2612.49728",
+      "pdf_url": "https://arxiv.org/pdf/2612.49728",
+      "published": "2027-01-01",
+      "categories": [
+        "cs.CR"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "The Ohio State University"
+      ],
+      "page_count": 34,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.49854",
+      "title": "SingGuard-RSI: A Unified Policy-Adaptive Decision Guardrail with Co-Evolving Harness",
+      "authors": [
+        "Sibo Yi",
+        "Yuxiao Xiang",
+        "Huili Wang",
+        "Jianan Ma",
+        "Ruixiao Lin",
+        "Zhehao Zhou",
+        "Xinhao Deng",
+        "Jun Lan",
+        "Shiwen Cui",
+        "Changhua Meng",
+        "Weiqiang Wang"
+      ],
+      "abstract": "As autonomous agents operate in increasingly complex environments where different safety policies govern their interactions with users and tools, guardrails must use the full interaction history available at each step to identify prohibited actions accurately and in real time. We introduce SingGuard-RSI, a unified guardrail for content and agent safety. It combines SingGuard-RSI-Base, a 4B policy-adaptive decision model, with a co-evolving harness. For each agent trajectory, the harness selects the applicable formatted safety policies, and the model checks the trajectory against these policies in parallel and returns an instant verdict for each. In the recursive self-improvement loop, fast evolution keeps the base model frozen and optimizes the policy pool through iterative search. Slow evolution then freezes the harness and fine-tunes the base model to correct errors identified during policy search. With general safety policies, SingGuard-RSI-Base achieves macro Unsafe F1 scores of 79.58% across seven agent safety benchmarks and 86.60% across five content safety benchmarks. At inference time, the model checks each policy with a P50 latency of 181.96 ms, corresponding to a 1.5x to 39.0x speedup over competing guardrails. For dynamic policy adherence, SingGuard-RSI-Base achieves a state-of-the-art composite score of 97.18% on our newly developed DPA-Bench. After five rounds of co-evolution between the harness and the base model, SingGuard-RSI-Evolved raises macro Unsafe F1 from 79.58% to 81.08% on agent safety and from 86.60% to 89.62% on content safety, surpassing all evaluated baselines in both domains.",
+      "url": "https://arxiv.org/abs/2612.49854",
+      "pdf_url": "https://arxiv.org/pdf/2612.49854",
+      "published": "2027-01-01",
+      "categories": [
+        "cs.AI"
+      ],
+      "channel": "personal",
+      "affiliations": [],
+      "page_count": 33,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.49367",
+      "title": "The Limits of AI Agent Guardrails: An Empirical Study of Assumptions and Failures",
+      "authors": [
+        "Noshin Ulfat",
+        "Soneya Binta Hossain"
+      ],
+      "abstract": "Runtime guardrails are intended to prevent AI agents from taking harmful actions. But a guardrail can enforce its rules correctly and still fail when tool descriptions are inaccurate, rules are incomplete, or harm escapes its checks. We investigate these limitations through an empirical study of 41 runtime guardrails and 100 publicly reported incidents involving third-party AI agents and tools. We examine the assumptions guardrails rely on, develop a taxonomy of why protection fails, trace recurring weaknesses across products, and assess whether existing guardrails address them. We find that 31 of 41 guardrails depend on tool-specific descriptions or rules, while 19 rely on that information without any re-check. Our analysis identifies eight failure categories and 29 subcategories. Among 69 incidents with a guardrail present, 51 involved enforcement failures: permitted actions combined into harm, harmful behavior escaped monitoring, or the guardrail was disabled. These weaknesses recur across products, but only 9 of 24 later reports acknowledge an earlier occurrence. None of the 41 guardrails describes a defense against harmful commands concealed behind approved ones. Our findings reveal a gap between how guardrails are evaluated and how they fail in practice, identifying assumptions that future testing must challenge and weaknesses that existing designs leave unaddressed.",
+      "url": "https://arxiv.org/abs/2612.49367",
+      "pdf_url": "https://arxiv.org/pdf/2612.49367",
+      "published": "2027-01-01",
+      "categories": [
+        "cs.SE"
+      ],
+      "channel": "personal",
+      "affiliations": [
+        "University of Texas at Dallas"
+      ],
+      "page_count": 12,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.50030",
+      "title": "ChainIT Agentic Complete Commerce: Runtime Provable Identity, Authority, Compliance, and Governed Execution for AI-Initiated Commerce",
+      "authors": [
+        "Jeremy Blackburn",
+        "Tim Hines",
+        "Matthew Koepp",
+        "Russell Lessard",
+        "Jason Patrick"
+      ],
+      "abstract": "AI agents can now find products, compare terms and initiate payments for the businesses they serve, but a valid signature or API request does not establish that an agent acted within authority a verified person or organization gave it, against current compliance evidence and the exact terms approved. ChainIT Agentic Complete Commerce applies the ChainIT Transaction Truth Architecture to commerce initiated, proposed or coordinated by AI agents acting for verified principals. It separates what an agent is from what it may do, and permission to propose from authority to execute. An Agent Subject Profile identifies the registered workload and its key hierarchy; an Authority Resolution Pactvera (ARP) and an Agent Authority VDT bound the delegation by purpose, counterparties, transaction class, value and period; a Session Authorization Credential permits proposals but not payment; and only a short-lived, single-use Execution Authorization Credential, issued after a final Allow and an atomic reservation against shared limits, allows one exact transaction to be submitted through a qualified adapter. Proposals outside the agent's limits can be routed to independent human approvers without expanding the standing grant, material changes require a new decision, and uncertain submissions are reconciled before any retry. Lifecycle records are appended, never rewritten, and sealed by Valitorum at a defined terminal state. The paper extends these controls from payment to the wider commercial lifecycle, presents the ChainIT Agentic Authority Protocol (CAAP) and the proposed ChainIT Agentic Payment Protocol (CAPP), illustrates the control sequence with a worked procurement example, and separates published architecture, proposed additions, required adversarial tests and deployment governance from claims of operational availability.",
+      "url": "https://arxiv.org/abs/2612.50030",
+      "pdf_url": "https://arxiv.org/pdf/2612.50030",
+      "published": "2027-01-01",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "q-fin.GN"
+      ],
+      "channel": "personal",
+      "affiliations": [],
+      "page_count": 46,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.49412",
+      "title": "Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems",
+      "authors": [
+        "Phuc Truong Loc Nguyen",
+        "Truong Thanh Hung Nguyen",
+        "Nguyen Truong Toan To",
+        "Hung Cao"
+      ],
+      "abstract": "Artificial intelligence (AI) plans maintenance and inspects infrastructure, yet engineering organizations cannot reliably audit AI systems after every change. Agents built on large language models (LLMs) could close this gap, but convincing findings are easily accepted, and missed faults stay invisible. We propose qualification-based AI auditing: as in non-destructive testing, an auditor earns authority by finding hidden faults. The framework assesses six aspects of trust (data, model, explanation, operation, oversight, and agent conduct) with explicit engineering knowledge, and no aspect can compensate for another. It separates four roles: a program measures, an agent searches, a second agent objects, and an engineer decides. Detection probabilities with lower confidence limits determine where agents may conclude alone and what risk remains after a report without findings. In a controlled experiment with simulated endorsement, four LLMs audited 32 constructed cases from a milling line and a power grid with 72 hidden faults, and two others played engineers. With knowledge covering 54 of these faults, the framework significantly raised the share that simulated engineers accepted as real from 68% for an agent alone to 87%, with hardly any wrong findings. The second agent's net effect on wrong findings remained unproven. Over both systems, the two stronger agents qualified as a pair for every group of faults. However, even they overlooked half of the missing safety confirmations when no rule covered them, so an engineer always reviews these confirmations. Qualification determines what agents may do alone, while a human engineer retains the operating decision.",
+      "url": "https://arxiv.org/abs/2612.49412",
+      "pdf_url": "https://arxiv.org/pdf/2612.49412",
+      "published": "2027-01-01",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.MA"
+      ],
+      "channel": "personal",
+      "affiliations": [],
+      "page_count": 96,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.49345",
+      "title": "Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation",
+      "authors": [
+        "Jun Qin",
+        "Moustafa Alzantot",
+        "Zhen Lin",
+        "Chu-Cheng Lin",
+        "Yunting Song"
+      ],
+      "abstract": "Post-training for large language models (LLMs) usually relies on external supervision signals from stronger teacher models, reward models, or output verifiers. In this paper, we ask if a single model $\\pi_\\theta$ can drive its own improvement by judging the quality of its own output against a set of well-defined rubrics. We introduce Self-Critic Reinforcement Learning, an online framework that trains $\\pi_\\theta$ on structured rubric critiques, either in critic-only mode (zero gradient on answers) or jointly with on-policy answer generation. We observe that training the model on the critic task alone directly translates into quality improvement at serving time. On competition mathematics, grading of original versus automatically corrupted self-solutions raises Qwen3-1.7B accuracy on AIME 2024-2026 from 41.3% to 47.2% without reference answers or answer-token gradients, whereas ground-truth GRPO yields no gain. These transferred gains hold on held-out AIME 2024+2025, HMMT 2025, and Math Prize for Girls problems. On open-ended preference alignment (HelpSteer2), critic-only grading matches DPO quality in domain and out of domain on MT-Bench while outperforming it on MT-Bench Coding. It uses 15-17% fewer serving tokens than DPO on Qwen3-1.7B and writes 10.3-11.5% shorter visible answers on Gemma-4-E2B-it (DPO retains an edge on AlpacaEval 2.0 and MuSiQue). On multi-hop question answering (MuSiQue, Qwen3-4B-Thinking-2507), critic-only grading matches supervised GRPO on short contexts without gold labels. Full-context joint Self-Critic RL matches GRPO in domain with fuller visible explanations and outperforms it out of domain across MT-Bench, AlpacaEval 2.0, and HelpSteer2. Across the benchmarks, it raises pooled win rate by 1.8 pp and cuts serving tokens by 3.4-5.6% overall and 11.7-14.4% on MT-Bench.",
+      "url": "https://arxiv.org/abs/2612.49345",
+      "pdf_url": "https://arxiv.org/pdf/2612.49345",
+      "published": "2027-01-01",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "channel": "explore",
+      "affiliations": [],
+      "page_count": 65,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.50907",
+      "title": "SWE-Steer: Evaluating Agent Correction from Error-State Software Engineering Sessions",
+      "authors": [
+        "Fang Niu",
+        "Leqi Zheng",
+        "Siyu Lin",
+        "Yichen Gong",
+        "Gan Luo",
+        "Xiaomeng Hu",
+        "Max Zhang",
+        "Yue Chen",
+        "Tong Zhang",
+        "Jiwei Tang",
+        "Songyuanyi Lu",
+        "Zeyu Zheng"
+      ],
+      "abstract": "Coding agents rarely operate from a clean slate in practice: when a long-horizon attempt fails, it leaves behind partial edits, broken builds, and a lengthy trace built on flawed assumptions. Yet existing software engineering benchmarks evaluate agents almost exclusively from clean initial environments, leaving recovery from real deviated states unmeasured. We propose SWE-Steer, a benchmark of 164 tasks derived from 82 authentic solving failures of GPT-6.1 Sol across four long-horizon benchmarks (E2E-SWE, SWEeper-Bench, SWE-Refactor-Bench, and DeepSWE). Each failure pairs unguided correction (autonomous fault diagnosis from the deviated workspace and prior session) against feedback-guided correction (adding concise observed behavioral discrepancies) on the exact same post-failure state. Across 13 frontier models and six agent harnesses totaling 13,940 rollouts (with 1.49M tool calls profiled under Claude Code), unguided correction proves sharply difficult (4.9%--38.8% under Claude Code), with same-family GPT-6.1 Sol recovering only 9.5% of its own failures. Gemini 4 Neon leads overall Pass@1 (52.3%) and Pass@4 (55.5%), while DeepSeek V4.1-Flash surges from 38.0% Pass@1 to 51.8% Pass@4. Observed feedback lifts every model by +27.4 to +43.8 percentage points (to 44.5%--66.2%) with regression as low as 1.8%, while cutting median token consumption by up to 57%. Cross-harness sweeps preserve top-tier model rankings while exposing order-of-magnitude differences in compute and inference cost across scaffolds.",
+      "url": "https://arxiv.org/abs/2612.50907",
+      "pdf_url": "https://arxiv.org/pdf/2612.50907",
+      "published": "2027-01-01",
+      "categories": [
+        "cs.SE"
+      ],
+      "channel": "explore",
+      "affiliations": [],
+      "page_count": 22,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.49326",
+      "title": "Context Inheritance: A Git-Native Architecture and Pre-registered Study of Repository Context for AI Coding Agents",
+      "authors": [
+        "Pavel Kerbel",
+        "Milana Kerbel",
+        "Vitali Abramov",
+        "Liat Abramov"
+      ],
+      "abstract": "AI coding agents repeatedly rediscover project constraints that repositories do not record. We introduce the Repository Context Layer (RCL) - the repository carries its own agent-facing context, versioned with the code, deterministically discoverable, consulted by contract, and writable by agents only under human review, in a minimal default format, context.md - and study, in a pre-registered experiment on SWE-bench Verified, when it helps. The organizing observation is a capability-dependent author-reader pattern we call context inheritance: repository context behaves like senior knowledge, and across the levels we observe its value flows toward weaker readers. A small local executor gains a large navigational benefit from context authored by a more capable model (+26 pp localization on topic-matched tasks, $p < 0.0001$) but nothing from context it wrote itself (+0.0 pp); with two author levels drawn from different model families, we report this as a pattern consistent with a capability gradient rather than an isolated causal variable. At the frontier the axes shift: an agent appears to gain from its own failure-derived lessons, but not from answer-derived ones (+14.6 pp resolve on constraint-sharing tasks; $p = 0.041$ uncorrected, $0.081$ after Holm correction within its registered family, so we report the direction rather than a confirmed effect; -32% tokens per resolved task); how context is delivered matters (exploratorily, a sharded store the agent reads selectively outperformed a monolith at a third of the tokens at the local tier); and on a broad random sample a frontier agent sits at a resolve ceiling that no context improves. The design consequence is concrete: version repository context as a first-class artifact, author it with the strongest writer available, and expect the benefit in cheaper agents that read it.",
+      "url": "https://arxiv.org/abs/2612.49326",
+      "pdf_url": "https://arxiv.org/pdf/2612.49326",
+      "published": "2027-01-01",
+      "categories": [
+        "cs.SE"
+      ],
+      "channel": "explore",
+      "affiliations": [],
+      "page_count": 9,
+      "date_kind": "announced"
+    },
+    {
+      "id": "2612.49265",
+      "title": "code-vad: Explainable Pure-Code Streaming Voice Activity Detection in 18 KiB of C99",
+      "authors": [
+        "Jiasheng Zhuang",
+        "Yuan-Hang Zhang",
+        "Xinghan Chen"
+      ],
+      "abstract": "Modern streaming voice activity detectors (VADs) rely on opaque neural networks and external runtimes, making decisions hard to audit or explain. We present code-vad, a pure-code, fully inspectable 16 kHz streaming conversational VAD achieving state-of-the-art competitive accuracy at under 1% of Silero v5's ONNX weight size--and using that readability to explain how streaming VAD works. In 1,532 lines of standalone C99 with no neural network, runtime, or per-frame heap allocation, the stripped library is 17.9 KiB (18.3 kB)--0.79% of Silero v5's 2.22 MiB ONNX weights (0.05% deployed), 17.1x smaller than TEN VAD's core library (90.3x deployed), and 2.8x smaller than WebRTC VAD--running causally on 10 ms frames at 0.00125 pure-C RTF (801x real-time on one core). All learned state reduces to 857 closed-form Gaussian parameters (772 INT8 + 85 FP32 entries with 51 scales; 1.29 KiB, 0.06% of Silero v5's weights): a 13-class regularized QDA scorer in an 8D Fisher subspace with whitened pitch-motion, 8-harmonic phase-vocoder, and minimum-statistics noise cues in a two-state HMM. On the frozen dev split (vs. untuned baselines, with disclosed dev selection exposure; sealed holdout pending), code-vad reaches 0.0777 FA@5% miss--far below TEN VAD (0.2508) and WebRTC modes 1/2 (0.5624/0.4991 fixed-point FA)--competitive with Silero v5 on FA@5% (0.0887) and ROC-AUC (0.9764 vs. 0.9684), while cutting FA@1% over 2x (0.2407 vs. 0.5127), singing FA@5% 2.7x (0.0812 vs. 0.2210), and onset/offset lags (70/60 vs. 90/100 ms). With 2,244-clip external ablations, we explain streaming VAD via acoustic invariances, fast/slow timescale decoupling, and multi-modal geometry (13 spherical Gaussians recover 72.5% of the LDA-to-QDA gain), causally debug a clean-voice failure (15.3% to 100.0%), and pinpoint where neural models still lead (real-world AUC 0.850 vs. 0.902; babble 0.724 vs. 0.779).",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "pdf_url": "https://arxiv.org/pdf/2612.49265",
+      "published": "2026-12-30",
+      "categories": [
+        "cs.SD"
+      ],
+      "channel": "trending",
+      "affiliations": [
+        "University of Washington"
+      ],
+      "page_count": 19,
+      "date_kind": "published",
+      "heat": "Hacker News 163 points · 31 comments",
+      "heat_url": "https://news.ycombinator.com/item?id=51152038"
+    },
+    {
+      "id": "2612.47191",
+      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+      "authors": [
+        "Yawen Luo",
+        "Nanxuan Zhao",
+        "Ziwen Chen",
+        "Difan Liu",
+        "Haitian Zheng",
+        "Krishna Kumar Singh",
+        "Yiran Xu",
+        "Tianfan Xue"
+      ],
+      "abstract": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where the understanding tower constructs an explicit object-level plan of bounding box coordinates and captions to guide visual token generation. Since the generation tower struggles to directly interpret and follow textual coordinates, we introduce two coarse-to-fine designs to faithfully execute this plan. First, Region-Aware Routing Attention routes each object caption solely to visual tokens within its planned box during joint attention, enabling token-level localization. Second, since visual tokens are downsampled patches, boundary tokens mix inside and outside pixels, leaving exact box edges ambiguous under token-level routing. Boundary-Aligned RoPE therefore shifts the RoPE position indices of these boundary tokens to the box edges when attending to their corresponding object caption, injecting precise boundary information for sub-token alignment. Notably, both designs require no additional trainable parameters or modules. Furthermore, we construct PreciseGen360K, a high-quality dataset providing bounding boxes and descriptions for individual objects in generation and target objects in editing. Extensive experiments demonstrate that PreciseGen significantly boosts fine-grained visual synthesis in UMMs, paving the way for highly controllable and interactive generation systems. Code and dataset are available on our project page: https://luo0207.github.io/PreciseGen/",
+      "url": "https://arxiv.org/abs/2612.47191",
+      "pdf_url": "https://arxiv.org/pdf/2612.47191",
+      "published": "2026-12-29",
+      "categories": [
+        "cs.CV"
+      ],
+      "channel": "trending",
+      "affiliations": [],
+      "page_count": 18,
+      "date_kind": "published",
+      "heat": "39 upvotes on Hugging Face · 27 stars on GitHub",
+      "heat_url": "https://huggingface.co/papers/2612.47191"
+    }
+  ]
+}
